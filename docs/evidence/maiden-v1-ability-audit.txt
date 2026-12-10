@@ -64,3 +64,24 @@ origin=2 tick=24208 attack_hook owner=159 target=285 damage=45 target_hp=2200
 origin=2 tick=24208 strike_after owner=159 victim=285 hp_before=2200 hp_after=2155
 origin=2 tick=24356 release owner=159 host=23 host_alive=true control=false strike=true at=(270968, 880055)
 origin=2 tick=26627 spawn owner=756 retained_stacks=6 ap=201 interval=40
+v1.0.1 controlled Deathmatch. Diagnostic setup and forced host death.
+
+origin=0 tick=45 fixture setup maiden=0 host=2 victim=3
+origin=0 tick=47 vfx key=entry queued=true owner=0 target=2
+origin=0 tick=48 possess owner=0 host=2 before=(457027, 508515)
+origin=0 tick=48 follow owner=0 host=2 host_pos=(493045, 510276) maiden_pos=(493045, 510276) targetable=false
+origin=0 tick=77 fixture low HP victim=3 host=2 amount=15
+origin=0 tick=78 follow owner=0 host=2 host_pos=(551713, 497774) maiden_pos=(551713, 497774) targetable=false
+origin=0 tick=78 strike owner=0 host=2 victim=3 raw_physical=46 distance_sq=121066009
+origin=0 tick=78 vfx key=spectral_strike queued=true owner=0 target=3
+origin=0 tick=79 attack_hook owner=0 target=3 damage=22 target_hp=15
+origin=0 tick=79 strike_after owner=0 victim=3 hp_before=15 hp_after=0
+origin=0 tick=79 kill_credit owner=0 victim=3
+origin=0 tick=102 fixture kill host=2 maiden=0
+origin=0 tick=103 attack_hook owner=0 target=2 damage=20000 target_hp=1100
+origin=0 tick=103 release owner=0 host=2 host_alive=false control=false strike=true at=(576612, 496917)
+origin=0 tick=103 vfx key=release queued=true owner=0 target=0
+origin=0 tick=103 vfx key=body_release queued=true owner=0 target=0
+origin=0 tick=103 kill_credit owner=0 victim=2
+origin=0 tick=104 resentment owner=0 stacks=2 ap=105 interval=51
+origin=0 tick=104 vfx key=gain queued=true owner=0 target=0
