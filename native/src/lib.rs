@@ -1,0 +1,457 @@
+use mod_api_stable::*;
+use std::cmp::Reverse;
+use std::sync::Mutex;
+type Point = (u64, u64);
+const MOD: &str = "original_tfm2_heroes";
+const CONTROL: &str = "mg_possessed";
+fn target(id: usize) -> InputTargetV1 {
+    InputTargetV1 {
+        kind: InputTargetKindV1::Target.code(),
+        target_id: id,
+        ..Default::default()
+    }
+}
+fn point(p: Point) -> InputTargetV1 {
+    InputTargetV1 {
+        kind: InputTargetKindV1::Pos.code(),
+        x: p.0,
+        y: p.1,
+        ..Default::default()
+    }
+}
+fn effect(s: &mut StableSim, owner: usize, key: &str, input: &InputTargetV1) {
+    s.play_view_effect(&format!("mg_{key}"), owner, input, 0, 0, 0);
+}
+fn has(s: &StableSim, id: usize, name: &str) -> bool {
+    s.get_entity(id).is_some_and(|e| {
+        (0..e.buff_count())
+            .filter_map(|i| e.buff_at(i))
+            .any(|b| b.name() == name)
+    })
+}
+fn audio(s: &mut StableSim, owner: usize, key: &str, input: &InputTargetV1) {
+    if !matches!(
+        s.sim_origin()
+            .and_then(|o| SimOriginKindV1::from_code(o.kind)),
+        Some(
+            SimOriginKindV1::ClientMatchView
+                | SimOriginKindV1::ClientSpectate
+                | SimOriginKindV1::ClientReplay
+        )
+    ) {
+        return;
+    }
+    s.play_sfx(&format!("mg_{key}"), owner, input);
+}
+fn voice(s: &mut StableSim, owner: usize, key: &str) {
+    if !matches!(
+        s.sim_origin()
+            .and_then(|o| SimOriginKindV1::from_code(o.kind)),
+        Some(
+            SimOriginKindV1::ClientMatchView
+                | SimOriginKindV1::ClientSpectate
+                | SimOriginKindV1::ClientReplay
+        )
+    ) {
+        return;
+    }
+    if key == "basic" && has(s, owner, "mg_breath_lock") {
+        return;
+    }
+    if (0..s.champion_count()).any(|i| has(s, s.champion_id_at(i), "mg_voice_lock")) {
+        return;
+    }
+    if s.play_sfx(&format!("mg_voice_{key}"), owner, &target(owner)) {
+        s.add_buff(owner, &BuffV1::timed("mg_voice_lock", 65));
+        if key == "basic" {
+            s.add_buff(owner, &BuffV1::timed("mg_breath_lock", 240));
+        }
+    }
+}
+fn champions<'a>(s: &'a StableSim<'_>) -> impl Iterator<Item = usize> + 'a {
+    (0..s.champion_count()).map(|i| s.champion_id_at(i))
+}
+fn choose(s: &StableSim, owner: usize, ult: bool) -> Option<usize> {
+    let team = s.get_entity(owner)?.team();
+    let radius: u64 = if ult { 65000 } else { 95000 };
+    champions(s)
+        .filter_map(|id| {
+            let e = s.get_entity(id)?;
+            let d = s.distance_sq(owner, id);
+            (e.team() != team
+                && e.is_alive()
+                && e.is_targetable()
+                && s.is_visible(team, id)
+                && d <= radius * radius
+                && (ult || landing(s, owner, id).is_some()))
+            .then_some((id, d, e.stat().attack))
+        })
+        .max_by_key(|(id, d, ad)| {
+            if ult {
+                (*ad, u64::MAX - *d, Reverse(*id))
+            } else {
+                (0, *d, Reverse(*id))
+            }
+        })
+        .map(|v| v.0)
+}
+type Walls = Vec<Vec<i32>>;
+type Layout = (Vec<Point>, Walls);
+static MAPS: Mutex<Vec<Layout>> = Mutex::new(Vec::new());
+struct Terrain;
+impl StableMapCustomizer for Terrain {
+    fn customize(&self, _: Option<GameModeKindV1>, doc: &mut StableJsonDoc) {
+        let Some(walls) = doc
+            .get_json("walls")
+            .and_then(|x| serde_json::from_str::<Walls>(&x).ok())
+        else {
+            return;
+        };
+        let Some(towers) = doc
+            .get_json("towers")
+            .and_then(|x| serde_json::from_str::<Vec<serde_json::Value>>(&x).ok())
+        else {
+            return;
+        };
+        let mut positions = Vec::new();
+        for t in towers {
+            if let Some(p) = t["pos"].as_array() {
+                for xy in p {
+                    if let (Some(x), Some(y)) = (xy[0].as_u64(), xy[1].as_u64()) {
+                        positions.push((x, y))
+                    }
+                }
+            }
+        }
+        positions.sort();
+        let mut maps = MAPS.lock().unwrap();
+        maps.retain(|(k, _)| k != &positions);
+        maps.push((positions, walls));
+    }
+}
+fn landing(s: &StableSim, owner: usize, id: usize) -> Option<Point> {
+    landing_from(
+        s,
+        owner,
+        s.get_entity(owner)?.pos(),
+        s.get_entity(id)?.pos(),
+    )
+}
+fn landing_from(s: &StableSim, owner: usize, p: Point, t: Point) -> Option<Point> {
+    let a = s.get_entity(owner)?;
+    let team = a.team();
+    let (dx, dy) = (t.0 as f64 - p.0 as f64, t.1 as f64 - p.1 as f64);
+    let len = dx.hypot(dy);
+    if len < 1. {
+        return None;
+    }
+    let mut towers: Vec<_> = (0..s.tower_count())
+        .filter_map(|i| s.get_entity(s.tower_id_at(i)))
+        .collect();
+    towers.sort_by_key(|e| e.pos());
+    let layout: Vec<_> = towers.iter().map(|e| e.pos()).collect();
+    let maps = MAPS.lock().unwrap();
+    let (_, walls) = maps.iter().find(|(k, _)| k == &layout)?;
+    for (cos, sin) in [(1., 0.), (0.707, 0.707), (0.707, -0.707)] {
+        let x = t.0 as f64 + 12000. * (dx * cos - dy * sin) / len;
+        let y = t.1 as f64 + 12000. * (dy * cos + dx * sin) / len;
+        let rad = a.radius() as f64;
+        let valid = [(0., 0.), (rad, rad), (rad, -rad), (-rad, rad), (-rad, -rad)]
+            .iter()
+            .all(|(ox, oy)| {
+                let xx = x + ox;
+                let yy = y + oy;
+                xx >= 0.
+                    && yy >= 0.
+                    && walls
+                        .get(yy as usize / 32000)
+                        .and_then(|r| r.get(xx as usize / 32000))
+                        == Some(&0)
+            });
+        if valid
+            && !towers.iter().any(|e| {
+                e.team() != team
+                    && e.is_alive()
+                    && (x - e.pos().0 as f64).hypot(y - e.pos().1 as f64) < 105000.
+            })
+        {
+            return Some((x as u64, y as u64));
+        }
+    }
+    None
+}
+#[derive(Clone, Copy)]
+enum Cast {
+    Basic,
+    Blink,
+    Touch,
+    Possess,
+}
+impl StableEffectType for Cast {
+    fn apply(&self, s: &mut StableSim, _: u64, owner: usize, input: InputTargetV1) {
+        let Some(a) = s.get_entity(owner) else { return };
+        let ap = a.stat().magic_power;
+        let from = a.pos();
+        let team = a.team();
+        let id = match self {
+            Self::Blink | Self::Possess => choose(s, owner, matches!(self, Self::Possess)),
+            _ => Some(input.target_id),
+        };
+        let Some(id) = id else { return };
+        let Some(e) = s.get_entity(id) else { return };
+        if e.team() == team || !e.is_alive() || !e.is_targetable() {
+            return;
+        }
+        let at = e.pos();
+        let (hp, max) = e.hp();
+        let champ = e.is_champion();
+        let aim = target(id);
+        match self {
+            Self::Basic => {
+                s.deal_damage(owner, id, 0, 24 + ap * 70 / 100, AttackTypeV1::BaseAttack);
+                effect(s, owner, "swipe", &aim);
+                audio(s, owner, "swipe", &aim);
+                voice(s, owner, "basic");
+            }
+            Self::Blink => {
+                let Some(dest) = landing(s, owner, id) else {
+                    return;
+                };
+                if !s.entity_set_pos(owner, dest.0, dest.1) {
+                    return;
+                }
+                effect(s, owner, "depart", &point(from));
+                effect(s, owner, "arrive", &point(dest));
+                audio(s, owner, "depart", &point(from));
+                audio(s, owner, "arrive", &point(dest));
+                voice(s, owner, "blink");
+                s.deal_damage(owner, id, 0, 60 + ap * 55 / 100, AttackTypeV1::Skill);
+                s.apply_cc(
+                    id,
+                    &CcV1 {
+                        kind: CcKindV1::Fear.code(),
+                        tick: 60,
+                        dx: at.0 as i64 - dest.0 as i64,
+                        dy: at.1 as i64 - dest.1 as i64,
+                        ..Default::default()
+                    },
+                );
+                if s.get_entity(id).is_some_and(|v| {
+                    (0..v.cc_count())
+                        .filter_map(|i| v.cc_at(i))
+                        .any(|c| c.kind == CcKindV1::Fear.code())
+                }) {
+                    effect(s, owner, "fear", &aim)
+                }
+            }
+            Self::Touch => {
+                let bonus = if champ {
+                    max * 3 / 100
+                } else {
+                    (max * 3 / 100).min(30)
+                };
+                s.deal_damage(
+                    owner,
+                    id,
+                    0,
+                    20 + ap * 30 / 100 + bonus,
+                    AttackTypeV1::Skill,
+                );
+                let loss = hp.saturating_sub(s.get_entity(id).map_or(hp, |v| v.hp().0));
+                effect(s, owner, "touch", &aim);
+                audio(s, owner, "touch", &aim);
+                voice(s, owner, "touch");
+                if champ {
+                    let cap = s.get_entity(owner).map_or(0, |v| v.hp().1 * 3 / 100);
+                    let heal = (loss * 15 / 100).min(cap);
+                    if heal > 0 {
+                        s.heal(owner, owner, heal);
+                    }
+                }
+            }
+            Self::Possess => {
+                if has(s, id, CONTROL) || !s.entity_banish(owner, owner, 2, "", "") {
+                    return;
+                }
+                s.add_buff(owner, &BuffV1::timed(&format!("mg_r_{id}"), 180));
+                s.add_buff(id, &BuffV1::timed(CONTROL, 180));
+                effect(s, owner, "entry", &aim);
+                audio(s, owner, "entry", &aim);
+                voice(s, owner, "possess");
+            }
+        }
+    }
+    fn expected_damage(&self, st: &StatV1) -> (usize, usize) {
+        (
+            0,
+            match self {
+                Self::Basic => 24 + st.magic_power * 70 / 100,
+                Self::Blink => 60 + st.magic_power * 55 / 100,
+                Self::Touch => 50 + st.magic_power * 30 / 100,
+                Self::Possess => 0,
+            },
+        )
+    }
+    fn expected_cc_time(&self) -> Option<usize> {
+        match self {
+            Self::Blink => Some(60),
+            Self::Possess => Some(180),
+            _ => None,
+        }
+    }
+}
+#[derive(Clone, Default)]
+struct Passive {
+    count: usize,
+    cursor: usize,
+    host: Option<usize>,
+    next_pulse: usize,
+    departure: Point,
+    last_pos: Point,
+}
+impl Passive {
+    fn stacks(&self, s: &mut StableSim, id: usize) {
+        for n in 1..=6 {
+            s.entity_remove_buff(id, &format!("mg_stacks_{n}"));
+        }
+        if self.count > 0 {
+            let mut b = BuffV1::named(&format!("mg_stacks_{}", self.count));
+            b.magic_power_mult = self.count as i32 * 8;
+            b.attack_speed_mult = b.magic_power_mult;
+            s.add_buff(id, &b);
+        }
+    }
+}
+impl StablePassive for Passive {
+    fn clone_box(&self) -> Box<dyn StablePassive> {
+        Box::new(self.clone())
+    }
+    fn on_spawn(&mut self, s: &mut StableSim, _: usize, id: usize) {
+        self.cursor = s.kill_log_count();
+        self.host = None;
+        self.stacks(s, id);
+    }
+    fn on_dead(&mut self, s: &mut StableSim, _: usize) {
+        if let Some(id) = self.host.take() {
+            s.entity_remove_buff(id, CONTROL);
+        }
+        self.cursor = s.kill_log_count();
+    }
+    fn on_update(&mut self, s: &mut StableSim, _: u64, _: usize, id: usize) {
+        let Some(a) = s.get_entity(id) else { return };
+        if !a.is_alive() {
+            return;
+        }
+        let live = (0..a.buff_count())
+            .filter_map(|i| a.buff_at(i))
+            .find_map(|b| b.name().strip_prefix("mg_r_")?.parse::<usize>().ok());
+        let p = a.pos();
+        let now = s.tick();
+        let n = s.kill_log_count();
+        let old = self.count;
+        self.count = (self.count + n.saturating_sub(self.cursor)).min(6);
+        self.cursor = n;
+        if old != self.count {
+            self.stacks(s, id);
+            effect(s, id, "gain", &target(id));
+            audio(s, id, "gain", &target(id));
+        }
+        if let Some(h) =
+            live.filter(|h| s.get_entity(*h).is_some_and(|e| e.is_alive()) && has(s, *h, CONTROL))
+        {
+            if self.host != Some(h) {
+                self.departure = p;
+                self.host = Some(h);
+                self.next_pulse = now;
+            }
+            let host = s.get_entity(h).unwrap().pos();
+            self.last_pos = host;
+            s.entity_set_pos(id, host.0, host.1);
+            s.entity_banish(id, id, 2, "", "");
+            if now >= self.next_pulse {
+                effect(s, id, "body_cling", &target(h));
+                effect(s, id, "hold", &target(h));
+                audio(s, id, "hold", &target(h));
+                self.next_pulse = now + 30;
+            }
+        } else if let Some(h) = self.host.take() {
+            s.entity_remove_buff(h, CONTROL);
+            s.entity_remove_buff(id, &format!("mg_r_{h}"));
+            let dest = landing_from(s, id, self.departure, self.last_pos).unwrap_or(self.departure);
+            s.entity_set_pos(id, dest.0, dest.1);
+            effect(s, id, "release", &point(self.last_pos));
+            effect(s, id, "body_release", &point(dest));
+            audio(s, id, "release", &point(self.last_pos));
+        }
+    }
+}
+struct Inputs;
+impl StablePlayerAi for Inputs {
+    fn clone_box(&self) -> Box<dyn StablePlayerAi> {
+        Box::new(Self)
+    }
+    fn id(&self) -> String {
+        "original_maiden_inputs".into()
+    }
+    fn priority(&self) -> i32 {
+        20
+    }
+    fn matches(&self, _: &StableAiInit) -> bool {
+        true
+    }
+    fn think(&mut self, ctx: &mut StableAiContext, base: Option<InputV1>) -> Option<InputV1> {
+        let player = ctx.player_id();
+        let s = ctx.sim()?;
+        let a = s.get_player(player)?.champion()?;
+        let id = a.id();
+        if has(&s, id, CONTROL) {
+            let ally = champions(&s)
+                .filter(|&i| {
+                    i != id
+                        && s.get_entity(i).is_some_and(|e| {
+                            e.team() == a.team() && e.is_alive() && e.is_targetable()
+                        })
+                })
+                .min_by_key(|&i| (s.distance_sq(id, i), i));
+            if let Some(i) = ally {
+                let shot = InputV1::action(InputKindV1::Attack, target(i));
+                let pos = s.get_entity(i)?.pos();
+                if ctx.is_valid_input(&shot) {
+                    return Some(shot);
+                }
+                return Some(InputV1::move_to(pos.0, pos.1));
+            }
+            return Some(InputV1::move_to(a.pos().0, a.pos().1));
+        }
+        if a.name().as_deref() == Some("original_maiden_ghost") {
+            if let Some(input) = base {
+                if input.kind == InputKindV1::Skill.code() {
+                    let t = choose(&s, id, false)?;
+                    landing(&s, id, t)?;
+                    return Some(InputV1::action(InputKindV1::Skill, target(t)));
+                }
+            }
+        }
+        base
+    }
+}
+fn init(host: &StableHost) -> StableMod {
+    let mut m = StableMod::new(MOD);
+    host.log(
+        LogLevel::Info,
+        "Original Heroes Maiden Ghost candidate 0.1.0",
+    );
+    m.set_map_customizer(Terrain);
+    m.add_player_input_ai(Inputs);
+    for (name, cast) in [
+        ("attack", Cast::Basic),
+        ("skill", Cast::Blink),
+        ("skill2", Cast::Touch),
+        ("ult", Cast::Possess),
+    ] {
+        m.add_native_effect(format!("{MOD}:{name}"), cast);
+    }
+    m.add_native_passive(format!("{MOD}:resentment"), Passive::default());
+    m
+}
+declare_stable_mod!(init, requires = 13);

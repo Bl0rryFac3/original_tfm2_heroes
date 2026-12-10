@@ -1,0 +1,18 @@
+{
+  "entries": {
+    "original_maiden_ghost": {
+      "face": {
+        "x": 1,
+        "y": -36
+      },
+      "center": {
+        "x": 0,
+        "y": -16
+      },
+      "banpick_center": {
+        "x": 0,
+        "y": -11
+      }
+    }
+  }
+}

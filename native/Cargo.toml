@@ -1,0 +1,9 @@
+[package]
+name = "original_tfm2_heroes"
+version = "0.1.0"
+edition = "2021"
+[lib]
+crate-type = ["cdylib"]
+[dependencies]
+mod-api-stable = { path = "../mod-api-stable" }
+serde_json = "1"

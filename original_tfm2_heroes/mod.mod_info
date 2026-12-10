@@ -1,0 +1,15 @@
+{
+  "mod_id": "original_tfm2_heroes",
+  "name": "Original TFM2 Heroes",
+  "author": "Bl0rryFac3",
+  "version": "0.1.0",
+  "mod_type": "native",
+  "contains_code": true,
+  "description": "Maiden Ghost — a melee magic assassin.",
+  "dependencies": [
+    {
+      "mod_id": "base",
+      "version": ">=0.8.0"
+    }
+  ]
+}

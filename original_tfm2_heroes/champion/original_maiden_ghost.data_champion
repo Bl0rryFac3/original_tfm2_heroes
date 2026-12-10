@@ -1,0 +1,242 @@
+{
+  "stat": {
+    "hp": 780,
+    "attack": 60,
+    "magic_power": 64,
+    "defence": 20,
+    "magic_resistance": 19,
+    "move_speed": 1100,
+    "hp_regen": 5,
+    "stack": 0,
+    "crit_chance": 0
+  },
+  "growth": {
+    "hp": 90,
+    "attack": 4,
+    "magic_power": 9,
+    "defence": 3,
+    "magic_resistance": 3,
+    "move_speed": 4,
+    "hp_regen": 0,
+    "stack": 0,
+    "crit_chance": 0
+  },
+  "attack": {
+    "action_name": "attack",
+    "duration": 26,
+    "start_timing": 9,
+    "cooltime": 60,
+    "range": 22000,
+    "casting_type": "Targeting",
+    "casting_target": "Enemy",
+    "cancelable": false,
+    "can_use_with_move": false,
+    "attack_type": "BaseAttack",
+    "effect": {
+      "type": "Native",
+      "effect_ref": "original_tfm2_heroes:attack"
+    },
+    "description": "#asset/base/text/champion?description.original_maiden_ghost.attack"
+  },
+  "skill": {
+    "action_name": "skill",
+    "duration": 26,
+    "start_timing": 12,
+    "cooltime": 660,
+    "range": 95000,
+    "casting_type": "Targeting",
+    "casting_target": "EnemyWithoutTower",
+    "cancelable": false,
+    "can_use_with_move": false,
+    "attack_type": "Skill",
+    "effect": {
+      "type": "Native",
+      "effect_ref": "original_tfm2_heroes:skill"
+    },
+    "description": "#asset/base/text/champion?description.original_maiden_ghost.skill"
+  },
+  "skill2": {
+    "action_name": "skill2",
+    "duration": 30,
+    "start_timing": 14,
+    "cooltime": 480,
+    "range": 24000,
+    "casting_type": "Targeting",
+    "casting_target": "EnemyWithoutTower",
+    "cancelable": false,
+    "can_use_with_move": false,
+    "attack_type": "Skill",
+    "effect": {
+      "type": "Native",
+      "effect_ref": "original_tfm2_heroes:skill2"
+    },
+    "description": "#asset/base/text/champion?description.original_maiden_ghost.skill2"
+  },
+  "ult": {
+    "action_name": "ult",
+    "duration": 30,
+    "start_timing": 18,
+    "cooltime": 2880,
+    "range": 65000,
+    "casting_type": "Targeting",
+    "casting_target": "EnemyWithoutTower",
+    "cancelable": false,
+    "can_use_with_move": false,
+    "attack_type": "Skill",
+    "effect": {
+      "type": "Native",
+      "effect_ref": "original_tfm2_heroes:ult"
+    },
+    "description": "#asset/base/text/champion?description.original_maiden_ghost.ult"
+  },
+  "id": "original_maiden_ghost",
+  "tags": [
+    "AP",
+    "Melee"
+  ],
+  "category": "Assassin",
+  "sprite": "asset/original_tfm2_heroes/sprite/maiden",
+  "anim_prefix": "",
+  "passive": {
+    "passive_ref": "original_tfm2_heroes:resentment"
+  },
+  "skill_icons": [
+    "asset/original_tfm2_heroes/icons/skill",
+    "asset/original_tfm2_heroes/icons/skill2",
+    "asset/original_tfm2_heroes/icons/ult"
+  ],
+  "view_effects": [
+    {
+      "type": "Animation",
+      "name": "mg_swipe",
+      "anim": "asset/original_tfm2_heroes/effects/swipe",
+      "tag": "play",
+      "z": 2,
+      "is_follow": false
+    },
+    {
+      "type": "Animation",
+      "name": "mg_gain",
+      "anim": "asset/original_tfm2_heroes/effects/gain",
+      "tag": "play",
+      "z": 2,
+      "is_follow": true
+    },
+    {
+      "type": "Animation",
+      "name": "mg_depart",
+      "anim": "asset/original_tfm2_heroes/effects/depart",
+      "tag": "play",
+      "z": 2,
+      "is_follow": false
+    },
+    {
+      "type": "Animation",
+      "name": "mg_arrive",
+      "anim": "asset/original_tfm2_heroes/effects/arrive",
+      "tag": "play",
+      "z": 2,
+      "is_follow": false
+    },
+    {
+      "type": "Animation",
+      "name": "mg_fear",
+      "anim": "asset/original_tfm2_heroes/effects/fear",
+      "tag": "play",
+      "z": 2,
+      "is_follow": true
+    },
+    {
+      "type": "Animation",
+      "name": "mg_touch",
+      "anim": "asset/original_tfm2_heroes/effects/touch",
+      "tag": "play",
+      "z": 2,
+      "is_follow": true
+    },
+    {
+      "type": "Animation",
+      "name": "mg_entry",
+      "anim": "asset/original_tfm2_heroes/effects/entry",
+      "tag": "play",
+      "z": 2,
+      "is_follow": false
+    },
+    {
+      "type": "Animation",
+      "name": "mg_hold",
+      "anim": "asset/original_tfm2_heroes/effects/hold",
+      "tag": "play",
+      "z": 2,
+      "is_follow": true
+    },
+    {
+      "type": "Animation",
+      "name": "mg_release",
+      "anim": "asset/original_tfm2_heroes/effects/release",
+      "tag": "play",
+      "z": 2,
+      "is_follow": false
+    },
+    {
+      "type": "Animation",
+      "name": "mg_body_cling",
+      "anim": "asset/original_tfm2_heroes/sprite/maiden",
+      "tag": "cling",
+      "z": 2,
+      "is_follow": true
+    },
+    {
+      "type": "Animation",
+      "name": "mg_body_release",
+      "anim": "asset/original_tfm2_heroes/sprite/maiden",
+      "tag": "release",
+      "z": 2,
+      "is_follow": false
+    }
+  ],
+  "view_buffs": [
+    {
+      "type": "Animated",
+      "name": "mg_stacks_1",
+      "anim": "asset/original_tfm2_heroes/effects/stacks_1",
+      "tag": "play",
+      "z": 2
+    },
+    {
+      "type": "Animated",
+      "name": "mg_stacks_2",
+      "anim": "asset/original_tfm2_heroes/effects/stacks_2",
+      "tag": "play",
+      "z": 2
+    },
+    {
+      "type": "Animated",
+      "name": "mg_stacks_3",
+      "anim": "asset/original_tfm2_heroes/effects/stacks_3",
+      "tag": "play",
+      "z": 2
+    },
+    {
+      "type": "Animated",
+      "name": "mg_stacks_4",
+      "anim": "asset/original_tfm2_heroes/effects/stacks_4",
+      "tag": "play",
+      "z": 2
+    },
+    {
+      "type": "Animated",
+      "name": "mg_stacks_5",
+      "anim": "asset/original_tfm2_heroes/effects/stacks_5",
+      "tag": "play",
+      "z": 2
+    },
+    {
+      "type": "Animated",
+      "name": "mg_stacks_6",
+      "anim": "asset/original_tfm2_heroes/effects/stacks_6",
+      "tag": "play",
+      "z": 2
+    }
+  ]
+}

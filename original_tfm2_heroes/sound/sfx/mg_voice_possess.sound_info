@@ -1,0 +1,9 @@
+{
+  "plays": [
+    {
+      "delay": 0,
+      "clip": "mg_voice_possess_clip",
+      "volume": 0.56
+    }
+  ]
+}

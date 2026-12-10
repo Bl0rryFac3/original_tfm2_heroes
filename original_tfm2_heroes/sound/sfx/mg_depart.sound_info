@@ -1,0 +1,9 @@
+{
+  "plays": [
+    {
+      "delay": 0,
+      "clip": "mg_depart_clip",
+      "volume": 0.42
+    }
+  ]
+}
