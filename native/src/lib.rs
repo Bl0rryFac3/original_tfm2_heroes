@@ -527,7 +527,7 @@ fn init(host: &StableHost) -> StableMod {
     let mut m = StableMod::new(MOD);
     host.log(
         LogLevel::Info,
-        "Original Heroes Maiden Ghost candidate 0.1.2",
+        "Original Heroes Maiden Ghost candidate 1.0.0",
     );
     m.set_map_customizer(Terrain);
     m.add_player_input_ai(Inputs);
