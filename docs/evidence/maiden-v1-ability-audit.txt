@@ -1,0 +1,66 @@
+Published v1.0, blue-side Deathmatch
+
+origin=0 tick=236 basic owner=0 victim=2 ap=82 raw_magic=81 hp=1200
+origin=0 tick=237 attack_hook owner=0 target=2 damage=57 target_hp=1200
+origin=0 tick=267 touch owner=0 victim=2 ap=91 hp=1195 max_hp=1300 raw_magic=86
+origin=0 tick=268 attack_hook owner=0 target=2 damage=59 target_hp=1195
+origin=0 tick=268 heal_request owner=0 victim=2 loss=59 cap=31 amount=8 owner_hp_before=690
+origin=0 tick=269 heal_after owner=0 hp_before=690 hp_after=698 amount=8
+origin=0 tick=3344 blink owner=20 victim=12 from=(225915, 491693) target_pos=(225308, 524726) dest=(225087, 536723) actual=(225087, 536723) ap=179 hp=480 raw_magic=158
+origin=0 tick=3344 fear immediate owner=20 victim=12 left=Some(60)
+origin=0 tick=3354 fear_watch owner=20 victim=12 age=10 left=Some(50) pos=Some((225408, 519256))
+origin=0 tick=3374 fear_watch owner=20 victim=12 age=30 left=Some(30) pos=Some((225608, 508232))
+origin=0 tick=3394 fear_watch owner=20 victim=12 age=50 left=Some(10) pos=Some((226566, 497824))
+origin=0 tick=3404 fear_watch owner=20 victim=12 age=60 left=None pos=None
+origin=0 tick=3548 resentment owner=20 stacks=6 ap=251 interval=28
+
+Published v1.0, red-side 5v5 match view
+
+origin=2 tick=894 skip cast=Blink owner=23 raw_target=28
+origin=2 tick=3449 blink owner=23 victim=18 from=(254258, 79518) target_pos=(170418, 122325) dest=(159730, 127781) actual=(159730, 127781) ap=73 hp=836 raw_magic=100
+origin=2 tick=3449 fear immediate owner=23 victim=18 left=Some(60)
+origin=2 tick=3450 attack_hook owner=23 target=18 damage=95 target_hp=836
+origin=2 tick=3450 fear_watch owner=23 victim=18 age=1 left=Some(59) pos=Some((170868, 122095))
+origin=2 tick=3459 fear_watch owner=23 victim=18 age=10 left=Some(50) pos=Some((174918, 120025))
+origin=2 tick=3499 fear_watch owner=23 victim=18 age=50 left=Some(10) pos=Some((193926, 113849))
+origin=2 tick=3509 fear_watch owner=23 victim=18 age=60 left=None pos=Some((198426, 111549))
+origin=2 tick=12334 touch owner=260 victim=157 ap=115 hp=1217 max_hp=1300 raw_magic=93
+origin=2 tick=12335 attack_hook owner=260 target=157 damage=83 target_hp=1217
+origin=2 tick=12335 heal_request owner=260 victim=157 loss=83 cap=31 amount=12 owner_hp_before=770
+origin=2 tick=12336 heal_after owner=260 hp_before=770 hp_after=782 amount=12
+origin=2 tick=15688 resentment owner=411 stacks=6 ap=151 interval=40
+origin=2 tick=24333 possess owner=411 host=367 before=(451495, 483580)
+origin=2 tick=24333 follow owner=411 host=367 host_pos=(402914, 526244) maiden_pos=(402914, 526244) targetable=false
+origin=2 tick=24363 follow owner=411 host=367 host_pos=(372807, 577543) maiden_pos=(372807, 577543) targetable=false
+origin=2 tick=24363 strike owner=411 host=367 victim=487 raw_physical=72 distance_sq=29171133
+origin=2 tick=24364 attack_hook owner=411 target=487 damage=49 target_hp=1309
+origin=2 tick=24364 strike_after owner=411 victim=487 hp_before=1309 hp_after=1260
+origin=2 tick=24512 release owner=411 host=367 host_alive=true control=false strike=true at=(451495, 483580)
+origin=2 tick=34789 spawn owner=945 retained_stacks=6 ap=214 interval=40
+
+v1.0.1 candidate, blue-side 5v5 match view
+
+origin=2 tick=1025 decision kind=Skill owner=18 stock_target=23 selected=None suppressed
+origin=2 tick=1355 decision kind=Skill owner=18 stock_target=23 selected=Some(23) approved
+origin=2 tick=1367 blink owner=18 victim=23 from=(108848, 122317) target_pos=(156906, 67098) dest=(164784, 58046) actual=(164784, 58046) ap=64 hp=1200 raw_magic=95
+origin=2 tick=1367 fear immediate owner=18 victim=23 left=Some(60)
+origin=2 tick=6598 attack_hook owner=159 target=23 damage=66 target_hp=1159
+origin=2 tick=6598 heal_request owner=159 victim=23 loss=66 cap=28 amount=9 owner_hp_before=387
+origin=2 tick=6599 heal_after owner=159 hp_before=387 hp_after=396 amount=9
+origin=2 tick=11178 resentment owner=159 stacks=6 ap=148 interval=40
+origin=2 tick=12093 possess owner=159 host=23 before=(110987, 176738)
+origin=2 tick=12093 follow owner=159 host=23 host_pos=(89197, 190171) maiden_pos=(89197, 190171) targetable=false
+origin=2 tick=12272 release owner=159 host=23 host_alive=true control=false strike=false at=(380615, 350946)
+origin=2 tick=18270 possess owner=159 host=24 before=(108976, 248092)
+origin=2 tick=18270 follow owner=159 host=24 host_pos=(165446, 274313) maiden_pos=(165446, 274313) targetable=false
+origin=2 tick=18300 follow owner=159 host=24 host_pos=(187774, 270571) maiden_pos=(187774, 270571) targetable=false
+origin=2 tick=18300 strike owner=159 host=24 victim=285 raw_physical=193 distance_sq=12448386
+origin=2 tick=18301 attack_hook owner=159 target=285 damage=121 target_hp=1750
+origin=2 tick=18301 strike_after owner=159 victim=285 hp_before=1750 hp_after=1629
+origin=2 tick=18449 release owner=159 host=24 host_alive=true control=false strike=true at=(108976, 248092)
+origin=2 tick=24207 follow owner=159 host=23 host_pos=(326280, 880046) maiden_pos=(326280, 880046) targetable=false
+origin=2 tick=24207 strike owner=159 host=23 victim=285 raw_physical=67 distance_sq=17299616
+origin=2 tick=24208 attack_hook owner=159 target=285 damage=45 target_hp=2200
+origin=2 tick=24208 strike_after owner=159 victim=285 hp_before=2200 hp_after=2155
+origin=2 tick=24356 release owner=159 host=23 host_alive=true control=false strike=true at=(270968, 880055)
+origin=2 tick=26627 spawn owner=756 retained_stacks=6 ap=201 interval=40

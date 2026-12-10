@@ -501,33 +501,47 @@ impl StablePlayerAi for Inputs {
     }
     fn think(&mut self, ctx: &mut StableAiContext, base: Option<InputV1>) -> Option<InputV1> {
         let player = ctx.player_id();
+        let is_maiden = ctx.champion_name().as_deref() == Some("original_maiden_ghost");
         let s = ctx.sim()?;
         let a = s.get_player(player)?.champion()?;
         let id = a.id();
+        let position = a.pos();
         if has(&s, id, CONTROL) {
-            if let Some((ally, _)) = nearest_host_ally(&s, id) {
-                let pos = s.get_entity(ally)?.pos();
-                return Some(InputV1::move_to(pos.0, pos.1));
-            }
-            return Some(InputV1::move_to(a.pos().0, a.pos().1));
+            let destination = nearest_host_ally(&s, id)
+                .and_then(|(ally, _)| s.get_entity(ally).map(|entity| entity.pos()))
+                .unwrap_or(position);
+            return Some(InputV1::move_to(destination.0, destination.1));
         }
-        if a.name().as_deref() == Some("original_maiden_ghost") {
-            if let Some(input) = base {
-                if input.kind == InputKindV1::Skill.code() {
-                    let t = choose(&s, id, false)?;
-                    landing(&s, id, t)?;
-                    return Some(InputV1::action(InputKindV1::Skill, target(t)));
-                }
+
+        let input = base?;
+        let Some(kind @ (InputKindV1::Skill | InputKindV1::Ult)) =
+            InputKindV1::from_code(input.kind).filter(|_| is_maiden)
+        else {
+            return Some(input);
+        };
+        let candidate = choose(&s, id, kind == InputKindV1::Ult)
+            .map(|victim| InputV1::action(kind, target(victim)));
+        if let Some(cast) = candidate.filter(|action| ctx.is_valid_input(action)) {
+            return Some(cast);
+        }
+
+        // The host keeps the original input when this hook returns None.
+        // Explicitly replace an unsafe cast with a legal action.
+        for kind in [InputKindV1::Skill2, InputKindV1::Attack] {
+            let fallback = InputV1::action(kind, input.target);
+            if ctx.is_valid_input(&fallback) {
+                return Some(fallback);
             }
         }
-        base
+        ctx.run_away_without_skill_input()
+            .or_else(|| Some(InputV1::move_to(position.0, position.1)))
     }
 }
 fn init(host: &StableHost) -> StableMod {
     let mut m = StableMod::new(MOD);
     host.log(
         LogLevel::Info,
-        "Original Heroes Maiden Ghost candidate 1.0.0",
+        "Original Heroes Maiden Ghost candidate 1.0.1",
     );
     m.set_map_customizer(Terrain);
     m.add_player_input_ai(Inputs);

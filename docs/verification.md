@@ -29,3 +29,19 @@ The first 0.8.0 Exhibition test used the ordinary match AI and logged attachment
 A later cast in the ordinary match landed once. The host had 124 Attack at tick 49,031, so the mod submitted 62 raw physical damage. The engine called Maiden’s attack callback for 29 damage and the victim’s HP went from 2,200 to 2,171. Maiden’s coordinates continued to match the host after the hit. Release occurred at tick 49,180 with the strike spent. The two server passes and the match view agreed. [Match view trace](evidence/possession-0.1.2-match.txt)
 
 A separate fixture moved an enemy teammate into range and lowered its HP to probe lethal scoring. The first target recovered HP and the second remained at 1 HP, so this fixture did not confirm a lethal strike. The packaged DLL excludes the fixture and trace instrumentation.
+
+## v1.0 ability audit and v1.0.1 targeting retest
+
+Tested on TFM2 0.8.0 under Wine with diagnostic DLLs built from each version’s gameplay code. The audit logged engine callbacks, combat state, and ability outcomes. The installable ZIP excludes those diagnostics. [Selected combat trace](evidence/maiden-v1-ability-audit.txt)
+
+| Ability | Observed in game |
+| --- | --- |
+| Basic attack | At 82 AP, the Deathmatch basic submitted 81 raw magic damage and resolved for 57. The match result showed Maiden’s damage as magic before she used any spectral strike. |
+| Resentment | Reached six stacks. During the red-side MOBA, the basic interval dropped from 60 to 40 ticks without the later Deathmatch item modifiers. Maiden respawned at six stacks with the 40-tick interval intact. |
+| Presence Behind | Landed behind enemy champions in both directions. The target moved away from the landing point, with Fear counting down from 60 ticks. Departure, arrival, and Fear cues queued. |
+| Ghostly Touch | In the red-side MOBA, the target lost 83 HP and Maiden’s HP rose from 770 to 782. In the patched blue-side match, 66 HP lost produced 9 healing and 109 HP lost produced 16 healing. |
+| Possession | Maiden’s coordinates matched the moving host while she was untargetable. One 193-point raw strike took 121 HP and used Maiden’s attack callback. One isolated-host cast released without a strike. The controlled buff cleared at release. |
+
+The red-side v1.0 match view recorded 38 Presence Behind casts and five Possession casts that reached their effect with no eligible champion. Many of the original orders targeted lane units, and returning no AI override left those orders active. The v1.0.1 candidate restricts both slots to enemy champions and replaces unsafe casts with a validated Ghostly Touch, basic attack, or movement. In the blue-side candidate match, six blinks and three Possession casts committed, with no no-target effect failures in the match-view trace. Rosters and sides differed, so these counts describe each observed run.
+
+The 5v5 viewer queued sound cues. Actual listening remains unverified on this environment. Deathmatch reported an unknown simulation origin, which the current sound gate suppresses.
