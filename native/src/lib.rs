@@ -4,6 +4,29 @@ use std::sync::Mutex;
 type Point = (u64, u64);
 const MOD: &str = "original_tfm2_heroes";
 const CONTROL: &str = "mg_possessed";
+const TOUCH_PENDING: &str = "mg_touch_pending:";
+const TOUCH_RESOLVED: &str = "mg_touch_resolved:";
+
+/// The buff travels with the caster inside each simulation, including the
+/// independent server pre-simulation and match viewer copies.
+fn touch_receipt(
+    s: &StableSim,
+    owner: usize,
+    prefix: &str,
+) -> Option<(String, usize, usize, usize)> {
+    let entity = s.get_entity(owner)?;
+    (0..entity.buff_count())
+        .filter_map(|i| entity.buff_at(i))
+        .find_map(|buff| {
+            let name = buff.name();
+            let mut fields = name.strip_prefix(prefix)?.split(':');
+            let target = fields.next()?.parse().ok()?;
+            let initial_hp = fields.next()?.parse().ok()?;
+            let ceiling = fields.next()?.parse().ok()?;
+            Some((name.to_owned(), target, initial_hp, ceiling))
+        })
+}
+
 fn target(id: usize) -> InputTargetV1 {
     InputTargetV1 {
         kind: InputTargetKindV1::Target.code(),
@@ -250,24 +273,18 @@ impl StableEffectType for Cast {
                 } else {
                     (max * 3 / 100).min(30)
                 };
-                s.deal_damage(
-                    owner,
-                    id,
-                    0,
-                    20 + ap * 30 / 100 + bonus,
-                    AttackTypeV1::Skill,
-                );
-                let loss = hp.saturating_sub(s.get_entity(id).map_or(hp, |v| v.hp().0));
+                let raw = 20 + ap * 30 / 100 + bonus;
+                let receipt = format!("{TOUCH_PENDING}{id}:{hp}:{raw}");
+                if champ {
+                    s.add_buff(owner, &BuffV1::timed(&receipt, 4));
+                }
+                if !s.deal_damage_typed(owner, id, raw, DamageTypeV1::Ap, AttackTypeV1::Skill) {
+                    s.entity_remove_buff(owner, &receipt);
+                    return;
+                }
                 effect(s, owner, "touch", &aim);
                 audio(s, owner, "touch", &aim);
                 voice(s, owner, "touch");
-                if champ {
-                    let cap = s.get_entity(owner).map_or(0, |v| v.hp().1 * 3 / 100);
-                    let heal = (loss * 15 / 100).min(cap);
-                    if heal > 0 {
-                        s.heal(owner, owner, heal);
-                    }
-                }
             }
             Self::Possess => {
                 if has(s, id, CONTROL) || !s.entity_banish(owner, owner, 2, "", "") {
@@ -337,7 +354,43 @@ impl StablePassive for Passive {
         }
         self.cursor = s.kill_log_count();
     }
+    fn on_attack(
+        &mut self,
+        s: &mut StableSim,
+        _: usize,
+        owner: usize,
+        target: usize,
+        damage: &mut usize,
+    ) {
+        let Some((name, victim, hp, raw)) = touch_receipt(s, owner, TOUCH_PENDING) else {
+            return;
+        };
+        if victim != target {
+            return;
+        }
+        let shield = s.get_entity(target).map_or(0, |entity| entity.shield());
+        let ceiling = damage.saturating_sub(shield).min(raw);
+        s.entity_remove_buff(owner, &name);
+        s.add_buff(
+            owner,
+            &BuffV1::timed(&format!("{TOUCH_RESOLVED}{target}:{hp}:{ceiling}"), 4),
+        );
+    }
     fn on_update(&mut self, s: &mut StableSim, _: u64, _: usize, id: usize) {
+        if let Some((name, target, initial_hp, ceiling)) = touch_receipt(s, id, TOUCH_RESOLVED) {
+            let target_hp = s.get_entity(target).map_or(0, |entity| entity.hp().0);
+            let loss = initial_hp.saturating_sub(target_hp).min(ceiling);
+            let cap = s
+                .get_entity(id)
+                .filter(|entity| entity.is_alive())
+                .map_or(0, |entity| entity.hp().1 * 3 / 100);
+            let heal = (loss * 15 / 100).min(cap);
+            if heal > 0 {
+                s.entity_remove_buff(id, &name);
+                s.heal(id, id, heal);
+            }
+        }
+
         let Some(a) = s.get_entity(id) else { return };
         if !a.is_alive() {
             return;
@@ -439,7 +492,7 @@ fn init(host: &StableHost) -> StableMod {
     let mut m = StableMod::new(MOD);
     host.log(
         LogLevel::Info,
-        "Original Heroes Maiden Ghost candidate 0.1.0",
+        "Original Heroes Maiden Ghost candidate 0.1.1",
     );
     m.set_map_customizer(Terrain);
     m.add_player_input_ai(Inputs);
