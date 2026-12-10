@@ -1,0 +1,11 @@
+origin=2 tick=49001 attach maiden=1228 host=1087 origin=(106241, 323000)
+origin=2 tick=49001 follow maiden=1228 host=1087 host_pos=(111930, 382220) maiden_pos=(111930, 382220)
+origin=2 tick=49031 follow maiden=1228 host=1087 host_pos=(115365, 409887) maiden_pos=(115365, 409887)
+origin=2 tick=49031 submit maiden=1228 host=1087 target=20 attack=124 raw=62 d2=3300533 hp=2200
+origin=2 tick=49032 credited attacker=1228 target=20 damage=29
+origin=2 tick=49032 resolved attacker=1228 target=20 hp_before=2200 hp_after=2171
+origin=2 tick=49061 follow maiden=1228 host=1087 host_pos=(111721, 357357) maiden_pos=(111721, 357357)
+origin=2 tick=49091 follow maiden=1228 host=1087 host_pos=(121327, 317257) maiden_pos=(121327, 317257)
+origin=2 tick=49121 follow maiden=1228 host=1087 host_pos=(163381, 301771) maiden_pos=(163381, 301771)
+origin=2 tick=49151 follow maiden=1228 host=1087 host_pos=(197240, 275906) maiden_pos=(197240, 275906)
+origin=2 tick=49180 release maiden=1228 host=1087 spent=true

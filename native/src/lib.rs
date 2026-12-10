@@ -4,6 +4,9 @@ use std::sync::Mutex;
 type Point = (u64, u64);
 const MOD: &str = "original_tfm2_heroes";
 const CONTROL: &str = "mg_possessed";
+const POSSESSION_TICKS: usize = 180;
+const STRIKE_WINDUP: usize = 30;
+const STRIKE_RANGE: u64 = 28_000;
 const TOUCH_PENDING: &str = "mg_touch_pending:";
 const TOUCH_RESOLVED: &str = "mg_touch_resolved:";
 
@@ -94,6 +97,19 @@ fn voice(s: &mut StableSim, owner: usize, key: &str) {
 fn champions<'a>(s: &'a StableSim<'_>) -> impl Iterator<Item = usize> + 'a {
     (0..s.champion_count()).map(|i| s.champion_id_at(i))
 }
+fn nearest_host_ally(s: &StableSim, host: usize) -> Option<(usize, u64)> {
+    let team = s.get_entity(host)?.team();
+    champions(s)
+        .filter(|&id| {
+            id != host
+                && s.get_entity(id).is_some_and(|entity| {
+                    entity.team() == team && entity.is_alive() && entity.is_targetable()
+                })
+        })
+        .map(|id| (id, s.distance_sq(host, id)))
+        .min_by_key(|&(id, distance)| (distance, id))
+}
+
 fn choose(s: &StableSim, owner: usize, ult: bool) -> Option<usize> {
     let team = s.get_entity(owner)?.team();
     let radius: u64 = if ult { 65000 } else { 95000 };
@@ -106,7 +122,11 @@ fn choose(s: &StableSim, owner: usize, ult: bool) -> Option<usize> {
                 && e.is_targetable()
                 && s.is_visible(team, id)
                 && d <= radius * radius
-                && (ult || landing(s, owner, id).is_some()))
+                && if ult {
+                    !has(s, id, CONTROL)
+                } else {
+                    landing(s, owner, id).is_some()
+                })
             .then_some((id, d, e.stat().attack))
         })
         .max_by_key(|(id, d, ad)| {
@@ -290,8 +310,11 @@ impl StableEffectType for Cast {
                 if has(s, id, CONTROL) || !s.entity_banish(owner, owner, 2, "", "") {
                     return;
                 }
-                s.add_buff(owner, &BuffV1::timed(&format!("mg_r_{id}"), 180));
-                s.add_buff(id, &BuffV1::timed(CONTROL, 180));
+                s.add_buff(
+                    owner,
+                    &BuffV1::timed(&format!("mg_r_{id}"), POSSESSION_TICKS),
+                );
+                s.add_buff(id, &BuffV1::timed(CONTROL, POSSESSION_TICKS));
                 effect(s, owner, "entry", &aim);
                 audio(s, owner, "entry", &aim);
                 voice(s, owner, "possess");
@@ -312,7 +335,7 @@ impl StableEffectType for Cast {
     fn expected_cc_time(&self) -> Option<usize> {
         match self {
             Self::Blink => Some(60),
-            Self::Possess => Some(180),
+            Self::Possess => Some(POSSESSION_TICKS),
             _ => None,
         }
     }
@@ -323,6 +346,8 @@ struct Passive {
     cursor: usize,
     host: Option<usize>,
     next_pulse: usize,
+    strike_ready: usize,
+    strike_spent: bool,
     departure: Point,
     last_pos: Point,
 }
@@ -416,16 +441,38 @@ impl StablePassive for Passive {
                 self.departure = p;
                 self.host = Some(h);
                 self.next_pulse = now;
+                self.strike_ready = now + STRIKE_WINDUP;
+                self.strike_spent = false;
             }
             let host = s.get_entity(h).unwrap().pos();
             self.last_pos = host;
-            s.entity_set_pos(id, host.0, host.1);
+            let attached = s.entity_set_pos(id, host.0, host.1);
             s.entity_banish(id, id, 2, "", "");
             if now >= self.next_pulse {
                 effect(s, id, "body_cling", &target(h));
                 effect(s, id, "hold", &target(h));
                 audio(s, id, "hold", &target(h));
                 self.next_pulse = now + 30;
+            }
+            if attached && !self.strike_spent && now >= self.strike_ready {
+                if let Some((victim, distance)) = nearest_host_ally(s, h) {
+                    if distance <= STRIKE_RANGE * STRIKE_RANGE {
+                        let raw = s.get_entity(h).map_or(0, |host| host.stat().attack / 2);
+                        if raw > 0
+                            && s.deal_damage_typed(
+                                id,
+                                victim,
+                                raw,
+                                DamageTypeV1::Ad,
+                                AttackTypeV1::Skill,
+                            )
+                        {
+                            self.strike_spent = true;
+                            effect(s, id, "spectral_strike", &target(victim));
+                            audio(s, id, "swipe", &target(victim));
+                        }
+                    }
+                }
             }
         } else if let Some(h) = self.host.take() {
             s.entity_remove_buff(h, CONTROL);
@@ -458,20 +505,8 @@ impl StablePlayerAi for Inputs {
         let a = s.get_player(player)?.champion()?;
         let id = a.id();
         if has(&s, id, CONTROL) {
-            let ally = champions(&s)
-                .filter(|&i| {
-                    i != id
-                        && s.get_entity(i).is_some_and(|e| {
-                            e.team() == a.team() && e.is_alive() && e.is_targetable()
-                        })
-                })
-                .min_by_key(|&i| (s.distance_sq(id, i), i));
-            if let Some(i) = ally {
-                let shot = InputV1::action(InputKindV1::Attack, target(i));
-                let pos = s.get_entity(i)?.pos();
-                if ctx.is_valid_input(&shot) {
-                    return Some(shot);
-                }
+            if let Some((ally, _)) = nearest_host_ally(&s, id) {
+                let pos = s.get_entity(ally)?.pos();
                 return Some(InputV1::move_to(pos.0, pos.1));
             }
             return Some(InputV1::move_to(a.pos().0, a.pos().1));
@@ -492,7 +527,7 @@ fn init(host: &StableHost) -> StableMod {
     let mut m = StableMod::new(MOD);
     host.log(
         LogLevel::Info,
-        "Original Heroes Maiden Ghost candidate 0.1.1",
+        "Original Heroes Maiden Ghost candidate 0.1.2",
     );
     m.set_map_customizer(Terrain);
     m.add_player_input_ai(Inputs);

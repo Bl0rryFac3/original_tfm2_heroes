@@ -193,6 +193,14 @@
       "tag": "release",
       "z": 2,
       "is_follow": false
+    },
+    {
+      "type": "Animation",
+      "name": "mg_spectral_strike",
+      "anim": "asset/original_tfm2_heroes/effects/swipe",
+      "tag": "play",
+      "z": 3,
+      "is_follow": false
     }
   ],
   "view_buffs": [
