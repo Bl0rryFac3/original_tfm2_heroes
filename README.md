@@ -18,3 +18,15 @@ The mod includes animated sprites, skill effects, and original audio. Champion t
 1. Move any older copy of `original_tfm2_heroes` out of the game’s `mods` folder.
 2. Extract `original_tfm2_heroes_v1.2.0.zip` into `mods`. The mod metadata should be at `mods/original_tfm2_heroes/mod.mod_info`.
 3. Enable **Original TFM2 Heroes** in the Mods menu, restart the game, and check for version **1.2.0**.
+
+## Maiden Ghost showcase
+
+![Maiden Ghost in Original TFM2 Heroes, with her full kit and Possession details](docs/showcase/v1.2.0/Maiden-Ghost-Showcase.png)
+
+[Watch the Maiden Ghost gameplay GIF](https://github.com/Bl0rryFac3/original_tfm2_heroes/releases/download/v1.2.0/Maiden-Ghost-Showcase.gif)
+
+## Original TFM2 Heroes collection
+
+![Original TFM2 Heroes collection featuring Maiden Ghost](docs/showcase/v1.2.0/Original-TFM2-Heroes-Collection.png)
+
+[Watch the collection GIF](https://github.com/Bl0rryFac3/original_tfm2_heroes/releases/download/v1.2.0/Original-TFM2-Heroes-Collection.gif)
