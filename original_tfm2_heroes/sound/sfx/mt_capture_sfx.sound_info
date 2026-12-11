@@ -1,0 +1,9 @@
+{
+  "plays": [
+    {
+      "delay": 0,
+      "clip": "mt_capture_sfx_clip",
+      "volume": 0.47
+    }
+  ]
+}

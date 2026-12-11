@@ -13,6 +13,20 @@
         "x": 0,
         "y": -11
       }
+    },
+    "original_mangtae_harabeoji": {
+      "face": {
+        "x": 11,
+        "y": -37
+      },
+      "center": {
+        "x": 0,
+        "y": -17
+      },
+      "banpick_center": {
+        "x": 0,
+        "y": -12
+      }
     }
   }
 }

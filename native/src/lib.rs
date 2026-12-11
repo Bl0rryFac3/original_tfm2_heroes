@@ -1,3 +1,5 @@
+mod mangtae;
+
 use mod_api_stable::*;
 use std::cmp::Reverse;
 use std::sync::Mutex;
@@ -122,7 +124,7 @@ fn voice(s: &mut StableSim, owner: usize, key: &str) {
     if key == "basic" && has(s, owner, "mg_breath_lock") {
         return;
     }
-    if (0..s.champion_count()).any(|i| has(s, s.champion_id_at(i), "mg_voice_lock")) {
+    if champions(s).any(|id| has(s, id, "mg_voice_lock") || has(s, id, "mt_voice_lock")) {
         return;
     }
     if s.play_sfx(&format!("mg_voice_{key}"), owner, &target(owner)) {
@@ -186,18 +188,20 @@ type Layout = (Vec<Point>, Walls);
 static MAPS: Mutex<Vec<Layout>> = Mutex::new(Vec::new());
 struct Terrain;
 impl StableMapCustomizer for Terrain {
-    fn customize(&self, _: Option<GameModeKindV1>, doc: &mut StableJsonDoc) {
+    fn customize(&self, mode: Option<GameModeKindV1>, doc: &mut StableJsonDoc) {
         let Some(walls) = doc
             .get_json("walls")
             .and_then(|x| serde_json::from_str::<Walls>(&x).ok())
         else {
             return;
         };
-        let Some(towers) = doc
+        let towers = match doc
             .get_json("towers")
             .and_then(|x| serde_json::from_str::<Vec<serde_json::Value>>(&x).ok())
-        else {
-            return;
+        {
+            Some(towers) => towers,
+            None if mode == Some(GameModeKindV1::DeathMatch) => Vec::new(),
+            None => return,
         };
         let mut positions = Vec::new();
         for t in towers {
@@ -743,6 +747,7 @@ fn init(host: &StableHost) -> StableMod {
         m.add_native_effect(format!("{MOD}:{name}"), cast);
     }
     m.add_native_passive(format!("{MOD}:resentment"), Passive::default());
+    mangtae::register(&mut m);
     m
 }
 declare_stable_mod!(init, requires = 13);

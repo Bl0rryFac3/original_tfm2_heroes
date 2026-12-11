@@ -1,0 +1,220 @@
+{
+  "id": "original_mangtae_harabeoji",
+  "category": "Tank",
+  "tags": [
+    "AD",
+    "Melee"
+  ],
+  "stat": {
+    "hp": 1080,
+    "attack": 78,
+    "magic_power": 0,
+    "defence": 36,
+    "magic_resistance": 27,
+    "move_speed": 965,
+    "hp_regen": 0,
+    "stack": 0,
+    "crit_chance": 0
+  },
+  "growth": {
+    "hp": 110,
+    "attack": 6,
+    "magic_power": 0,
+    "defence": 8,
+    "magic_resistance": 5,
+    "move_speed": 8,
+    "hp_regen": 0,
+    "stack": 0,
+    "crit_chance": 0
+  },
+  "sprite": "asset/original_tfm2_heroes/sprite/mangtae",
+  "anim_prefix": "",
+  "passive": {
+    "passive_ref": "original_tfm2_heroes:mt_burden"
+  },
+  "view_effects": [
+    {
+      "type": "Animation",
+      "name": "mt_swing_hit",
+      "anim": "asset/original_tfm2_heroes/effects/mt_swing_hit",
+      "tag": "play",
+      "z": 4,
+      "is_follow": false
+    },
+    {
+      "type": "Animation",
+      "name": "mt_snatch_hit",
+      "anim": "asset/original_tfm2_heroes/effects/mt_snatch_hit",
+      "tag": "play",
+      "z": 5,
+      "is_follow": true
+    },
+    {
+      "type": "Animation",
+      "name": "mt_rattle_hit",
+      "anim": "asset/original_tfm2_heroes/effects/mt_rattle_hit",
+      "tag": "play",
+      "z": 4,
+      "is_follow": true
+    },
+    {
+      "type": "Animation",
+      "name": "mt_burden_gain",
+      "anim": "asset/original_tfm2_heroes/effects/mt_burden_gain",
+      "tag": "play",
+      "z": 5,
+      "is_follow": true
+    },
+    {
+      "type": "Animation",
+      "name": "mt_capture_hit",
+      "anim": "asset/original_tfm2_heroes/effects/mt_capture_hit",
+      "tag": "play",
+      "z": 4,
+      "is_follow": false
+    },
+    {
+      "type": "Animation",
+      "name": "mt_release_hit",
+      "anim": "asset/original_tfm2_heroes/effects/mt_release_hit",
+      "tag": "play",
+      "z": 4,
+      "is_follow": false
+    },
+    {
+      "type": "Animation",
+      "name": "mt_fear_hit",
+      "anim": "asset/original_tfm2_heroes/effects/mt_fear_hit",
+      "tag": "play",
+      "z": 5,
+      "is_follow": true
+    },
+    {
+      "type": "Animation",
+      "name": "mt_snatch_hit_left",
+      "anim": "asset/original_tfm2_heroes/effects/mt_snatch_hit_left",
+      "tag": "play",
+      "z": 4,
+      "is_follow": true
+    },
+    {
+      "type": "Animation",
+      "name": "mt_rattle_hit_left",
+      "anim": "asset/original_tfm2_heroes/effects/mt_rattle_hit_left",
+      "tag": "play",
+      "z": 4,
+      "is_follow": true
+    },
+    {
+      "type": "Animation",
+      "name": "mt_parked",
+      "anim": "asset/original_tfm2_heroes/effects/mt_parked",
+      "tag": "play",
+      "z": 5,
+      "is_follow": false
+    }
+  ],
+  "view_buffs": [
+    {
+      "type": "Animated",
+      "name": "mt_burden_1",
+      "anim": "asset/original_tfm2_heroes/effects/mt_burden_1",
+      "tag": "play",
+      "z": 5
+    },
+    {
+      "type": "Animated",
+      "name": "mt_burden_2",
+      "anim": "asset/original_tfm2_heroes/effects/mt_burden_2",
+      "tag": "play",
+      "z": 5
+    },
+    {
+      "type": "Animated",
+      "name": "mt_burden_3",
+      "anim": "asset/original_tfm2_heroes/effects/mt_burden_3",
+      "tag": "play",
+      "z": 5
+    },
+    {
+      "type": "Animated",
+      "name": "mt_carrying",
+      "anim": "asset/original_tfm2_heroes/effects/mt_carrying",
+      "tag": "play",
+      "z": 5
+    }
+  ],
+  "attack": {
+    "action_name": "attack",
+    "duration": 36,
+    "start_timing": 17,
+    "cooltime": 72,
+    "range": 22000,
+    "casting_type": "Targeting",
+    "casting_target": "Enemy",
+    "cancelable": false,
+    "can_use_with_move": false,
+    "attack_type": "BaseAttack",
+    "effect": {
+      "type": "Native",
+      "effect_ref": "original_tfm2_heroes:mt_swing"
+    },
+    "description": "#asset/base/text/champion?description.original_mangtae_harabeoji.attack"
+  },
+  "skill": {
+    "action_name": "skill",
+    "duration": 36,
+    "start_timing": 10,
+    "cooltime": 480,
+    "range": 38000,
+    "casting_type": "Targeting",
+    "casting_target": "EnemyChampion",
+    "cancelable": false,
+    "can_use_with_move": false,
+    "attack_type": "Skill",
+    "effect": {
+      "type": "Native",
+      "effect_ref": "original_tfm2_heroes:mt_snatch"
+    },
+    "description": "#asset/base/text/champion?description.original_mangtae_harabeoji.skill"
+  },
+  "skill2": {
+    "action_name": "skill2",
+    "duration": 36,
+    "start_timing": 16,
+    "cooltime": 420,
+    "range": 38000,
+    "casting_type": "Targeting",
+    "casting_target": "EnemyWithoutTower",
+    "cancelable": false,
+    "can_use_with_move": false,
+    "attack_type": "Skill",
+    "effect": {
+      "type": "Native",
+      "effect_ref": "original_tfm2_heroes:mt_rattle"
+    },
+    "description": "#asset/base/text/champion?description.original_mangtae_harabeoji.skill2"
+  },
+  "ult": {
+    "action_name": "ult",
+    "duration": 40,
+    "start_timing": 18,
+    "cooltime": 1140,
+    "range": 40000,
+    "casting_type": "Targeting",
+    "casting_target": "EnemyChampion",
+    "cancelable": false,
+    "can_use_with_move": false,
+    "attack_type": "Skill",
+    "effect": {
+      "type": "Native",
+      "effect_ref": "original_tfm2_heroes:mt_capture"
+    },
+    "description": "#asset/base/text/champion?description.original_mangtae_harabeoji.ult"
+  },
+  "skill_icons": [
+    "asset/original_tfm2_heroes/icons/mt_skill",
+    "asset/original_tfm2_heroes/icons/mt_skill2",
+    "asset/original_tfm2_heroes/icons/mt_ult"
+  ]
+}
