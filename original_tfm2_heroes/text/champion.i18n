@@ -7,7 +7,7 @@
         "passive": "<#5ad0e6ff>Resentment<> — Each champion death while she lives grants 8% magic power and attack speed, up to 6 stacks.",
         "skill": "<#5ad0e6ff>Presence Behind<> — Blinks behind the farthest eligible enemy champion, dealing magic damage and inflicting Fear for 1s.  <#a994f7ff>60 + 55% AP<>",
         "skill2": "<#5ad0e6ff>Ghostly Touch<> — Deals magic damage plus 3% of the target’s max HP (bonus capped at 30 against non-champions). On champion hits, heals for 15% of HP lost, up to 3% of her max HP.  <#a994f7ff>20 + 30% AP<>",
-        "ult": "<#5ad0e6ff>Possession<> — Enters the enemy champion with the highest attack power in range for up to 3s and directs them toward an ally. Maiden stays attached as the host moves. She can strike one nearby teammate of the host for 50% of the host’s Attack as physical damage. Maiden gets credit."
+        "ult": "<#5ad0e6ff>Possession<> — Possesses the highest-Attack enemy in range for 10s. Steers for 3s and drains 1% of the host’s max HP as magic damage each second. Can strike an ally of the host once for 50% of the host’s Attack as physical damage and Fear one for 1s after a warning. Killing or assisting on the host refunds 90% of the remaining cooldown."
       }
     },
     "skill_name": {
@@ -28,7 +28,7 @@
         "passive": "<#5ad0e6ff>한<> — 생존 중 챔피언이 사망할 때마다 주문력과 공격 속도가 8%씩 증가한다. 최대 6회 중첩된다.",
         "skill": "<#5ad0e6ff>등 뒤의 기척<> — 조건을 만족하는 가장 먼 적 챔피언 뒤로 순간이동해 마법 피해를 입히고 1초 동안 공포에 빠뜨린다.  <#a994f7ff>60 + 55% AP<>",
         "skill2": "<#5ad0e6ff>귀신의 손길<> — 마법 피해에 대상 최대 체력의 3%를 더한다. 챔피언 외 대상에게는 추가 피해가 최대 30이다. 챔피언이 잃은 체력의 15%만큼 회복하며 회복량은 자신 최대 체력의 3%를 넘지 않는다.  <#a994f7ff>20 + 30% AP<>",
-        "ult": "<#5ad0e6ff>빙의<> — 사거리 내 공격력이 가장 높은 적 챔피언에게 최대 3초 동안 빙의해 그 대상의 아군 쪽으로 이끈다. 숙주가 이동하는 동안에도 빙의가 유지된다. 숙주 주변의 아군 한 명에게 숙주 공격력의 50%에 해당하는 물리 피해를 한 번 입힌다. 피해는 처녀귀신에게 귀속된다."
+        "ult": "<#5ad0e6ff>빙의<> — 공격력이 가장 높은 사거리 내 적 챔피언에게 10초간 빙의한다. 처음 3초 동안 이동을 조종하며 매초 숙주 최대 체력의 1%를 마법 피해로 입힌다. 주변의 숙주 아군에게 숙주 공격력의 50%만큼 물리 피해를 한 번 입히고, 예고 후 한 명을 1초간 공포에 빠뜨릴 수 있다. 숙주 처치나 어시스트 시 남은 재사용 대기시간의 90%를 돌려받는다."
       }
     },
     "skill_name": {
@@ -49,7 +49,7 @@
         "passive": "<#5ad0e6ff>怨恨<> — 自身の生存中にチャンピオンが倒れるたび、魔力と攻撃速度が8%上昇する。最大6スタック。",
         "skill": "<#5ad0e6ff>背後の気配<> — 条件を満たす最も遠い敵チャンピオンの背後に瞬間移動し、魔法ダメージと1秒間の恐怖を与える。  <#a994f7ff>60 + 55% AP<>",
         "skill2": "<#5ad0e6ff>亡霊の手<> — 魔法ダメージに対象の最大HPの3%を加算する。チャンピオン以外への加算は最大30。敵チャンピオンが失ったHPの15%を回復する。回復量は自身の最大HPの3%まで。  <#a994f7ff>20 + 30% AP<>",
-        "ult": "<#5ad0e6ff>憑依<> — 範囲内で攻撃力が最も高い敵チャンピオンに最大3秒間憑依し、宿主の味方へと向かわせる。 宿主が移動しても憑依は続く。宿主の近くにいる味方1体に宿主の攻撃力の50%の物理ダメージを1回与える。ダメージは亡霊に帰属する。"
+        "ult": "<#5ad0e6ff>憑依<> — 範囲内で攻撃力が最も高い敵に10秒間憑依する。最初の3秒間は移動を操り、毎秒最大HPの1%の魔法ダメージを宿主に与える。近くの宿主の味方1体に攻撃力の50%の物理ダメージを1回与え、予兆後に1秒間の恐怖を与えられる。宿主のキルまたはアシストで残りクールダウンの90%を短縮する。"
       }
     },
     "skill_name": {
@@ -70,7 +70,7 @@
         "passive": "<#5ad0e6ff>怨恨<> — 自身存活时，每有一名英雄阵亡，法术强度和攻击速度提高8%，最多叠加6层。",
         "skill": "<#5ad0e6ff>身后魅影<> — 瞬移至最远的可选敌方英雄身后，造成魔法伤害并使其恐惧1秒。  <#a994f7ff>60 + 55% AP<>",
         "skill2": "<#5ad0e6ff>幽灵之触<> — 造成魔法伤害，并附加目标最大生命值3%的伤害（对非英雄最多附加30）。命中英雄时，回复其实际损失生命值的15%，最多回复自身最大生命值的3%。  <#a994f7ff>20 + 30% AP<>",
-        "ult": "<#5ad0e6ff>附身<> — 附身于范围内攻击力最高的敌方英雄，持续最多3秒，引导宿主靠近其队友。 宿主移动时附身持续。对宿主附近的一名队友发动一次幽灵打击，造成相当于宿主攻击力50%的物理伤害。伤害归属处女鬼。"
+        "ult": "<#5ad0e6ff>附身<> — 附身于范围内攻击力最高的敌方英雄10秒，前3秒控制其移动，每秒对宿主造成其最大生命值1%的魔法伤害。可对宿主附近的一名队友造成宿主攻击力50%的物理伤害，并在预警后使一名队友恐惧1秒，各限一次。击杀宿主或取得助攻时，返还90%的剩余冷却时间。"
       }
     },
     "skill_name": {
@@ -91,7 +91,7 @@
         "passive": "<#5ad0e6ff>怨恨<> — 自身存活時，每有一名英雄陣亡，魔法攻擊與攻擊速度提高8%，最多疊加6層。",
         "skill": "<#5ad0e6ff>身後魅影<> — 瞬移至最遠的可選敵方英雄身後，造成魔法傷害並使其恐懼1秒。  <#a994f7ff>60 + 55% AP<>",
         "skill2": "<#5ad0e6ff>幽靈之觸<> — 造成魔法傷害，並附加目標最大生命值3%的傷害（對非英雄最多附加30）。命中英雄時，回復其實際損失生命值的15%，最多回復自身最大生命值的3%。  <#a994f7ff>20 + 30% AP<>",
-        "ult": "<#5ad0e6ff>附身<> — 附身於範圍內攻擊力最高的敵方英雄，持續最多3秒，引導宿主靠近其隊友。 宿主移動時附身持續。對宿主附近的一名隊友發動一次幽靈打擊，造成相當於宿主攻擊力50%的物理傷害。傷害歸屬處女鬼。"
+        "ult": "<#5ad0e6ff>附身<> — 附身於範圍內攻擊力最高的敵方英雄10秒，前3秒控制其移動，每秒對宿主造成其最大生命值1%的魔法傷害。可對宿主附近的一名隊友造成宿主攻擊力50%的物理傷害，並在預警後使一名隊友恐懼1秒，各限一次。擊殺宿主或取得助攻時，返還90%的剩餘冷卻時間。"
       }
     },
     "skill_name": {
@@ -112,7 +112,7 @@
         "passive": "<#5ad0e6ff>Rancœur<> — Tant qu’elle vit, chaque mort de champion augmente sa puissance magique et sa vitesse d’attaque de 8 %, jusqu’à 6 cumuls.",
         "skill": "<#5ad0e6ff>Présence dans le dos<> — Se téléporte derrière le champion ennemi admissible le plus éloigné, inflige des dégâts magiques et l’effraie pendant 1 s.  <#a994f7ff>60 + 55% AP<>",
         "skill2": "<#5ad0e6ff>Toucher spectral<> — Inflige des dégâts magiques augmentés de 3 % des PV max de la cible (bonus limité à 30 contre les autres unités). Récupère 15 % des PV perdus par un champion touché, dans la limite de 3 % de ses propres PV max.  <#a994f7ff>20 + 30% AP<>",
-        "ult": "<#5ad0e6ff>Possession<> — Possède le champion ennemi à portée ayant la plus grande puissance d’attaque pendant un maximum de 3 s et le dirige vers un de ses alliés. Elle reste attachée au champion possédé pendant ses déplacements. Elle peut frapper une fois un allié proche de ce champion et lui infliger des dégâts physiques égaux à 50 % de la puissance d’attaque du champion possédé. Les dégâts sont attribués à la Revenante."
+        "ult": "<#5ad0e6ff>Possession<> — Possède 10 s l’ennemi à portée ayant le plus d’Attaque et le dirige 3 s. Lui inflige 1 % de ses PV max en dégâts magiques par seconde. Peut frapper un allié de l’hôte une fois pour 50 % de son Attaque en dégâts physiques et lui infliger Peur 1 s après un signal. Éliminer l’hôte ou y assister rend 90 % du délai restant."
       }
     },
     "skill_name": {
@@ -133,7 +133,7 @@
         "passive": "<#5ad0e6ff>Затаённая обида<> — Пока дева жива, каждая гибель чемпиона повышает её силу магии и скорость атаки на 8%. Эффект складывается до 6 раз.",
         "skill": "<#5ad0e6ff>За спиной<> — Перемещается за спину самой дальней доступной цели среди вражеских чемпионов, наносит магический урон и пугает её на 1 с.  <#a994f7ff>60 + 55% AP<>",
         "skill2": "<#5ad0e6ff>Касание духа<> — Наносит магический урон с прибавкой в 3% от максимального здоровья цели (до 30 против прочих целей). Восстанавливает 15% здоровья, потерянного поражённым чемпионом, но не более 3% от собственного максимума.  <#a994f7ff>20 + 30% AP<>",
-        "ult": "<#5ad0e6ff>Одержимость<> — До 3 с управляет вражеским чемпионом с наибольшей силой атаки в радиусе действия и направляет его к союзнику. Дева остаётся с носителем во время его движения. Она может один раз ударить ближайшего союзника носителя, нанеся физический урон в размере 50% силы атаки носителя. Урон засчитывается деве."
+        "ult": "<#5ad0e6ff>Одержимость<> — Вселяется на 10 с во врага с наибольшей силой атаки в радиусе действия. Управляет его движением 3 с и наносит 1% его макс. здоровья магическим уроном в секунду. Может один раз ударить союзника носителя на 50% его силы атаки физическим уроном и напугать на 1 с после предупреждения. Убийство носителя или помощь возвращает 90% оставшейся перезарядки."
       }
     },
     "skill_name": {
@@ -154,7 +154,7 @@
         "passive": "<#5ad0e6ff>Oán Hận<> — Khi Ma Nữ còn sống, mỗi tướng ngã xuống tăng cho cô 8% sức mạnh phép thuật và tốc độ đánh, cộng dồn tối đa 6 lần.",
         "skill": "<#5ad0e6ff>Bóng Sau Lưng<> — Dịch chuyển ra sau tướng địch hợp lệ xa nhất, gây sát thương phép và khiến mục tiêu hoảng sợ trong 1 giây.  <#a994f7ff>60 + 55% AP<>",
         "skill2": "<#5ad0e6ff>Cái Chạm U Linh<> — Gây sát thương phép và thêm 3% máu tối đa của mục tiêu (tối đa 30 sát thương cộng thêm lên đơn vị khác tướng). Hồi 15% lượng máu tướng địch thực mất, tối đa 3% máu tối đa của Ma Nữ.  <#a994f7ff>20 + 30% AP<>",
-        "ult": "<#5ad0e6ff>Nhập Hồn<> — Nhập vào tướng địch có sức tấn công cao nhất trong tầm trong tối đa 3 giây và điều khiển vật chủ tiến về phía đồng đội của nó. Ma Nữ bám theo khi vật chủ di chuyển. Cô có thể đánh một đồng đội ở gần vật chủ đúng một lần, gây sát thương vật lý bằng 50% sức tấn công của vật chủ. Sát thương được tính cho Ma Nữ."
+        "ult": "<#5ad0e6ff>Nhập Hồn<> — Nhập vào tướng địch có sức tấn công cao nhất trong tầm trong 10 giây. Điều khiển di chuyển 3 giây đầu và gây sát thương phép bằng 1% máu tối đa của vật chủ mỗi giây. Có thể đánh một đồng đội của vật chủ một lần với 50% sức tấn công của vật chủ dưới dạng sát thương vật lý và gây hoảng sợ 1 giây sau cảnh báo. Hạ gục hoặc hỗ trợ hạ gục vật chủ hoàn lại 90% hồi chiêu còn lại."
       }
     },
     "skill_name": {

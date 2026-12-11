@@ -4,7 +4,15 @@ use std::sync::Mutex;
 type Point = (u64, u64);
 const MOD: &str = "original_tfm2_heroes";
 const CONTROL: &str = "mg_possessed";
-const POSSESSION_TICKS: usize = 180;
+const ATTACHED: &str = "mg_host_attachment";
+const HOST_LINK: &str = "mg_host_link_";
+const POSSESSION_TICKS: usize = 600;
+const CONTROL_TICKS: usize = 180;
+const DRAIN_INTERVAL: usize = 60;
+const FEAR_DELAY: usize = 60;
+const FEAR_WARNING: usize = 24;
+const FEAR_TICKS: u64 = 60;
+const FEAR_RANGE: u64 = 38_000;
 const STRIKE_WINDUP: usize = 30;
 const STRIKE_RANGE: u64 = 28_000;
 const TOUCH_PENDING: &str = "mg_touch_pending:";
@@ -55,6 +63,22 @@ fn has(s: &StableSim, id: usize, name: &str) -> bool {
             .any(|b| b.name() == name)
     })
 }
+fn host_link(s: &StableSim, host: usize) -> Option<usize> {
+    let entity = s.get_entity(host)?;
+    (0..entity.buff_count())
+        .filter_map(|i| entity.buff_at(i))
+        .find_map(|buff| buff.name().strip_prefix(HOST_LINK)?.parse().ok())
+}
+
+fn clear_host(s: &mut StableSim, owner: usize, host: usize) {
+    // A fresh Possession may start on this host on the expiry tick.
+    if host_link(s, host).is_none_or(|current| current == owner) {
+        s.entity_remove_buff(host, ATTACHED);
+        s.entity_remove_buff(host, CONTROL);
+        s.entity_remove_buff(host, &format!("{HOST_LINK}{owner}"));
+    }
+}
+
 fn audio(s: &mut StableSim, owner: usize, key: &str, input: &InputTargetV1) {
     if !matches!(
         s.sim_origin()
@@ -123,7 +147,7 @@ fn choose(s: &StableSim, owner: usize, ult: bool) -> Option<usize> {
                 && s.is_visible(team, id)
                 && d <= radius * radius
                 && if ult {
-                    !has(s, id, CONTROL)
+                    !has(s, id, ATTACHED)
                 } else {
                     landing(s, owner, id).is_some()
                 })
@@ -307,14 +331,19 @@ impl StableEffectType for Cast {
                 voice(s, owner, "touch");
             }
             Self::Possess => {
-                if has(s, id, CONTROL) || !s.entity_banish(owner, owner, 2, "", "") {
+                if has(s, id, ATTACHED) || !s.entity_banish(owner, owner, 2, "", "") {
                     return;
                 }
                 s.add_buff(
                     owner,
                     &BuffV1::timed(&format!("mg_r_{id}"), POSSESSION_TICKS),
                 );
-                s.add_buff(id, &BuffV1::timed(CONTROL, POSSESSION_TICKS));
+                s.add_buff(id, &BuffV1::timed(ATTACHED, POSSESSION_TICKS));
+                s.add_buff(
+                    id,
+                    &BuffV1::timed(&format!("{HOST_LINK}{owner}"), POSSESSION_TICKS),
+                );
+                s.add_buff(id, &BuffV1::timed(CONTROL, CONTROL_TICKS));
                 effect(s, owner, "entry", &aim);
                 audio(s, owner, "entry", &aim);
                 voice(s, owner, "possess");
@@ -335,23 +364,182 @@ impl StableEffectType for Cast {
     fn expected_cc_time(&self) -> Option<usize> {
         match self {
             Self::Blink => Some(60),
-            Self::Possess => Some(POSSESSION_TICKS),
+            Self::Possess => Some(CONTROL_TICKS),
             _ => None,
         }
     }
 }
+#[derive(Clone, Copy)]
+enum RideFear {
+    Waiting,
+    Warning(usize),
+    Spent,
+}
+
+#[derive(Clone)]
+struct Ride {
+    owner: usize,
+    host: usize,
+    start: usize,
+    host_lane: Option<u32>,
+    next_drain: usize,
+    next_pulse: usize,
+    strike_spent: bool,
+    fear: RideFear,
+    departure: Point,
+    last_pos: Point,
+}
+
+impl Ride {
+    fn update(&mut self, s: &mut StableSim, host_pos: Point, now: usize) {
+        let owner = self.owner;
+        let age = now.saturating_sub(self.start);
+        self.last_pos = host_pos;
+        let attached = s.entity_set_pos(owner, host_pos.0, host_pos.1);
+        s.entity_banish(owner, owner, 2, "", "");
+
+        if now >= self.next_pulse {
+            audio(s, owner, "hold", &target(self.host));
+            self.next_pulse = now + 30;
+        }
+        if !attached {
+            return;
+        }
+        if now >= self.next_drain {
+            self.next_drain = now + DRAIN_INTERVAL;
+            if let Some(host) = s.get_entity(self.host).filter(|host| host.is_targetable()) {
+                let damage = (host.hp().1 / 100).max(1);
+                s.deal_damage_typed(
+                    owner,
+                    self.host,
+                    damage,
+                    DamageTypeV1::Ap,
+                    AttackTypeV1::Skill,
+                );
+            }
+        }
+
+        let nearby = nearest_host_ally(s, self.host);
+        if !self.strike_spent && age >= STRIKE_WINDUP {
+            if let Some((victim, _)) =
+                nearby.filter(|(_, distance)| *distance <= STRIKE_RANGE * STRIKE_RANGE)
+            {
+                let raw = s
+                    .get_entity(self.host)
+                    .map_or(0, |host| host.stat().attack / 2);
+                if raw > 0
+                    && s.deal_damage_typed(
+                        owner,
+                        victim,
+                        raw,
+                        DamageTypeV1::Ad,
+                        AttackTypeV1::Skill,
+                    )
+                {
+                    self.strike_spent = true;
+                    effect(s, owner, "spectral_strike", &target(victim));
+                    audio(s, owner, "swipe", &target(victim));
+                }
+            }
+        }
+
+        let threatened = nearby.filter(|(_, distance)| *distance <= FEAR_RANGE * FEAR_RANGE);
+        match self.fear {
+            RideFear::Waiting
+                if age >= FEAR_DELAY
+                    && age + FEAR_WARNING + 1 < POSSESSION_TICKS
+                    && threatened.is_some() =>
+            {
+                self.fear = RideFear::Warning(now + FEAR_WARNING);
+                effect(s, owner, "possession_fear_warning", &target(self.host));
+                audio(s, owner, "depart", &target(self.host));
+            }
+            RideFear::Warning(at) if now >= at => {
+                self.fear = RideFear::Spent;
+                if let Some((victim, _)) = threatened {
+                    let Some(enemy) = s.get_entity(victim) else {
+                        return;
+                    };
+                    let (x, y) = enemy.pos();
+                    let dx = x as i64 - host_pos.0 as i64;
+                    let dy = y as i64 - host_pos.1 as i64;
+                    s.apply_cc(
+                        victim,
+                        &CcV1 {
+                            kind: CcKindV1::Fear.code(),
+                            tick: FEAR_TICKS,
+                            dx: if dx == 0 && dy == 0 { 1 } else { dx },
+                            dy,
+                            ..Default::default()
+                        },
+                    );
+                    effect(s, owner, "fear", &target(victim));
+                    audio(s, owner, "arrive", &target(victim));
+                }
+            }
+            _ => {}
+        }
+    }
+}
+
+#[derive(Clone, Copy)]
+struct HostDeath {
+    lane: u32,
+    observed: usize,
+}
+
 #[derive(Clone, Default)]
 struct Passive {
     count: usize,
     cursor: usize,
-    host: Option<usize>,
-    next_pulse: usize,
-    strike_ready: usize,
-    strike_spent: bool,
-    departure: Point,
-    last_pos: Point,
+    ride: Option<Ride>,
+    host_death: Option<HostDeath>,
 }
 impl Passive {
+    fn refund_on_host_takedown(
+        &mut self,
+        s: &mut StableSim,
+        player: usize,
+        owner: usize,
+        team: usize,
+        kills: std::ops::Range<usize>,
+    ) {
+        let Some(death) = self.host_death else { return };
+        let now = s.tick();
+        if now.saturating_sub(death.observed) > 2 {
+            self.host_death = None;
+            return;
+        }
+        let Some(lane) = s
+            .get_player(player)
+            .and_then(|p| p.lane())
+            .map(|lane| lane.code())
+        else {
+            return;
+        };
+        let credited = kills.filter_map(|i| s.kill_log_at(i)).any(|entry| {
+            let assistants = &entry.assist_positions
+                [..(entry.assist_count as usize).min(entry.assist_positions.len())];
+            entry.tick.abs_diff(death.observed) <= 1
+                && entry.killer_team == team
+                && entry.killed_position == death.lane
+                && (entry.killer_position == lane || assistants.contains(&lane))
+        });
+        if !credited {
+            return;
+        }
+        self.host_death = None;
+        if let Some(clock) = s
+            .get_entity(owner)
+            .and_then(|entity| entity.cooldown(SkillSlotV1::Ult))
+        {
+            let reduction = clock.remaining - clock.remaining.div_ceil(10);
+            if reduction > 0 {
+                s.entity_reduce_cooldown(owner, SkillSlotV1::Ult, reduction);
+            }
+        }
+    }
+
     fn stacks(&self, s: &mut StableSim, id: usize) {
         for n in 1..=6 {
             s.entity_remove_buff(id, &format!("mg_stacks_{n}"));
@@ -370,12 +558,14 @@ impl StablePassive for Passive {
     }
     fn on_spawn(&mut self, s: &mut StableSim, _: usize, id: usize) {
         self.cursor = s.kill_log_count();
-        self.host = None;
+        self.ride = None;
+        self.host_death = None;
         self.stacks(s, id);
     }
     fn on_dead(&mut self, s: &mut StableSim, _: usize) {
-        if let Some(id) = self.host.take() {
-            s.entity_remove_buff(id, CONTROL);
+        if let Some(ride) = self.ride.take() {
+            clear_host(s, ride.owner, ride.host);
+            effect(s, ride.owner, "release", &point(ride.last_pos));
         }
         self.cursor = s.kill_log_count();
     }
@@ -401,7 +591,7 @@ impl StablePassive for Passive {
             &BuffV1::timed(&format!("{TOUCH_RESOLVED}{target}:{hp}:{ceiling}"), 4),
         );
     }
-    fn on_update(&mut self, s: &mut StableSim, _: u64, _: usize, id: usize) {
+    fn on_update(&mut self, s: &mut StableSim, _: u64, player: usize, id: usize) {
         if let Some((name, target, initial_hp, ceiling)) = touch_receipt(s, id, TOUCH_RESOLVED) {
             let target_hp = s.get_entity(target).map_or(0, |entity| entity.hp().0);
             let loss = initial_hp.saturating_sub(target_hp).min(ceiling);
@@ -425,6 +615,8 @@ impl StablePassive for Passive {
             .find_map(|b| b.name().strip_prefix("mg_r_")?.parse::<usize>().ok());
         let p = a.pos();
         let now = s.tick();
+        let team = a.team();
+        let previous = self.cursor;
         let n = s.kill_log_count();
         let old = self.count;
         self.count = (self.count + n.saturating_sub(self.cursor)).min(6);
@@ -434,55 +626,54 @@ impl StablePassive for Passive {
             effect(s, id, "gain", &target(id));
             audio(s, id, "gain", &target(id));
         }
-        if let Some(h) =
-            live.filter(|h| s.get_entity(*h).is_some_and(|e| e.is_alive()) && has(s, *h, CONTROL))
-        {
-            if self.host != Some(h) {
-                self.departure = p;
-                self.host = Some(h);
-                self.next_pulse = now;
-                self.strike_ready = now + STRIKE_WINDUP;
-                self.strike_spent = false;
+        let attachment = live.and_then(|host| {
+            let entity = s.get_entity(host)?;
+            (entity.is_alive() && has(s, host, ATTACHED) && host_link(s, host) == Some(id))
+                .then(|| (host, entity.pos()))
+        });
+        if let Some((host, host_pos)) = attachment {
+            let ride = self.ride.get_or_insert_with(|| Ride {
+                owner: id,
+                host,
+                start: now,
+                host_lane: (0..s.player_count())
+                    .filter_map(|index| s.player_at(index))
+                    .find(|p| p.champion().is_some_and(|champion| champion.id() == host))
+                    .and_then(|p| p.lane())
+                    .map(|lane| lane.code()),
+                next_drain: now,
+                next_pulse: now,
+                strike_spent: false,
+                fear: RideFear::Waiting,
+                departure: p,
+                last_pos: host_pos,
+            });
+            ride.update(s, host_pos, now);
+        } else if let Some(ride) = self.ride.take() {
+            if !s.get_entity(ride.host).is_some_and(|host| host.is_alive()) {
+                // Death can become visible a tick before the kill log is updated.
+                self.host_death = ride.host_lane.map(|lane| HostDeath {
+                    lane,
+                    observed: now,
+                });
             }
-            let host = s.get_entity(h).unwrap().pos();
-            self.last_pos = host;
-            let attached = s.entity_set_pos(id, host.0, host.1);
-            s.entity_banish(id, id, 2, "", "");
-            if now >= self.next_pulse {
-                effect(s, id, "body_cling", &target(h));
-                effect(s, id, "hold", &target(h));
-                audio(s, id, "hold", &target(h));
-                self.next_pulse = now + 30;
-            }
-            if attached && !self.strike_spent && now >= self.strike_ready {
-                if let Some((victim, distance)) = nearest_host_ally(s, h) {
-                    if distance <= STRIKE_RANGE * STRIKE_RANGE {
-                        let raw = s.get_entity(h).map_or(0, |host| host.stat().attack / 2);
-                        if raw > 0
-                            && s.deal_damage_typed(
-                                id,
-                                victim,
-                                raw,
-                                DamageTypeV1::Ad,
-                                AttackTypeV1::Skill,
-                            )
-                        {
-                            self.strike_spent = true;
-                            effect(s, id, "spectral_strike", &target(victim));
-                            audio(s, id, "swipe", &target(victim));
-                        }
-                    }
-                }
-            }
-        } else if let Some(h) = self.host.take() {
-            s.entity_remove_buff(h, CONTROL);
-            s.entity_remove_buff(id, &format!("mg_r_{h}"));
-            let dest = landing_from(s, id, self.departure, self.last_pos).unwrap_or(self.departure);
+            clear_host(s, id, ride.host);
+            s.entity_remove_buff(id, &format!("mg_r_{}", ride.host));
+            let host_pos = s
+                .get_entity(ride.host)
+                .map_or(ride.last_pos, |host| host.pos());
+            let dest = landing_from(s, id, ride.departure, host_pos).unwrap_or(ride.departure);
             s.entity_set_pos(id, dest.0, dest.1);
-            effect(s, id, "release", &point(self.last_pos));
-            effect(s, id, "body_release", &point(dest));
-            audio(s, id, "release", &point(self.last_pos));
+            let peel = if dest.0 < host_pos.0 {
+                "peel_left"
+            } else {
+                "peel_right"
+            };
+            effect(s, id, "release", &point(host_pos));
+            effect(s, id, peel, &point(host_pos));
+            audio(s, id, "release", &point(host_pos));
         }
+        self.refund_on_host_takedown(s, player, id, team, previous..n);
     }
 }
 struct Inputs;
@@ -541,7 +732,7 @@ fn init(host: &StableHost) -> StableMod {
     let mut m = StableMod::new(MOD);
     host.log(
         LogLevel::Info,
-        "Original Heroes Maiden Ghost candidate 1.0.1",
+        "Original Heroes Maiden Ghost candidate 1.2.0",
     );
     m.set_map_customizer(Terrain);
     m.add_player_input_ai(Inputs);

@@ -1,0 +1,70 @@
+Blue-side natural cast
+
+origin=2 tick=23282 entry maiden=544 host=356 host_pos=(379334, 600652)
+origin=2 tick=23283 hold maiden=544 host=356 host_pos=(379334, 600652) maiden_pos=(379334, 600652) control=true buff=true
+origin=2 tick=23313 hold maiden=544 host=356 host_pos=(391382, 581388) maiden_pos=(391382, 581388) control=true buff=true
+origin=2 tick=23331 strike maiden=544 host=356 victim=376 attack=169 raw=84
+origin=2 tick=23332 credited owner=544 target=376 damage=44
+origin=2 tick=23343 hold maiden=544 host=356 host_pos=(416826, 532133) maiden_pos=(416826, 532133) control=true buff=true
+origin=2 tick=23343 warning maiden=544 host=356
+origin=2 tick=23367 fear maiden=544 host=356 victim=376 duration=Some(60) dx=2175 dy=-10006
+origin=2 tick=23373 hold maiden=544 host=356 host_pos=(431100, 472257) maiden_pos=(431100, 472257) control=true buff=true
+origin=2 tick=23403 hold maiden=544 host=356 host_pos=(437127, 422342) maiden_pos=(437127, 422342) control=true buff=true
+origin=2 tick=23433 hold maiden=544 host=356 host_pos=(448538, 389778) maiden_pos=(448538, 389778) control=true buff=true
+origin=2 tick=23463 hold maiden=544 host=356 host_pos=(454809, 396984) maiden_pos=(454809, 396984) control=false buff=true
+origin=2 tick=23493 hold maiden=544 host=356 host_pos=(446125, 395942) maiden_pos=(446125, 395942) control=false buff=true
+origin=2 tick=23523 hold maiden=544 host=356 host_pos=(454158, 394346) maiden_pos=(454158, 394346) control=false buff=true
+origin=2 tick=23553 hold maiden=544 host=356 host_pos=(469864, 336387) maiden_pos=(469864, 336387) control=false buff=true
+origin=2 tick=23583 hold maiden=544 host=356 host_pos=(479262, 285130) maiden_pos=(479262, 285130) control=false buff=true
+origin=2 tick=23613 hold maiden=544 host=356 host_pos=(450400, 232545) maiden_pos=(450400, 232545) control=false buff=true
+origin=2 tick=23643 hold maiden=544 host=356 host_pos=(397824, 209383) maiden_pos=(397824, 209383) control=false buff=true
+origin=2 tick=23673 hold maiden=544 host=356 host_pos=(345042, 184295) maiden_pos=(345042, 184295) control=false buff=true
+origin=2 tick=23703 hold maiden=544 host=356 host_pos=(299635, 169692) maiden_pos=(299635, 169692) control=false buff=true
+origin=2 tick=23733 hold maiden=544 host=356 host_pos=(342684, 214448) maiden_pos=(342684, 214448) control=false buff=true
+origin=2 tick=23763 hold maiden=544 host=356 host_pos=(365602, 224236) maiden_pos=(365602, 224236) control=false buff=true
+origin=2 tick=23793 hold maiden=544 host=356 host_pos=(404384, 180845) maiden_pos=(404384, 180845) control=false buff=true
+origin=2 tick=23823 hold maiden=544 host=356 host_pos=(456292, 150901) maiden_pos=(456292, 150901) control=false buff=true
+origin=2 tick=23853 hold maiden=544 host=356 host_pos=(463815, 89923) maiden_pos=(463815, 89923) control=false buff=true
+origin=2 tick=23882 release maiden=544 host=356 age=599 host_alive=true control=false buff=false host_pos=(500277, 44068) dest=(328370, 605469)
+
+Red-side controlled host-death check
+
+origin=2 tick=1330 fixture setup owner=23 host=18 victim=19
+origin=2 tick=1334 entry maiden=23 host=18 host_pos=(484145, 470460)
+origin=2 tick=1335 hold maiden=23 host=18 host_pos=(483682, 469575) maiden_pos=(483682, 469575) control=true buff=true
+origin=2 tick=1365 hold maiden=23 host=18 host_pos=(532216, 436633) maiden_pos=(532216, 436633) control=true buff=true
+origin=2 tick=1365 strike maiden=23 host=18 victim=19 attack=80 raw=40
+origin=2 tick=1366 credited owner=23 target=19 damage=40
+origin=2 tick=1370 fixture lethal host=18
+origin=2 tick=1371 credited owner=23 target=18 damage=27507
+origin=2 tick=1371 release maiden=23 host=18 age=36 host_alive=false control=false buff=false host_pos=(531302, 446556) dest=(541003, 439493)
+
+Red-side natural cast with follow-up Presence Behind
+
+origin=2 tick=12807 entry maiden=118 host=94 host_pos=(276883, 86324)
+origin=2 tick=12808 hold maiden=118 host=94 host_pos=(277925, 86081) maiden_pos=(277925, 86081) control=true buff=true
+origin=2 tick=12838 hold maiden=118 host=94 host_pos=(254390, 132861) maiden_pos=(254390, 132861) control=true buff=true
+origin=2 tick=12838 strike maiden=118 host=94 victim=20 attack=119 raw=59
+origin=2 tick=12839 credited owner=118 target=20 damage=48
+origin=2 tick=12868 hold maiden=118 host=94 host_pos=(292557, 116362) maiden_pos=(292557, 116362) control=true buff=true
+origin=2 tick=12868 warning maiden=118 host=94
+origin=2 tick=12892 fear maiden=118 host=94 victim=20 duration=Some(60) dx=1695 dy=-1146
+origin=2 tick=12898 hold maiden=118 host=94 host_pos=(285386, 113527) maiden_pos=(285386, 113527) control=true buff=true
+origin=2 tick=12928 hold maiden=118 host=94 host_pos=(321267, 89793) maiden_pos=(321267, 89793) control=true buff=true
+origin=2 tick=12958 hold maiden=118 host=94 host_pos=(357341, 63945) maiden_pos=(357341, 63945) control=true buff=true
+origin=2 tick=12988 hold maiden=118 host=94 host_pos=(355568, 63177) maiden_pos=(355568, 63177) control=false buff=true
+origin=2 tick=13018 hold maiden=118 host=94 host_pos=(353307, 66779) maiden_pos=(353307, 66779) control=false buff=true
+origin=2 tick=13048 hold maiden=118 host=94 host_pos=(337334, 82854) maiden_pos=(337334, 82854) control=false buff=true
+origin=2 tick=13078 hold maiden=118 host=94 host_pos=(293659, 93569) maiden_pos=(293659, 93569) control=false buff=true
+origin=2 tick=13108 hold maiden=118 host=94 host_pos=(263635, 144457) maiden_pos=(263635, 144457) control=false buff=true
+origin=2 tick=13138 hold maiden=118 host=94 host_pos=(266463, 144002) maiden_pos=(266463, 144002) control=false buff=true
+origin=2 tick=13168 hold maiden=118 host=94 host_pos=(270051, 141280) maiden_pos=(270051, 141280) control=false buff=true
+origin=2 tick=13198 hold maiden=118 host=94 host_pos=(269949, 141303) maiden_pos=(269949, 141303) control=false buff=true
+origin=2 tick=13228 hold maiden=118 host=94 host_pos=(267496, 138482) maiden_pos=(267496, 138482) control=false buff=true
+origin=2 tick=13258 hold maiden=118 host=94 host_pos=(266704, 136651) maiden_pos=(266704, 136651) control=false buff=true
+origin=2 tick=13288 hold maiden=118 host=94 host_pos=(267862, 136439) maiden_pos=(267862, 136439) control=false buff=true
+origin=2 tick=13318 hold maiden=118 host=94 host_pos=(267010, 112713) maiden_pos=(267010, 112713) control=false buff=true
+origin=2 tick=13348 hold maiden=118 host=94 host_pos=(259440, 102177) maiden_pos=(259440, 102177) control=false buff=true
+origin=2 tick=13378 hold maiden=118 host=94 host_pos=(263819, 92541) maiden_pos=(263819, 92541) control=false buff=true
+origin=2 tick=13407 release maiden=118 host=94 age=599 host_alive=true control=false buff=false host_pos=(261460, 88830) dest=(270552, 96660)
+origin=2 tick=13421 blink maiden=118 target=94

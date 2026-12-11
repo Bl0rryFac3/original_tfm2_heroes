@@ -76,7 +76,7 @@
     "action_name": "ult",
     "duration": 30,
     "start_timing": 18,
-    "cooltime": 2880,
+    "cooltime": 1200,
     "range": 65000,
     "casting_type": "Targeting",
     "casting_target": "EnemyChampion",
@@ -164,33 +164,9 @@
     },
     {
       "type": "Animation",
-      "name": "mg_hold",
-      "anim": "asset/original_tfm2_heroes/effects/hold",
-      "tag": "play",
-      "z": 2,
-      "is_follow": true
-    },
-    {
-      "type": "Animation",
       "name": "mg_release",
       "anim": "asset/original_tfm2_heroes/effects/release",
       "tag": "play",
-      "z": 2,
-      "is_follow": false
-    },
-    {
-      "type": "Animation",
-      "name": "mg_body_cling",
-      "anim": "asset/original_tfm2_heroes/sprite/maiden",
-      "tag": "cling",
-      "z": 2,
-      "is_follow": true
-    },
-    {
-      "type": "Animation",
-      "name": "mg_body_release",
-      "anim": "asset/original_tfm2_heroes/sprite/maiden",
-      "tag": "release",
       "z": 2,
       "is_follow": false
     },
@@ -200,6 +176,30 @@
       "anim": "asset/original_tfm2_heroes/effects/swipe",
       "tag": "play",
       "z": 3,
+      "is_follow": false
+    },
+    {
+      "type": "Animation",
+      "name": "mg_possession_fear_warning",
+      "anim": "asset/original_tfm2_heroes/effects/host_fear_warning",
+      "tag": "play",
+      "z": 4,
+      "is_follow": true
+    },
+    {
+      "type": "Animation",
+      "name": "mg_peel_left",
+      "anim": "asset/original_tfm2_heroes/effects/peel_left",
+      "tag": "play",
+      "z": 4,
+      "is_follow": false
+    },
+    {
+      "type": "Animation",
+      "name": "mg_peel_right",
+      "anim": "asset/original_tfm2_heroes/effects/peel_right",
+      "tag": "play",
+      "z": 4,
       "is_follow": false
     }
   ],
@@ -245,6 +245,13 @@
       "anim": "asset/original_tfm2_heroes/effects/stacks_6",
       "tag": "play",
       "z": 2
+    },
+    {
+      "type": "Animated",
+      "name": "mg_host_attachment",
+      "anim": "asset/original_tfm2_heroes/effects/host_attachment",
+      "tag": "play",
+      "z": 5
     }
   ]
 }
