@@ -76,7 +76,7 @@
     "action_name": "ult",
     "duration": 30,
     "start_timing": 18,
-    "cooltime": 2880,
+    "cooltime": 1200,
     "range": 65000,
     "casting_type": "Targeting",
     "casting_target": "EnemyChampion",

@@ -1,0 +1,30 @@
+TFM2 0.8.0, v1.2.0 diagnostic Exhibition, match view.
+The first host was set to low HP. An ally finished the second host after Maiden’s damage registered. The third cast ran naturally.
+
+origin=2 tick=16164 start owner=94 host=309 fixture=1 clock=Some(CooldownV1 { size: 56, remaining: 1181, cooltime: 1200, max_charges: 1, charges: 0, next_charge_ticks: 1181, unlocked: true })
+origin=2 tick=16164 drain owner=94 host=309 current=747 max=1380 raw=13
+origin=2 tick=16223 fixture host_hp_to_3 host=309
+origin=2 tick=16224 drain owner=94 host=309 current=3 max=1380 raw=13
+origin=2 tick=16225 host_damage owner=94 host=309 resolved=21
+origin=2 tick=16225 end owner=94 host=309 alive=false
+origin=2 tick=16226 death_log observed=16225 host_lane=1 owner_lane=0 entry=KillLogV1 { tick: 16225, killer_team: 0, killer_position: 0, killed_position: 1, assist_count: 0, assist_positions: [0, 0, 0, 0] }
+origin=2 tick=16226 refund requested=1007 before=1119 after=112 ok=true
+origin=2 tick=23376 start owner=94 host=27 fixture=2 clock=Some(CooldownV1 { size: 56, remaining: 1181, cooltime: 1200, max_charges: 1, charges: 0, next_charge_ticks: 1181, unlocked: true })
+origin=2 tick=23376 drain owner=94 host=27 current=2310 max=2310 raw=23
+origin=2 tick=23436 drain owner=94 host=27 current=2288 max=2310 raw=23
+origin=2 tick=23456 fixture ally_finisher ally=20 host=27
+origin=2 tick=23457 end owner=94 host=27 alive=false
+origin=2 tick=23458 death_log observed=23457 host_lane=4 owner_lane=0 entry=KillLogV1 { tick: 23457, killer_team: 0, killer_position: 2, killed_position: 4, assist_count: 1, assist_positions: [0, 0, 0, 0] }
+origin=2 tick=23458 refund requested=989 before=1099 after=110 ok=true
+origin=2 tick=26115 start owner=94 host=627 fixture=3 clock=Some(CooldownV1 { size: 56, remaining: 1181, cooltime: 1200, max_charges: 1, charges: 0, next_charge_ticks: 1181, unlocked: true })
+origin=2 tick=26115 drain owner=94 host=627 current=1327 max=1460 raw=14
+origin=2 tick=26175 drain owner=94 host=627 current=1305 max=1460 raw=14
+origin=2 tick=26235 drain owner=94 host=627 current=1283 max=1460 raw=14
+origin=2 tick=26295 drain owner=94 host=627 current=1076 max=1460 raw=14
+origin=2 tick=26355 drain owner=94 host=627 current=1054 max=1460 raw=14
+origin=2 tick=26415 drain owner=94 host=627 current=858 max=1460 raw=14
+origin=2 tick=26475 drain owner=94 host=627 current=836 max=1460 raw=14
+origin=2 tick=26535 drain owner=94 host=627 current=814 max=1460 raw=14
+origin=2 tick=26595 drain owner=94 host=627 current=966 max=1540 raw=15
+origin=2 tick=26655 drain owner=94 host=627 current=946 max=1540 raw=15
+origin=2 tick=26714 end owner=94 host=627 alive=true
