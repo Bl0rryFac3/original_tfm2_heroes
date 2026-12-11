@@ -17,10 +17,6 @@ const STRIKE_WINDUP: usize = 30;
 const STRIKE_RANGE: u64 = 28_000;
 const TOUCH_PENDING: &str = "mg_touch_pending:";
 const TOUCH_RESOLVED: &str = "mg_touch_resolved:";
-const BASIC_RANGE: u64 = 22_000;
-const TOUCH_RANGE: u64 = 24_000;
-const BLINK_RANGE: u64 = 95_000;
-const POSSESSION_RANGE: u64 = 65_000;
 
 /// The buff travels with the caster inside each simulation, including the
 /// independent server pre-simulation and match viewer copies.
@@ -138,42 +134,29 @@ fn nearest_host_ally(s: &StableSim, host: usize) -> Option<(usize, u64)> {
         .min_by_key(|&(id, distance)| (distance, id))
 }
 
-fn cast_reach(range: u64, owner_radius: usize, target_radius: usize) -> u64 {
-    // TFM2's action ranges measure the gap between hitboxes.
-    range + owner_radius as u64 + target_radius as u64
-}
-
-fn special_target_is_eligible(
-    s: &StableSim,
-    owner: usize,
-    team: usize,
-    target: usize,
-    ult: bool,
-) -> bool {
-    s.get_entity(target).is_some_and(|e| {
-        e.is_champion()
-            && e.team() != team
-            && e.is_alive()
-            && e.is_targetable()
-            && s.is_visible(team, target)
-            && if ult {
-                !has(s, target, ATTACHED)
-            } else {
-                landing(s, owner, target).is_some()
-            }
-    })
-}
-
-fn choose(s: &StableSim, owner: usize, ult: bool) -> Option<usize> {
+fn choose(s: &StableSim, owner: usize, input: InputTargetV1, ult: bool) -> Option<usize> {
     let caster = s.get_entity(owner)?;
-    let range = if ult { POSSESSION_RANGE } else { BLINK_RANGE };
+    let team = caster.team();
+    let range = if ult { 65_000 } else { 95_000 };
+    let committed = (input.kind == InputTargetKindV1::Target.code()).then_some(input.target_id);
     champions(s)
         .filter_map(|id| {
             let e = s.get_entity(id)?;
             let d = s.distance_sq(owner, id);
-            let reach = cast_reach(range, caster.radius(), e.radius());
-            (d <= reach * reach && special_target_is_eligible(s, owner, caster.team(), id, ult))
-                .then_some((id, d, e.stat().attack))
+            // Match the host's hitbox-based reach. The stock cast already
+            // checked its own target before windup, so keep it eligible if it moved.
+            let reach = range + caster.radius() as u64 + e.radius() as u64;
+            (e.team() != team
+                && e.is_alive()
+                && e.is_targetable()
+                && s.is_visible(team, id)
+                && (d <= reach * reach || committed == Some(id))
+                && if ult {
+                    !has(s, id, ATTACHED)
+                } else {
+                    landing(s, owner, id).is_some()
+                })
+            .then_some((id, d, e.stat().attack))
         })
         .max_by_key(|(id, d, ad)| {
             if ult {
@@ -227,27 +210,13 @@ fn landing(s: &StableSim, owner: usize, id: usize) -> Option<Point> {
     )
 }
 fn landing_from(s: &StableSim, owner: usize, p: Point, t: Point) -> Option<Point> {
+    let a = s.get_entity(owner)?;
+    let team = a.team();
     let (dx, dy) = (t.0 as f64 - p.0 as f64, t.1 as f64 - p.1 as f64);
     let len = dx.hypot(dy);
     if len < 1. {
         return None;
     }
-    let destinations = [(1., 0.), (0.707, 0.707), (0.707, -0.707)].map(|(cos, sin)| {
-        (
-            t.0 as f64 + 12000. * (dx * cos - dy * sin) / len,
-            t.1 as f64 + 12000. * (dy * cos + dx * sin) / len,
-        )
-    });
-    safe_ground(s, owner, destinations)
-}
-
-fn safe_ground(
-    s: &StableSim,
-    owner: usize,
-    destinations: impl IntoIterator<Item = (f64, f64)>,
-) -> Option<Point> {
-    let caster = s.get_entity(owner)?;
-    let team = caster.team();
     let mut towers: Vec<_> = (0..s.tower_count())
         .filter_map(|i| s.get_entity(s.tower_id_at(i)))
         .collect();
@@ -255,8 +224,10 @@ fn safe_ground(
     let layout: Vec<_> = towers.iter().map(|e| e.pos()).collect();
     let maps = MAPS.lock().unwrap();
     let (_, walls) = maps.iter().find(|(k, _)| k == &layout)?;
-    for (x, y) in destinations {
-        let rad = caster.radius() as f64;
+    for (cos, sin) in [(1., 0.), (0.707, 0.707), (0.707, -0.707)] {
+        let x = t.0 as f64 + 12000. * (dx * cos - dy * sin) / len;
+        let y = t.1 as f64 + 12000. * (dy * cos + dx * sin) / len;
+        let rad = a.radius() as f64;
         let valid = [(0., 0.), (rad, rad), (rad, -rad), (-rad, rad), (-rad, -rad)]
             .iter()
             .all(|(ox, oy)| {
@@ -281,74 +252,6 @@ fn safe_ground(
     }
     None
 }
-
-fn approach_combat_target(s: &StableSim, owner: usize, input: InputTargetV1) -> Option<Point> {
-    if input.kind != InputTargetKindV1::Target.code() {
-        return None;
-    }
-    let caster = s.get_entity(owner)?;
-    let enemy = s.get_entity(input.target_id)?;
-    let (hp, max_hp) = caster.hp();
-    if hp * 5 < max_hp * 2
-        || enemy.team() == caster.team()
-        || !enemy.is_alive()
-        || !enemy.is_targetable()
-        || !s.is_visible(caster.team(), enemy.id())
-    {
-        return None;
-    }
-    let reach = cast_reach(BASIC_RANGE, caster.radius(), enemy.radius()) as f64;
-    let (x, y) = caster.pos();
-    let (tx, ty) = enemy.pos();
-    let (dx, dy) = (tx as f64 - x as f64, ty as f64 - y as f64);
-    let gap = dx.hypot(dy);
-    if gap > cast_reach(BLINK_RANGE, caster.radius(), enemy.radius()) as f64 + 12_000. {
-        return None;
-    }
-    let step = (gap - reach + 3_000.).clamp(0., 14_000.);
-    // This short fallback uses the same terrain and tower clearance as the blink.
-    let distance = step / gap.max(1.);
-    let steps = [(1., 0.), (0.707, 0.707), (0.707, -0.707), (0.5, 0.)];
-    let destinations = steps.map(|(cos, sin)| {
-        (
-            x as f64 + distance * (dx * cos - dy * sin),
-            y as f64 + distance * (dy * cos + dx * sin),
-        )
-    });
-    safe_ground(s, owner, destinations)
-}
-
-fn melee_target_on_approach(s: &StableSim, owner: usize, goal: Point) -> Option<usize> {
-    let caster = s.get_entity(owner)?;
-    let (hp, max_hp) = caster.hp();
-    if !caster.is_targetable() || hp * 5 < max_hp * 2 {
-        return None;
-    }
-    champions(s)
-        .filter_map(|id| {
-            let enemy = s.get_entity(id)?;
-            let distance = s.distance_sq(owner, id);
-            let reach = cast_reach(TOUCH_RANGE, caster.radius(), enemy.radius());
-            let (x, y) = enemy.pos();
-            let goal_gap = (goal.0 as f64 - x as f64).hypot(goal.1 as f64 - y as f64);
-            (distance <= reach * reach
-                && goal_gap < (distance as f64).sqrt()
-                && enemy.team() != caster.team()
-                && enemy.is_alive()
-                && enemy.is_targetable()
-                && s.is_visible(caster.team(), id))
-            .then_some((distance, id))
-        })
-        .min()
-        .map(|(_, id)| id)
-}
-
-fn melee_input(ctx: &StableAiContext, aim: InputTargetV1) -> Option<InputV1> {
-    [InputKindV1::Skill2, InputKindV1::Attack]
-        .into_iter()
-        .map(|kind| InputV1::action(kind, aim))
-        .find(|action| ctx.is_valid_input(action))
-}
 #[derive(Clone, Copy)]
 enum Cast {
     Basic,
@@ -363,15 +266,7 @@ impl StableEffectType for Cast {
         let from = a.pos();
         let team = a.team();
         let id = match self {
-            Self::Blink | Self::Possess => {
-                let ult = matches!(self, Self::Possess);
-                // Range was checked when the host started the cast. Recheck the
-                // committed target's eligibility and safety after windup.
-                let committed = (input.kind == InputTargetKindV1::Target.code())
-                    .then_some(input.target_id)
-                    .filter(|&id| special_target_is_eligible(s, owner, team, id, ult));
-                committed.or_else(|| choose(s, owner, ult))
-            }
+            Self::Blink | Self::Possess => choose(s, owner, input, matches!(self, Self::Possess)),
             _ => Some(input.target_id),
         };
         let Some(id) = id else { return };
@@ -800,62 +695,20 @@ impl StablePlayerAi for Inputs {
     fn matches(&self, _: &StableAiInit) -> bool {
         true
     }
-    fn think(&mut self, ctx: &mut StableAiContext, base: Option<InputV1>) -> Option<InputV1> {
+    fn think(&mut self, ctx: &mut StableAiContext, _base: Option<InputV1>) -> Option<InputV1> {
         let player = ctx.player_id();
-        let is_maiden = ctx.champion_name().as_deref() == Some("original_maiden_ghost");
         let s = ctx.sim()?;
         let a = s.get_player(player)?.champion()?;
         let id = a.id();
-        let position = a.pos();
-        if has(&s, id, CONTROL) {
-            let destination = nearest_host_ally(&s, id)
-                .and_then(|(ally, _)| s.get_entity(ally).map(|entity| entity.pos()))
-                .unwrap_or(position);
-            return Some(InputV1::move_to(destination.0, destination.1));
+        // Returning None keeps TFM2's own order, including every order Maiden receives.
+        // This hook only moves a champion while that champion is being controlled.
+        if !has(&s, id, CONTROL) {
+            return None;
         }
-
-        let input = base?;
-        if !is_maiden {
-            return Some(input);
-        }
-        let kind = InputKindV1::from_code(input.kind);
-        if kind == Some(InputKindV1::Move) {
-            let target_id = melee_target_on_approach(&s, id, (input.x, input.y));
-            if let Some(target_id) = target_id {
-                // Keep a genuine retreat even if its route passes another opponent.
-                if ctx.run_away_without_skill_input() != Some(input) {
-                    if let Some(action) = melee_input(ctx, target(target_id)) {
-                        return Some(action);
-                    }
-                }
-            }
-            return Some(input);
-        }
-        let Some(kind @ (InputKindV1::Skill | InputKindV1::Ult)) = kind else {
-            return Some(input);
-        };
-        let candidate = choose(&s, id, kind == InputKindV1::Ult)
-            .map(|victim| InputV1::action(kind, target(victim)));
-        if let Some(cast) = candidate.filter(|action| ctx.is_valid_input(action)) {
-            return Some(cast);
-        }
-
-        // The host keeps the original input when this hook returns None.
-        // Explicitly replace an unsafe cast with a legal action.
-        if let Some(action) = melee_input(ctx, input.target) {
-            return Some(action);
-        }
-        let step = ctx
-            .sim()
-            .and_then(|sim| approach_combat_target(&sim, id, input.target));
-        if let Some(step) = step
-            .map(|(x, y)| InputV1::move_to(x, y))
-            .filter(|step| ctx.is_valid_input(step))
-        {
-            return Some(step);
-        }
-        ctx.run_away_without_skill_input()
-            .or_else(|| Some(InputV1::move_to(position.0, position.1)))
+        let destination = nearest_host_ally(&s, id)
+            .and_then(|(ally, _)| s.get_entity(ally).map(|entity| entity.pos()))
+            .unwrap_or_else(|| a.pos());
+        Some(InputV1::move_to(destination.0, destination.1))
     }
 }
 fn init(host: &StableHost) -> StableMod {
