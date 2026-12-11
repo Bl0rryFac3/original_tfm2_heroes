@@ -2,9 +2,9 @@
 
 Original TFM2 Heroes adds **Maiden Ghost (Cheonyeo Gwishin, 처녀귀신)**, a melee magic assassin inspired by Korean folklore, to Teamfight Manager 2.
 
-**New in v1.2.0.** Maiden floats as she moves, visibly clings to her Possession host, and drains the host’s health. A kill or assist on the host lets her cast Possession again sooner.
+**New in v1.2.1.** Maiden Ghost has three redrawn skill icons, clearer Korean tooltips, and a Korean gameplay showcase.
 
-The mod includes animated sprites, skill effects, and original audio. Champion text is available in English, Simplified Chinese, Traditional Chinese, Korean, Japanese, French, Russian, and Vietnamese. The Windows x64 release targets Teamfight Manager 2 **0.8.0** and appears in the Mods menu as **1.2.0**.
+The mod includes animated sprites, skill effects, and original audio. Champion text is available in English, Simplified Chinese, Traditional Chinese, Korean, Japanese, French, Russian, and Vietnamese. The Windows x64 release targets Teamfight Manager 2 **0.8.0** and appears in the Mods menu as **1.2.1**.
 
 ## Maiden Ghost
 
@@ -16,17 +16,27 @@ The mod includes animated sprites, skill effects, and original audio. Champion t
 ## Windows install
 
 1. Move any older copy of `original_tfm2_heroes` out of the game’s `mods` folder.
-2. Extract `original_tfm2_heroes_v1.2.0.zip` into `mods`. The mod metadata should be at `mods/original_tfm2_heroes/mod.mod_info`.
-3. Enable **Original TFM2 Heroes** in the Mods menu, restart the game, and check for version **1.2.0**.
+2. Extract `original_tfm2_heroes_v1.2.1.zip` into `mods`. The mod metadata should be at `mods/original_tfm2_heroes/mod.mod_info`.
+3. Enable **Original TFM2 Heroes** in the Mods menu, restart the game, and check for version **1.2.1**.
 
 ## Maiden Ghost showcase
 
-![Maiden Ghost in Original TFM2 Heroes, with her full kit and Possession details](docs/showcase/v1.2.0/Maiden-Ghost-Showcase.png)
+![Maiden Ghost in Original TFM2 Heroes, with her full kit and Possession details](docs/showcase/v1.2.1/Maiden-Ghost-Showcase.png)
 
-[Watch the Maiden Ghost gameplay GIF](https://github.com/Bl0rryFac3/original_tfm2_heroes/releases/download/v1.2.0/Maiden-Ghost-Showcase.gif)
+[Watch the Maiden Ghost gameplay GIF](https://github.com/Bl0rryFac3/original_tfm2_heroes/releases/download/v1.2.1/Maiden-Ghost-Showcase.gif)
 
 ## Original TFM2 Heroes collection
 
-![Original TFM2 Heroes collection featuring Maiden Ghost](docs/showcase/v1.2.0/Original-TFM2-Heroes-Collection.png)
+![Original TFM2 Heroes collection featuring Maiden Ghost](docs/showcase/v1.2.1/Original-TFM2-Heroes-Collection.png)
 
-[Watch the collection GIF](https://github.com/Bl0rryFac3/original_tfm2_heroes/releases/download/v1.2.0/Original-TFM2-Heroes-Collection.gif)
+[Watch the collection GIF](https://github.com/Bl0rryFac3/original_tfm2_heroes/releases/download/v1.2.1/Original-TFM2-Heroes-Collection.gif)
+
+## 한국어 쇼케이스
+
+![처녀귀신 스킬 소개와 빙의 장면](docs/showcase/v1.2.1/Maiden-Ghost-Showcase-ko.png)
+
+[처녀귀신 플레이 GIF](https://github.com/Bl0rryFac3/original_tfm2_heroes/releases/download/v1.2.1/Maiden-Ghost-Showcase-ko.gif)
+
+![오리지널 히어로 컬렉션의 첫 챔피언, 처녀귀신](docs/showcase/v1.2.1/Original-TFM2-Heroes-Collection-ko.png)
+
+[오리지널 히어로 컬렉션 GIF](https://github.com/Bl0rryFac3/original_tfm2_heroes/releases/download/v1.2.1/Original-TFM2-Heroes-Collection-ko.gif)

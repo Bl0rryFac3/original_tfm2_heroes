@@ -11,7 +11,9 @@ def asset(key):
     return root / key.removeprefix('asset/original_tfm2_heroes/')
 champ = read(next((root/'champion').glob('*.data_champion')))
 for ref in champ['skill_icons']:
-    Image.open(asset(ref).with_suffix('.png')).verify()
+    with Image.open(asset(ref).with_suffix('.png')) as icon:
+        assert icon.mode == 'RGBA' and icon.size == (24, 24), ref
+        assert icon.getchannel('A').getextrema() == (0, 255), ref
 for track in champ['view_effects'] + champ['view_buffs']:
     assert track['tag'] in read(Path(str(asset(track['anim']))+'#anim.fanim'))['anims']
 for track in root.rglob('*.fanim'):

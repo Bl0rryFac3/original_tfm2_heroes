@@ -2,6 +2,7 @@
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageOps
 import json
+from maiden_skill_icons import write_icons
 ROOT=Path(__file__).resolve().parents[1]
 MOD=ROOT/'original_tfm2_heroes'
 BODY=dict(idle='idle',run='newmovement',attack='basic attack',skill='presence behind',skill2='ghostly touch',ult='possesionentry',hit='hit',dead='death',cling='posessionhold',release='posessionrelease')
@@ -39,10 +40,7 @@ if __name__=='__main__':
     pack(MOD/'sprite/maiden',{k:(cells(v),t) for (k,v),t in zip(BODY.items(),timings)},55/72)
     for (k,v),t in zip(FX.items(),[12,18,12,14,60,16,18,30,18]):
         pack(MOD/'effects'/k,{'play':(cells(v),t)},0.5)
-    # Use owner effect art for slot icons and owner idle art for the portrait.
-    for name,track in [('skill','fear'),('skill2','touch'),('ult','hold')]:
-        f=max(cells(FX[track]),key=lambda f:sum(f.getchannel('A').getdata()))
-        f.crop(f.getbbox()).save(MOD/'icons'/(name+'.png'))
+    write_icons()
     cells('idle')[0].save(MOD/'thumbnail.png')
     for count in range(1,7):
         frame=Image.new('RGBA',(72,72))
