@@ -15,8 +15,22 @@ const FEAR_TICKS: u64 = 60;
 const FEAR_RANGE: u64 = 38_000;
 const STRIKE_WINDUP: usize = 30;
 const STRIKE_RANGE: u64 = 28_000;
+const RESENTMENT_PER_STACK: usize = 8;
+const RESENTMENT_PIPS: usize = 6;
 const TOUCH_PENDING: &str = "mg_touch_pending:";
 const TOUCH_RESOLVED: &str = "mg_touch_resolved:";
+
+fn resentment_bonus(stacks: usize) -> i32 {
+    stacks
+        .saturating_mul(RESENTMENT_PER_STACK)
+        .min(i32::MAX as usize) as i32
+}
+
+fn possession_damage(stat: usize, divisor: u128, resentment_bonus: i32) -> usize {
+    // Scale the full value before rounding to whole damage.
+    let raw = stat as u128 * (100 + resentment_bonus as u128) / (100 * divisor);
+    raw.min(usize::MAX as u128) as usize
+}
 
 /// The buff travels with the caster inside each simulation, including the
 /// independent server pre-simulation and match viewer copies.
@@ -396,7 +410,7 @@ struct Ride {
 }
 
 impl Ride {
-    fn update(&mut self, s: &mut StableSim, host_pos: Point, now: usize) {
+    fn update(&mut self, s: &mut StableSim, host_pos: Point, now: usize, resentment_bonus: i32) {
         let owner = self.owner;
         let age = now.saturating_sub(self.start);
         self.last_pos = host_pos;
@@ -413,7 +427,7 @@ impl Ride {
         if now >= self.next_drain {
             self.next_drain = now + DRAIN_INTERVAL;
             if let Some(host) = s.get_entity(self.host).filter(|host| host.is_targetable()) {
-                let damage = (host.hp().1 / 100).max(1);
+                let damage = possession_damage(host.hp().1, 100, resentment_bonus).max(1);
                 s.deal_damage_typed(
                     owner,
                     self.host,
@@ -429,9 +443,9 @@ impl Ride {
             if let Some((victim, _)) =
                 nearby.filter(|(_, distance)| *distance <= STRIKE_RANGE * STRIKE_RANGE)
             {
-                let raw = s
-                    .get_entity(self.host)
-                    .map_or(0, |host| host.stat().attack / 2);
+                let raw = s.get_entity(self.host).map_or(0, |host| {
+                    possession_damage(host.stat().attack, 2, resentment_bonus)
+                });
                 if raw > 0
                     && s.deal_damage_typed(
                         owner,
@@ -546,12 +560,13 @@ impl Passive {
     }
 
     fn stacks(&self, s: &mut StableSim, id: usize) {
-        for n in 1..=6 {
+        for n in 1..=RESENTMENT_PIPS {
             s.entity_remove_buff(id, &format!("mg_stacks_{n}"));
         }
         if self.count > 0 {
-            let mut b = BuffV1::named(&format!("mg_stacks_{}", self.count));
-            b.magic_power_mult = self.count as i32 * 8;
+            let pips = self.count.min(RESENTMENT_PIPS);
+            let mut b = BuffV1::named(&format!("mg_stacks_{pips}"));
+            b.magic_power_mult = resentment_bonus(self.count);
             b.attack_speed_mult = b.magic_power_mult;
             s.add_buff(id, &b);
         }
@@ -624,7 +639,7 @@ impl StablePassive for Passive {
         let previous = self.cursor;
         let n = s.kill_log_count();
         let old = self.count;
-        self.count = (self.count + n.saturating_sub(self.cursor)).min(6);
+        self.count = self.count.saturating_add(n.saturating_sub(self.cursor));
         self.cursor = n;
         if old != self.count {
             self.stacks(s, id);
@@ -653,7 +668,7 @@ impl StablePassive for Passive {
                 departure: p,
                 last_pos: host_pos,
             });
-            ride.update(s, host_pos, now);
+            ride.update(s, host_pos, now, resentment_bonus(self.count));
         } else if let Some(ride) = self.ride.take() {
             if !s.get_entity(ride.host).is_some_and(|host| host.is_alive()) {
                 // Death can become visible a tick before the kill log is updated.
