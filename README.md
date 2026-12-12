@@ -2,9 +2,7 @@
 
 Two champions from Korean folklore for **Teamfight Manager 2 0.8.0** on Windows x64. Created by **Bl0rryFac3**.
 
-**Public build · v1.3.1**
-
-These previews include Sack Man’s upcoming skill icons. Both champions play the same in v1.3.1.
+**v1.3.2** updates Sack Man’s skill icons and clarifies his English and Korean tooltips.
 
 ![Maiden Ghost and Sack Man using their ultimates](docs/showcase/v1.3.2/Original-TFM2-Heroes-Collection.gif)
 
@@ -16,9 +14,9 @@ These previews include Sack Man’s upcoming skill icons. Both champions play th
 
 ## Install on Windows
 
-1. Download `original_tfm2_heroes_v1.3.1.zip` from Releases. Move any previous copy of `original_tfm2_heroes` out of the game’s `mods` folder.
+1. Download `original_tfm2_heroes_v1.3.2.zip` from Releases. Move any previous copy of `original_tfm2_heroes` out of the game’s `mods` folder.
 2. Extract the ZIP into `mods`. Check that the file `mods/original_tfm2_heroes/mod.mod_info` is one folder below `mods`.
-3. Enable **Original TFM2 Heroes** in the Mods menu. Restart the game and check for version **1.3.1**.
+3. Enable **Original TFM2 Heroes** in the Mods menu. Restart the game and check for version **1.3.2**.
 
 Champion text is available in English, Korean, Japanese, Simplified Chinese, Traditional Chinese, French, Russian and Vietnamese.
 

@@ -12,10 +12,10 @@
       "original_mangtae_harabeoji": {
         "name": "Sack Man",
         "attack": "<#5ad0e6ff>Sack Swing<> — Deals <#a994f7ff>100% AD<> physical damage.",
-        "passive": "<#5ad0e6ff>Crying Burden<> — New hard crowd control on a visible enemy champion within 50 units grants one Burden (once per 1.5s). Each grants <#a994f7ff>5 armor<> for 5s, up to 3 stacks. Gains refresh the timer. With Burden, champion basic hits slow by <#a994f7ff>20% for 0.6s<>.",
+        "passive": "<#5ad0e6ff>Crying Burden<> — When a visible enemy champion within 50 units suffers new hard crowd control, gain Burden (once per 1.5s). Each stack grants <#a994f7ff>5 armor<> for 5s, up to 3 stacks. Gains refresh the duration. While active, basic attacks slow champions by <#a994f7ff>20% for 0.6s<>.",
         "skill": "<#5ad0e6ff>Basket Snatch<> — Deals <#a994f7ff>45 + 70% AD<> physical damage and pulls a champion up to 12 units, or 20 if Slowed or Feared.",
         "skill2": "<#5ad0e6ff>Basket Rattle<> — Rattles the sack in a cone for <#a994f7ff>55 + 80% AD<> physical damage and a <#a994f7ff>30% slow for 1.25s<>.",
-        "ult": "<#5ad0e6ff>Into the Sack<> — Seizes an enemy champion for <#a994f7ff>5s<>. The captive is untargetable and unable to act. Carry up to 24 units and release for <#a994f7ff>80 + 80% AD<> physical damage. Fears up to 2 other nearby enemies for 0.75s. <#a994f7ff>19s<> base cooldown."
+        "ult": "<#5ad0e6ff>Into the Sack<> — Seizes an enemy champion for <#a994f7ff>5s<>. The captive is untargetable and unable to act. Carries them up to 24 units. Release deals <#a994f7ff>80 + 80% AD<> physical damage. Fears up to 2 other nearby enemies for 0.75s. <#a994f7ff>19s<> base cooldown."
       }
     },
     "skill_name": {
@@ -48,10 +48,10 @@
       "original_mangtae_harabeoji": {
         "name": "망태 할아버지",
         "attack": "<#5ad0e6ff>망태 휘두르기<> — <#a994f7ff>공격력의 100%<>만큼 물리 피해를 입힌다.",
-        "passive": "<#5ad0e6ff>울음의 짐<> — 50 이내의 보이는 적 챔피언이 행동 불가 효과에 새로 걸리면 짐을 얻는다(1.5초당 1회). 5초간 중첩당 <#a994f7ff>방어력 5<>, 최대 3중첩. 중첩을 얻으면 지속 시간이 갱신된다. 짐이 있으면 적 챔피언 기본 공격 적중 시 <#a994f7ff>0.6초간 20%<> 둔화한다.",
+        "passive": "<#5ad0e6ff>울음의 짐<> — 거리 50 이내에서 시야에 들어온 적 챔피언이 행동 불가 상태가 되면 짐을 얻는다(1.5초마다 1회). 5초간 중첩당 <#a994f7ff>방어력 5<>가 증가하며 최대 3회 중첩된다. 중첩 시 지속 시간이 갱신된다. 짐이 있으면 기본 공격으로 적 챔피언을 <#a994f7ff>0.6초간 20%<> 둔화시킨다.",
         "skill": "<#5ad0e6ff>망태 낚아채기<> — 적 챔피언에게 <#a994f7ff>45 + 공격력의 70%<>만큼 물리 피해를 입히고 최대 12만큼 끌어당긴다. 둔화 또는 공포 상태라면 최대 20만큼 끌어당긴다.",
         "skill2": "<#5ad0e6ff>망태 흔들기<> — 부채꼴 범위에 <#a994f7ff>55 + 공격력의 80%<>만큼 물리 피해를 입히고 <#a994f7ff>1.25초간 30%<> 둔화한다.",
-        "ult": "<#5ad0e6ff>망태 속으로<> — 적 챔피언을 <#a994f7ff>5초간<> 망태에 가둔다. 대상은 지정할 수 없으며 행동할 수 없다. 최대 24만큼 옮기고 꺼낼 때 <#a994f7ff>80 + 공격력의 80%<>만큼 물리 피해를 입힌다. 주변의 다른 적 최대 2명에게 0.75초간 공포를 부여한다. 기본 재사용 대기시간 <#a994f7ff>19초<>."
+        "ult": "<#5ad0e6ff>망태 속으로<> — 적 챔피언을 <#a994f7ff>5초간<> 망태에 가둔다. 갇힌 적은 행동할 수 없고 대상으로 지정되지 않는다. 최대 24만큼 옮길 수 있다. 풀려날 때 대상에게 <#a994f7ff>80 + 공격력의 80%<>만큼 물리 피해를 입힌다. 주변의 다른 적 최대 2명에게 0.75초간 공포를 부여한다. 기본 재사용 대기시간 <#a994f7ff>19초<>."
       }
     },
     "skill_name": {

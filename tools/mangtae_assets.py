@@ -62,41 +62,16 @@ def body():
 
 
 def icon(kind):
+    """Each character is one pixel. Preserve transparent gaps at native size."""
+    from PIL import ImageColor
+    ui = ART / "ui"
+    palette = {key: ImageColor.getcolor(value, "RGBA")
+               for key, value in json.loads((ui / "palette.json").read_text()).items()}
+    design = {"skill": "snatch", "skill2": "rattle", "ult": "sack"}[kind]
+    rows = (ui / (design + ".pix")).read_text().splitlines()
+    assert len(rows) == 24 and all(len(row) == 24 for row in rows), design
     im = Image.new("RGBA", (24, 24))
-    d = ImageDraw.Draw(im)
-    edge, dark, amber, light = "#21162b", "#674136", "#be8847", "#f7d991"
-    if kind == "skill":
-        d.line([(2, 19), (6, 14), (14, 11), (19, 5), (19, 3), (15, 2), (13, 5)],
-               fill=edge, width=6, joint="curve")
-        d.line([(2, 19), (6, 14), (14, 11), (19, 5), (19, 3), (15, 2), (13, 5)],
-               fill=amber, width=3, joint="curve")
-        d.line([(3, 18), (6, 14), (14, 10), (19, 4), (15, 3)], fill=light, width=1)
-        d.polygon([(13, 4), (14, 8), (10, 7)], fill=light)
-        d.line([(3, 7), (7, 7)], fill="#e6b363", width=1)
-        d.line([(4, 10), (10, 10)], fill="#926892", width=1)
-        d.point((21, 11), fill=light)
-    elif kind == "skill2":
-        d.polygon([(3, 13), (6, 7), (12, 5), (19, 4), (22, 7), (19, 11),
-                   (19, 16), (14, 21), (7, 21), (3, 17)], fill=edge)
-        d.arc((4, 5, 20, 20), 10, 302, fill="#704e9a", width=4)
-        d.arc((4, 5, 21, 19), 10, 276, fill="#cf8de7", width=2)
-        d.arc((8, 8, 18, 16), 205, 450, fill=amber, width=3)
-        d.line([(10, 10), (15, 9), (17, 11)], fill=light, width=1)
-        d.polygon([(17, 1), (22, 5), (18, 8), (16, 5)], fill="#efd5fc")
-        d.point((2, 14), fill="#d198ec")
-    else:
-        d.polygon([(5, 8), (8, 4), (15, 3), (19, 6), (21, 10), (19, 20),
-                   (16, 22), (6, 21), (3, 18), (2, 11)], fill=edge)
-        d.polygon([(5, 9), (8, 6), (16, 5), (19, 8), (19, 17), (16, 20),
-                   (7, 20), (4, 17), (4, 10)], fill=dark)
-        for y in (10, 14, 17):
-            d.line([(5, y), (9, y + 1), (15, y), (18, y - 1)], fill=amber, width=2)
-        d.line([(7, 9), (7, 19)], fill=light, width=1)
-        d.line([(15, 9), (15, 18)], fill=light, width=1)
-        d.ellipse((5, 5, 18, 11), fill="#351d47", outline=light, width=1)
-        d.line([(7, 1), (7, 3), (8, 4)], fill="#d198ec", width=1)
-        d.line([(16, 0), (15, 2), (15, 3)], fill="#d198ec", width=1)
-        d.point([(10, 8), (14, 8)], fill="#ffdefa")
+    im.putdata([palette[c] for row in rows for c in row])
     return im
 
 
@@ -174,7 +149,7 @@ if __name__ == "__main__":
     pack(MOD / "effects/mt_carrying", {"play": (occupied, 54)}, 57 / 72)
 
     parked = []
-    woven = icon("ult")
+    woven = Image.open(ART / "ui" / "stationary.png").convert("RGBA")
     for source in eyes:
         mark = Image.new("RGBA", (72, 72))
         mark.alpha_composite(woven, dest=(24, 32))
