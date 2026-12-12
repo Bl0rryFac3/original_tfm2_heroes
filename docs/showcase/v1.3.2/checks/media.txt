@@ -1,0 +1,7 @@
+Maiden-Ghost-Showcase (784, 446) 25200 ms 7640097 bytes 0.06679555230163814
+Maiden-Ghost-Showcase-ko (784, 446) 25200 ms 7600103 bytes 0.06199665965040725
+Sack-Man-Showcase (944, 536) 34500 ms 6233158 bytes 0.0
+Sack-Man-Showcase-ko (944, 536) 34500 ms 6229575 bytes 0.0
+Original-TFM2-Heroes-Collection (784, 446) 26300 ms 6078245 bytes 0.03313752631097282
+Original-TFM2-Heroes-Collection-ko (784, 446) 26300 ms 6069527 bytes 0.03463610780635124
+PASS

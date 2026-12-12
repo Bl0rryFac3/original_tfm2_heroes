@@ -1,0 +1,128 @@
+{
+  "title": "Original Heroes",
+  "roster": "CHAMPION COLLECTION",
+  "card": "CHAMPION SHOWCASE",
+  "end": "TEAMFIGHT MANAGER 2   /   0.8.0",
+  "cd": "s cooldown",
+  "tags": [
+    "BASIC ATTACK",
+    "PASSIVE",
+    "SKILL 1",
+    "SKILL 2",
+    "ULTIMATE"
+  ],
+  "sm": {
+    "name": "Sack Man",
+    "role": "MELEE  /  TANK",
+    "tagline": "A heavy basket. One less enemy in the fight.",
+    "kit": [
+      "Sack Swing",
+      "Crying Burden",
+      "Basket Snatch",
+      "Basket Rattle",
+      "Into the Sack"
+    ],
+    "copy": [
+      "Swings his basket for 100% AD as physical damage.",
+      "Gain a stack when hard crowd control hits a visible enemy champion within 50 units, once per 1.5s. Each stack gives 5 armor for 5s, up to 3 stacks. New stacks refresh the timer. While active, basic attacks slow champions by 20% for 0.6s.",
+      "Deals 45 + 70% AD physical damage and pulls an enemy champion up to 12 units. The pull reaches 20 units if the target is slowed or Feared.",
+      "Deals 55 + 80% AD physical damage in a short cone and slows enemies by 30% for 1.25s."
+    ],
+    "phases": [
+      [
+        "Capture",
+        "Traps one enemy champion for 5s. The captive cannot act or be targeted."
+      ],
+      [
+        "Carry",
+        "Moves the captive up to 24 units. At the limit, the occupied basket stays in place."
+      ],
+      [
+        "Release",
+        "On a full release, the captive takes 80 + 80% AD physical damage once. Up to two other nearby enemies flee in Fear for 0.75s."
+      ]
+    ],
+    "summary": "Slow a group, pull one champion closer and carry them away for 5s. On release, up to two nearby enemies flee.",
+    "still": "The violet rim marks an occupied basket.",
+    "lines": [
+      "Each step rocks the basket.",
+      "The basket swings forward for a physical hit.",
+      "A stun nearby grants Burden.",
+      "1 stack   /   +5 armor",
+      "2 stacks   /   +10 armor",
+      "3 stacks   /   +15 armor",
+      "His swing now slows the target.",
+      "Pull up to 12 units.",
+      "Slow enemies in a cone by 30% for 1.25s.",
+      "Rattle into Snatch",
+      "Pull a slowed target up to 20 units.",
+      "He closes in on one champion.",
+      "Captured for 5 seconds.",
+      "The basket moves with him.",
+      "The captive cannot act or be targeted.",
+      "One hit on release. Two enemies flee.",
+      "Carry limit",
+      "At 24 units the basket stays put."
+    ],
+    "numbers": [
+      "8",
+      "7",
+      "19"
+    ]
+  },
+  "mg": {
+    "name": "Maiden Ghost",
+    "role": "MELEE  /  MAGIC ASSASSIN",
+    "tagline": "She slips behind the back line and haunts the strongest foe.",
+    "kit": [
+      "Spectral Swipe",
+      "Resentment",
+      "Presence Behind",
+      "Ghostly Touch",
+      "Possession"
+    ],
+    "copy": [
+      "A sweep of her sleeve deals 24 + 70% AP magic damage.",
+      "Each champion death while she is alive grants 8% magic power and attack speed. Stacks persist through respawn with no limit. Only the first six light up pips.",
+      "Blinks behind the farthest eligible enemy champion, deals 60 + 55% AP magic damage and inflicts Fear for 1s.",
+      "Deals 20 + 30% AP plus 3% of the target’s max HP as magic damage. The bonus caps at 30 against non-champions. Champion hits heal 15% of HP removed, up to 3% of her max HP."
+    ],
+    "phases": [
+      [
+        "Attach",
+        "Possesses the highest-Attack enemy in range for up to 10s. Steers them for 3s. After a warning, she can Fear one of their teammates for 1s."
+      ],
+      [
+        "Drain and strike",
+        "Each second deals 1% of the host’s max HP as magic damage. One strike can hit a teammate for 50% of the host’s Attack as physical damage. Each stack adds 8% of both base amounts."
+      ],
+      [
+        "Takedown",
+        "A kill or assist on the host refunds 90% of the remaining cooldown."
+      ]
+    ],
+    "summary": "Resentment stacks without limit. Each stack adds 8% of the base damage to both the drain and the strike during Possession.",
+    "still": "The tether follows the host as they move.",
+    "lines": [
+      "She floats into range.",
+      "The sleeve connects for magic damage.",
+      "Each champion death adds a stack while she lives.",
+      "Six pips. No stack limit.",
+      "She blinks behind her target and inflicts Fear.",
+      "She heals on contact.",
+      "She attaches to the host.",
+      "She steers for the first 3 seconds.",
+      "The host can act again.",
+      "A warning precedes Fear.",
+      "The tether follows the host.",
+      "She breaks away."
+    ],
+    "numbers": [
+      "11",
+      "8",
+      "20"
+    ]
+  },
+  "half": "0.5×   /   CAST DETAIL",
+  "combo": "COMBO"
+}
