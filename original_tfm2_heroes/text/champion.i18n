@@ -10,7 +10,7 @@
         "ult": "<#5ad0e6ff>Possession<> — Possesses the highest-Attack enemy in range for 10s. Steers for 3s and drains 1% of the host’s max HP as base magic damage each second. Can strike an ally of the host once for 50% of the host’s Attack as base physical damage and Fear one for 1s after a warning. Each Resentment stack adds 8% of the base damage to both the drain and the strike. Killing or assisting on the host refunds 90% of the remaining cooldown."
       },
       "original_mangtae_harabeoji": {
-        "name": "Mangtae Harabeoji",
+        "name": "Sack Man",
         "attack": "<#5ad0e6ff>Sack Swing<> — Deals <#a994f7ff>100% AD<> physical damage.",
         "passive": "<#5ad0e6ff>Crying Burden<> — New hard crowd control on a visible enemy champion within 50 units grants one Burden (once per 1.5s). Each grants <#a994f7ff>5 armor<> for 5s, up to 3 stacks. Gains refresh the timer. With Burden, champion basic hits slow by <#a994f7ff>20% for 0.6s<>.",
         "skill": "<#5ad0e6ff>Basket Snatch<> — Deals <#a994f7ff>45 + 70% AD<> physical damage and pulls a champion up to 12 units, or 20 if Slowed or Feared.",

@@ -21,6 +21,9 @@ def asset(key):
 champions = [read(path) for path in (root / "champion").glob("*.data_champion")]
 languages = read(root / "text/champion.i18n")
 assert set(languages) == {"en", "ko", "ja", "zh-hans", "zh-hant", "vi", "ru", "fr"}
+for locale, expected in (("en", "Sack Man"), ("ko", "망태 할아버지")):
+    name = languages[locale]["description"]["original_mangtae_harabeoji"]["name"]
+    assert name == expected, (locale, name)
 for champion in champions:
     cid = champion["id"]
     for ref in champion["skill_icons"]:

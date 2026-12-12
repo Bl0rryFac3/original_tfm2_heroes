@@ -31,3 +31,12 @@ The two lane matches establish that Mangtae participates under stock TFM2 orders
 
 Install ZIP SHA-256
 `cce6a74eeeaa2e7e3017b9d8c982adb09a62dbecf9b76c169876c8e4ab29dcdf`
+
+## v1.3.1 display names
+
+I extracted the v1.3.1 Windows x64 ZIP into separate clean English and Korean mod folders and opened the TFM2 0.8.0 Exhibition draft under Wine. Both the roster tile and the champion detail panel showed [Sack Man in English](../evidence/sack-man-1.3.1-en.png) and [망태 할아버지 in Korean](../evidence/sack-man-1.3.1-ko.png).
+
+Only the English display name changed in the localization data. All eight skill cards, the internal champion ID and gameplay are unchanged. The mod description no longer hardcodes the champion names, and the native library was rebuilt for the new version.
+
+v1.3.1 install ZIP SHA-256
+`cc416026a48da4ed9947d8ece226fda6041359ce49cc8b93e0d5ba9ea0227e84`
