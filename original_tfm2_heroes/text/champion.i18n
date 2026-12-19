@@ -12,10 +12,48 @@
       "original_mangtae_harabeoji": {
         "name": "Sack Man",
         "attack": "<#5ad0e6ff>Sack Swing<> — Deals <#a994f7ff>100% AD<> physical damage.",
-        "passive": "<#5ad0e6ff>Crying Burden<> — New hard crowd control on a visible enemy champion within 50 units grants one Burden (once per 1.5s). Each grants <#a994f7ff>5 armor<> for 5s, up to 3 stacks. Gains refresh the timer. With Burden, champion basic hits slow by <#a994f7ff>20% for 0.6s<>.",
+        "passive": "<#5ad0e6ff>Crying Burden<> — When a visible enemy champion within 50 units suffers new hard crowd control, gain Burden (once per 1.5s). Each stack grants <#a994f7ff>5 armor<> for 5s, up to 3 stacks. Gains refresh the duration. While active, basic attacks slow champions by <#a994f7ff>20% for 0.6s<>.",
         "skill": "<#5ad0e6ff>Basket Snatch<> — Deals <#a994f7ff>45 + 70% AD<> physical damage and pulls a champion up to 12 units, or 20 if Slowed or Feared.",
         "skill2": "<#5ad0e6ff>Basket Rattle<> — Rattles the sack in a cone for <#a994f7ff>55 + 80% AD<> physical damage and a <#a994f7ff>30% slow for 1.25s<>.",
-        "ult": "<#5ad0e6ff>Into the Sack<> — Seizes an enemy champion for <#a994f7ff>5s<>. The captive is untargetable and unable to act. Carry up to 24 units and release for <#a994f7ff>80 + 80% AD<> physical damage. Fears up to 2 other nearby enemies for 0.75s. <#a994f7ff>19s<> base cooldown."
+        "ult": "<#5ad0e6ff>Into the Sack<> — Seizes an enemy champion for <#a994f7ff>5s<>. The captive is untargetable and unable to act. Carries them up to 24 units. Release deals <#a994f7ff>80 + 80% AD<> physical damage. Fears up to 2 other nearby enemies for 0.75s. <#a994f7ff>19s<> base cooldown."
+      },
+      "original_brewmaster": {
+        "name": "Brewmaster",
+        "attack": "Deals <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>100%<> physical damage.",
+        "skill": "Heals another allied champion for <#81edacff>90<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>55%<> HP and grants <#c0f363ff>25%<> attack speed for <#ffce49ff>3s<>.",
+        "skill2": "Heals another allied champion for <#81edacff>110<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>65%<> HP. Blocks new pulls, grabs and knockbacks for <#ffce49ff>1.25s<>.",
+        "ult": "All nearby champions, including Brewmaster and enemies, gain <#c0f363ff>15%<> attack speed for <#ffce49ff>4s<>. Enemies also lose <#ff9370ff>12<> Armor and Magic Resistance."
+      },
+      "original_ace": {
+        "name": "Ace",
+        "attack": "Throws a baseball for <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>100%<> physical damage.",
+        "passive": "Every <#ffce49ff>3<> champion kills or assists permanently grant <#c0f363ff>3%<> Attack and attack speed. Up to <#ffce49ff>9<> stacks.",
+        "skill": "Gain <#c0f363ff>15%<> movement speed for <#ffce49ff>3s<>. Basic attacks deal <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>24%<> extra physical damage to the primary target, excluding towers.",
+        "skill2": "Heal <#81edacff>150<> HP. For <#ffce49ff>6s<>, hitting a champion with a basic attack also deals <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>133%<> physical damage to up to two other champions within <#ffce49ff>30<> of the target.",
+        "ult": "For <#ffce49ff>6s<>, boost normal skills and current Windup bonuses by <#c0f363ff>33%<>. Slow enemies within <#ffce49ff>50<> by <#ff9370ff>18%<>. New Windup progress applies afterward."
+      },
+      "original_jeoseung_saja": {
+        "name": "Soul Escort",
+        "attack": "Deals <#a994f7ff>32<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>70%<> magic damage.",
+        "passive": "Mark enemy champions below <#81edacff>35%<> HP. Direct hits deal <#a994f7ff>12<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>12%<> extra magic damage. A marked takedown cuts both basic skill cooldowns by <#ffce49ff>1.5s<> once per second.",
+        "skill": "Deal <#a994f7ff>65<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>65%<> magic damage. Champions lose <#ff9370ff>8<> Magic Resist for <#ffce49ff>3s<>. Up to 2 nearby minions or regular monsters take half base damage.",
+        "skill2": "Blink through the nearest safe mark for <#a994f7ff>70<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>60%<> magic damage. Slow by <#ff9370ff>25%<> for <#ffce49ff>1s<>. Isolated or feared targets leave 2 pulses of <#a994f7ff>20<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>10%<>. With no safe mark, flash in place for half base damage and half cooldown.",
+        "ult": "Restrain a champion for <#ffce49ff>2s<>, then pull up to <#ffce49ff>24<> and deal <#a994f7ff>100<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>50%<> magic damage. Fear up to 2 other nearby champions for <#ffce49ff>0.6s<>. Broken chains cancel release."
+      },
+      "original_blood_knight": {
+        "name": "Blood Knight",
+        "attack": "Deal <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>100%<> physical damage.",
+        "passive": "For each <#81edacff>1%<> of missing HP, gain <#c0f363ff>0.5%<> attack speed and <#81edacff>0.25<> percentage points of Life Steal. Round each total down.",
+        "skill": "Sweep in front for <#ff9028ff>60<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>110%<> physical damage. Recover <#81edacff>20%<> of HP lost to the hit by champions and <#81edacff>10%<> by minions and regular jungle monsters.",
+        "skill2": "Deal <#ff9028ff>40<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>50%<> physical damage to an enemy champion. Pull them up to <#ffce49ff>36<> units toward you, then stun for <#ffce49ff>1s<>.",
+        "ult": "Gain <#ff9028ff>25%<> Attack, <#c0f363ff>30%<> attack speed and <#81edacff>15<> percentage points of Life Steal for <#ffce49ff>8s<>."
+      },
+      "original_librarian": {
+        "name": "Librarian",
+        "attack": "Deal <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>85%<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>50%<> magic damage.",
+        "skill": "Slam a book onto one enemy for <#a994f7ff>90<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>80%<> magic damage and stun them for <#ffce49ff>0.75s<>.",
+        "skill2": "Raise a shelf with <#81edacff>260<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>60%<> HP for <#ffce49ff>4s<>. Each enemy champion is rooted once for <#ffce49ff>0.6s<> on contact. If destroyed, it spills books for <#a994f7ff>70<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>60%<> magic damage nearby.",
+        "ult": "Send a cart straight ahead. On hitting a wall or enemy champion, deal <#a994f7ff>125<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>75%<> magic damage nearby. A direct hit deals <#a994f7ff>75<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>45%<> extra magic damage and stuns for <#ffce49ff>1.25s<>. Scattered books slow enemies on them by <#ff9370ff>30%<> for up to <#ffce49ff>3s<>."
       }
     },
     "skill_name": {
@@ -32,6 +70,39 @@
         "skill1": "Basket Snatch",
         "skill2": "Basket Rattle",
         "ult": "Into the Sack"
+      },
+      "original_brewmaster": {
+        "attack": "Mug Swing",
+        "skill1": "Craft Beer",
+        "skill2": "Well-Grilled BBQ",
+        "ult": "Cheers!"
+      },
+      "original_ace": {
+        "attack": "Fastball",
+        "passive": "Windup",
+        "skill1": "Play Ball!",
+        "skill2": "Three Up, Three Down",
+        "ult": "Perfect Game"
+      },
+      "original_jeoseung_saja": {
+        "attack": "Brush",
+        "passive": "Death Ledger",
+        "skill1": "Death Writ",
+        "skill2": "Soul Lantern Step",
+        "ult": "Escort to the Underworld"
+      },
+      "original_blood_knight": {
+        "attack": "Greatsword Strike",
+        "passive": "Bloodthirst",
+        "skill1": "Blood Sword",
+        "skill2": "Blood Chain",
+        "ult": "Blood Frenzy"
+      },
+      "original_librarian": {
+        "attack": "Book Swipe",
+        "skill1": "Book Slam",
+        "skill2": "Bookshelf",
+        "ult": "Runaway Book Cart"
       }
     }
   },
@@ -48,10 +119,48 @@
       "original_mangtae_harabeoji": {
         "name": "망태 할아버지",
         "attack": "<#5ad0e6ff>망태 휘두르기<> — <#a994f7ff>공격력의 100%<>만큼 물리 피해를 입힌다.",
-        "passive": "<#5ad0e6ff>울음의 짐<> — 50 이내의 보이는 적 챔피언이 행동 불가 효과에 새로 걸리면 짐을 얻는다(1.5초당 1회). 5초간 중첩당 <#a994f7ff>방어력 5<>, 최대 3중첩. 중첩을 얻으면 지속 시간이 갱신된다. 짐이 있으면 적 챔피언 기본 공격 적중 시 <#a994f7ff>0.6초간 20%<> 둔화한다.",
+        "passive": "<#5ad0e6ff>울음의 짐<> — 거리 50 이내에서 시야에 들어온 적 챔피언이 행동 불가 상태가 되면 짐을 얻는다(1.5초마다 1회). 5초간 중첩당 <#a994f7ff>방어력 5<>가 증가하며 최대 3회 중첩된다. 중첩 시 지속 시간이 갱신된다. 짐이 있으면 기본 공격으로 적 챔피언을 <#a994f7ff>0.6초간 20%<> 둔화시킨다.",
         "skill": "<#5ad0e6ff>망태 낚아채기<> — 적 챔피언에게 <#a994f7ff>45 + 공격력의 70%<>만큼 물리 피해를 입히고 최대 12만큼 끌어당긴다. 둔화 또는 공포 상태라면 최대 20만큼 끌어당긴다.",
         "skill2": "<#5ad0e6ff>망태 흔들기<> — 부채꼴 범위에 <#a994f7ff>55 + 공격력의 80%<>만큼 물리 피해를 입히고 <#a994f7ff>1.25초간 30%<> 둔화한다.",
-        "ult": "<#5ad0e6ff>망태 속으로<> — 적 챔피언을 <#a994f7ff>5초간<> 망태에 가둔다. 대상은 지정할 수 없으며 행동할 수 없다. 최대 24만큼 옮기고 꺼낼 때 <#a994f7ff>80 + 공격력의 80%<>만큼 물리 피해를 입힌다. 주변의 다른 적 최대 2명에게 0.75초간 공포를 부여한다. 기본 재사용 대기시간 <#a994f7ff>19초<>."
+        "ult": "<#5ad0e6ff>망태 속으로<> — 적 챔피언을 <#a994f7ff>5초간<> 망태에 가둔다. 갇힌 적은 행동할 수 없고 대상으로 지정되지 않는다. 최대 24만큼 옮길 수 있다. 풀려날 때 대상에게 <#a994f7ff>80 + 공격력의 80%<>만큼 물리 피해를 입힌다. 주변의 다른 적 최대 2명에게 0.75초간 공포를 부여한다. 기본 재사용 대기시간 <#a994f7ff>19초<>."
+      },
+      "original_brewmaster": {
+        "name": "브루마스터",
+        "attack": "<i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>100%<>의 물리 피해를 입힙니다.",
+        "skill": "자신을 제외한 아군 챔피언 한 명의 체력을 <#81edacff>90<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>55%<>만큼 회복시키고 <#ffce49ff>3초<> 동안 공격 속도를 <#c0f363ff>25%<> 높입니다.",
+        "skill2": "자신을 제외한 아군 챔피언 한 명의 체력을 <#81edacff>110<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>65%<>만큼 회복시킵니다. <#ffce49ff>1.25초<> 동안 새로 받는 끌어당기기, 붙잡기, 밀치기를 막습니다.",
+        "ult": "자신과 적을 포함한 주변 모든 챔피언의 공격 속도가 <#ffce49ff>4초<> 동안 <#c0f363ff>15%<> 증가합니다. 적은 같은 시간 동안 방어력과 마법 저항력이 각각 <#ff9370ff>12<> 감소합니다."
+      },
+      "original_ace": {
+        "name": "에이스",
+        "attack": "야구공을 던져 <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>100%<>의 물리 피해를 입힙니다.",
+        "passive": "적 챔피언 처치에 <#ffce49ff>3<>회 관여할 때마다 공격력과 공격 속도가 영구적으로 <#c0f363ff>3%<> 증가합니다. 최대 <#ffce49ff>9<>회 중첩됩니다.",
+        "skill": "<#ffce49ff>3초<> 동안 이동 속도가 <#c0f363ff>15%<> 증가하고 기본 공격 시 주 대상에게 <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>24%<>의 추가 물리 피해를 입힙니다. 타워는 제외됩니다.",
+        "skill2": "체력을 <#81edacff>150<> 회복합니다. <#ffce49ff>6초<> 동안 적 챔피언을 기본 공격하면 대상 반경 <#ffce49ff>30<> 내 다른 적 챔피언 최대 2명에게 각각 <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>133%<>의 물리 피해를 입힙니다.",
+        "ult": "<#ffce49ff>6초<> 동안 일반 스킬과 기존 와인드업 중첩의 효과가 <#c0f363ff>33%<> 강화되고 반경 <#ffce49ff>50<> 내 적의 이동 속도가 <#ff9370ff>18%<> 감소합니다. 새 중첩은 종료 후 반영됩니다."
+      },
+      "original_jeoseung_saja": {
+        "name": "저승사자",
+        "attack": "<#a994f7ff>32<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>70%<>의 마법 피해를 입힙니다.",
+        "passive": "체력이 <#81edacff>35%<> 미만인 적 챔피언을 생사부에 적습니다. 직접 피해를 줄 때 <#a994f7ff>12<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>12%<>의 추가 마법 피해를 입힙니다. 처치에 관여하면 일반 스킬의 남은 재사용 대기시간이 <#ffce49ff>1.5초<> 감소합니다. 초당 1회 발동합니다.",
+        "skill": "<#a994f7ff>65<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>65%<>의 마법 피해를 입히고 챔피언의 마법 저항력을 <#ffce49ff>3초<>간 <#ff9370ff>8<> 낮춥니다. 주변 미니언과 일반 몬스터 최대 2마리에게 기본 피해의 절반을 입힙니다.",
+        "skill2": "가까운 표식 대상 너머로 이동해 <#a994f7ff>70<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>60%<>의 마법 피해를 입히고 <#ffce49ff>1초<>간 <#ff9370ff>25%<> 둔화시킵니다. 고립되거나 공포에 걸린 적은 불꽃을 남겨 <#a994f7ff>20<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>10%<>의 피해를 2회 줍니다. 이동할 수 없으면 제자리에서 기본 피해와 재사용 대기시간이 절반이 됩니다.",
+        "ult": "적을 <#ffce49ff>2초<>간 제압한 뒤 최대 <#ffce49ff>24<>만큼 당겨 <#a994f7ff>100<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>50%<>의 마법 피해를 입힙니다. 주변 다른 적 챔피언 최대 2명에게 <#ffce49ff>0.6초<>간 공포를 부여합니다. 사슬이 끊어지면 해제 효과가 사라집니다."
+      },
+      "original_blood_knight": {
+        "name": "혈기사",
+        "attack": "<i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>100%<>의 물리 피해를 입힙니다.",
+        "passive": "잃은 체력 <#81edacff>1%<>당 공격 속도가 <#c0f363ff>0.5%<>, 생명력 흡수가 <#81edacff>0.25<>%p 증가합니다. 각 증가량의 소수점 이하는 버립니다.",
+        "skill": "전방을 베어 <#ff9028ff>60<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>110%<>의 물리 피해를 입힙니다. 이 공격으로 챔피언이 잃은 체력의 <#81edacff>20%<>, 미니언과 일반 정글 몬스터가 잃은 체력의 <#81edacff>10%<>만큼 체력을 회복합니다.",
+        "skill2": "적 챔피언에게 <#ff9028ff>40<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>50%<>의 물리 피해를 입히고 자신 쪽으로 최대 <#ffce49ff>36<>만큼 끌어당긴 뒤 <#ffce49ff>1초<>간 기절시킵니다.",
+        "ult": "<#ffce49ff>8초<>간 공격력이 <#ff9028ff>25%<>, 공격 속도가 <#c0f363ff>30%<>, 생명력 흡수가 <#81edacff>15<>%p 증가합니다."
+      },
+      "original_librarian": {
+        "name": "사서",
+        "attack": "<i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>85%<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>50%<>의 마법 피해를 입힙니다.",
+        "skill": "책으로 적 하나를 내려쳐 <#a994f7ff>90<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>80%<>의 마법 피해를 입히고 <#ffce49ff>0.75초<>간 기절시킵니다.",
+        "skill2": "<#ffce49ff>4초<> 동안 체력이 <#81edacff>260<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>60%<>인 책장을 소환합니다. 닿은 적 챔피언은 한 번씩 <#ffce49ff>0.6초<>간 속박됩니다. 파괴되면 책이 쏟아져 주변 적에게 <#a994f7ff>70<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>60%<>의 마법 피해를 입힙니다.",
+        "ult": "북카트를 직선으로 밀어 보냅니다. 벽이나 적 챔피언과 충돌하면 주변 적에게 <#a994f7ff>125<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>75%<>의 마법 피해를 입힙니다. 직격당한 챔피언은 <#a994f7ff>75<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>45%<>의 추가 마법 피해를 받고 <#ffce49ff>1.25초<>간 기절합니다. 쏟아진 책은 <#ffce49ff>3초<>간 남아 그 위에 있는 적의 이동 속도를 <#ff9370ff>30%<> 감소시킵니다."
       }
     },
     "skill_name": {
@@ -68,6 +177,39 @@
         "skill1": "망태 낚아채기",
         "skill2": "망태 흔들기",
         "ult": "망태 속으로"
+      },
+      "original_brewmaster": {
+        "attack": "맥주잔 휘두르기",
+        "skill1": "수제 맥주",
+        "skill2": "잘 구운 바베큐",
+        "ult": "건배!"
+      },
+      "original_ace": {
+        "attack": "직구",
+        "passive": "와인드업",
+        "skill1": "플레이볼",
+        "skill2": "삼자범퇴",
+        "ult": "퍼펙트 게임"
+      },
+      "original_jeoseung_saja": {
+        "attack": "붓질",
+        "passive": "생사부",
+        "skill1": "사망 선고",
+        "skill2": "혼등 걸음",
+        "ult": "저승길 인도"
+      },
+      "original_blood_knight": {
+        "attack": "대검 공격",
+        "passive": "피의 갈증",
+        "skill1": "혈검",
+        "skill2": "피의 사슬",
+        "ult": "혈의 광란"
+      },
+      "original_librarian": {
+        "attack": "책 휘두르기",
+        "skill1": "책 내려치기",
+        "skill2": "책장 소환",
+        "ult": "폭주하는 북카트"
       }
     }
   },
@@ -88,6 +230,44 @@
         "skill": "<#5ad0e6ff>袋の引き縄<> — 敵チャンピオンに<#a994f7ff>45 + 攻撃力の70%<>の物理ダメージを与え、最大12引き寄せる。スロウか恐怖状態なら最大20。",
         "skill2": "<#5ad0e6ff>袋揺すり<> — 扇形範囲に<#a994f7ff>55 + 攻撃力の80%<>の物理ダメージと<#a994f7ff>1.25秒間30%<>のスロウを与える。",
         "ult": "<#5ad0e6ff>袋の中へ<> — 敵チャンピオンを<#a994f7ff>5秒間<>袋に閉じ込める。対象は指定不能で行動できない。最大24運び、解放時に<#a994f7ff>80 + 攻撃力の80%<>の物理ダメージを与え、周囲の他の敵最大2体に0.75秒の恐怖を与える。基本クールダウン<#a994f7ff>19秒<>。"
+      },
+      "original_brewmaster": {
+        "name": "醸造家",
+        "attack": "<i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>100%<>の物理ダメージを与える。",
+        "skill": "自分以外の味方チャンピオン1体のHPを<#81edacff>90<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>55%<>回復し、<#ffce49ff>3秒<>間、攻撃速度を<#c0f363ff>25%<>上げる。",
+        "skill2": "自分以外の味方チャンピオン1体のHPを<#81edacff>110<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>65%<>回復し、<#ffce49ff>1.25秒<>間、新たな引き寄せ、拘束、ノックバックを防ぐ。",
+        "ult": "自身と敵を含む周囲の全チャンピオンの攻撃速度が<#ffce49ff>4秒<>間<#c0f363ff>15%<>上がる。さらに敵の防御力と魔法防御力がそれぞれ<#ff9370ff>12<>下がる。"
+      },
+      "original_ace": {
+        "name": "エース",
+        "attack": "ボールを投げて<i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>100%<>の物理ダメージを与える。",
+        "passive": "キルとアシストの合計が<#ffce49ff>3<>増えるたびに攻撃力と攻撃速度が永続的に<#c0f363ff>3%<>上昇する。最大<#ffce49ff>9<>スタック。",
+        "skill": "<#ffce49ff>3秒<>間、移動速度が<#c0f363ff>15%<>上昇し、通常攻撃で主対象に<i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>24%<>の追加物理ダメージを与える。タワーは除く。",
+        "skill2": "HPを<#81edacff>150<>回復する。<#ffce49ff>6秒<>間、敵チャンピオンを通常攻撃すると、対象の半径<#ffce49ff>30<>以内にいる他の敵チャンピオン最大2体にもそれぞれ<i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>133%<>の物理ダメージを与える。",
+        "ult": "<#ffce49ff>6秒<>間、通常スキルと獲得済みのワインドアップの効果が<#c0f363ff>33%<>上昇し、半径<#ffce49ff>50<>以内の敵の移動速度が<#ff9370ff>18%<>低下する。新たなスタックは終了後に反映される。"
+      },
+      "original_jeoseung_saja": {
+        "name": "死神",
+        "attack": "<#a994f7ff>32<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>70%<>の魔法ダメージを与える。",
+        "passive": "HPが<#81edacff>35%<>未満の敵チャンピオンを記す。直撃時に<#a994f7ff>12<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>12%<>の追加魔法ダメージ。記した敵のキルかアシストで通常スキルの残り時間を<#ffce49ff>1.5秒<>短縮。毎秒1回まで。",
+        "skill": "<#a994f7ff>65<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>65%<>の魔法ダメージ。チャンピオンの魔法防御を<#ffce49ff>3秒<>間<#ff9370ff>8<>下げる。周囲のミニオンか通常モンスター最大2体に基本ダメージの半分を与える。",
+        "skill2": "最寄りの印を通り抜け、<#a994f7ff>70<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>60%<>の魔法ダメージと<#ffce49ff>1秒<>間<#ff9370ff>25%<>の減速。孤立か恐怖状態なら残り火が<#a994f7ff>20<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>10%<>のダメージを2回与える。移動不可ならその場で基本ダメージと再使用時間を半減。",
+        "ult": "敵を<#ffce49ff>2秒<>間拘束し、最大<#ffce49ff>24<>引き寄せて<#a994f7ff>100<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>50%<>の魔法ダメージ。周囲の他の敵チャンピオン最大2体に<#ffce49ff>0.6秒<>間恐怖を与える。鎖が切れると中断。"
+      },
+      "original_blood_knight": {
+        "name": "血の騎士",
+        "attack": "<i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>100%<>の物理ダメージを与える。",
+        "passive": "失ったHP<#81edacff>1%<>ごとに攻撃速度が<#c0f363ff>0.5%<>、ライフスティールが<#81edacff>0.25<>ポイント上昇。各上昇量の小数点以下は切り捨て。",
+        "skill": "前方を薙ぎ払い、<#ff9028ff>60<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>110%<>の物理ダメージを与える。この攻撃で失わせたHPのうち、チャンピオンなら<#81edacff>20%<>、ミニオンと通常の中立モンスターなら<#81edacff>10%<>を回復する。",
+        "skill2": "敵チャンピオンに<#ff9028ff>40<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>50%<>の物理ダメージを与え、最大<#ffce49ff>36<>引き寄せてから<#ffce49ff>1秒<>間スタンさせる。",
+        "ult": "<#ffce49ff>8秒<>間、攻撃力が<#ff9028ff>25%<>、攻撃速度が<#c0f363ff>30%<>、ライフスティールが<#81edacff>15<>ポイント上昇する。"
+      },
+      "original_librarian": {
+        "name": "司書",
+        "attack": "<i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>85%<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>50%<>の魔法ダメージを与える。",
+        "skill": "敵1体に本を叩きつけ、<#a994f7ff>90<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>80%<>の魔法ダメージを与え、<#ffce49ff>0.75秒<>間スタンさせる。",
+        "skill2": "HPが<#81edacff>260<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>60%<>の本棚を<#ffce49ff>4秒<>間召喚する。触れた敵チャンピオンを1体につき1回だけ<#ffce49ff>0.6秒<>間束縛する。破壊されると本がこぼれ、周囲の敵に<#a994f7ff>70<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>60%<>の魔法ダメージを与える。",
+        "ult": "カートを直進させる。壁か敵チャンピオンに衝突すると周囲に<#a994f7ff>125<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>75%<>の魔法ダメージ。直撃した敵にはさらに<#a994f7ff>75<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>45%<>の魔法ダメージを与え、<#ffce49ff>1.25秒<>間スタンさせる。散らばった本は<#ffce49ff>3秒<>間残り、上にいる敵の移動速度を<#ff9370ff>30%<>低下させる。"
       }
     },
     "skill_name": {
@@ -104,6 +284,39 @@
         "skill1": "袋の引き縄",
         "skill2": "袋揺すり",
         "ult": "袋の中へ"
+      },
+      "original_brewmaster": {
+        "attack": "ジョッキ殴り",
+        "skill1": "クラフトビール",
+        "skill2": "特製バーベキュー",
+        "ult": "乾杯！"
+      },
+      "original_ace": {
+        "attack": "ストレート",
+        "passive": "ワインドアップ",
+        "skill1": "プレイボール！",
+        "skill2": "三者凡退",
+        "ult": "完全試合"
+      },
+      "original_jeoseung_saja": {
+        "attack": "筆払い",
+        "passive": "生死簿",
+        "skill1": "死の宣告",
+        "skill2": "魂灯の歩み",
+        "ult": "黄泉への導き"
+      },
+      "original_blood_knight": {
+        "attack": "大剣の一撃",
+        "passive": "血の渇き",
+        "skill1": "血剣",
+        "skill2": "血の鎖",
+        "ult": "血の狂乱"
+      },
+      "original_librarian": {
+        "attack": "本で薙ぎ払い",
+        "skill1": "本の叩きつけ",
+        "skill2": "本棚召喚",
+        "ult": "暴走ブックカート"
       }
     }
   },
@@ -124,6 +337,44 @@
         "skill": "<#5ad0e6ff>绳袋擒拿<> — 对敌方英雄造成<#a994f7ff>45 + 70%攻击力<>的物理伤害并拉近至多12。目标已被减速或恐惧时至多拉近20。",
         "skill2": "<#5ad0e6ff>摇袋震响<> — 对扇形范围造成<#a994f7ff>55 + 80%攻击力<>的物理伤害，并<#a994f7ff>减速30%，持续1.25秒<>。",
         "ult": "<#5ad0e6ff>收入袋中<> — 将一名敌方英雄装入袋中<#a994f7ff>5秒<>。目标无法被选取或行动。最多搬运24，放出时造成<#a994f7ff>80 + 80%攻击力<>的物理伤害，并恐惧附近至多2名其他敌人0.75秒。基础冷却<#a994f7ff>19秒<>。"
+      },
+      "original_brewmaster": {
+        "name": "酿酒师",
+        "attack": "造成<i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>100%<>的物理伤害。",
+        "skill": "为另一名友方英雄恢复<#81edacff>90<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>55%<>点生命值，并使其攻击速度提高<#c0f363ff>25%<>，持续<#ffce49ff>3秒<>。",
+        "skill2": "为另一名友方英雄恢复<#81edacff>110<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>65%<>点生命值，并在<#ffce49ff>1.25秒<>内阻挡新的拉拽、抓取和击退效果。",
+        "ult": "周围所有英雄（包括自身和敌方英雄）的攻击速度提高<#c0f363ff>15%<>，持续<#ffce49ff>4秒<>。期间敌方英雄的护甲和魔法抗性各降低<#ff9370ff>12<>点。"
+      },
+      "original_ace": {
+        "name": "王牌投手",
+        "attack": "投出棒球，造成<i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>100%<>物理伤害。",
+        "passive": "每参与<#ffce49ff>3<>次击杀敌方英雄，攻击力和攻击速度永久提升<#c0f363ff>3%<>，最多叠加<#ffce49ff>9<>层。",
+        "skill": "<#ffce49ff>3秒<>内移动速度提升<#c0f363ff>15%<>，普攻对主要目标额外造成<i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>24%<>物理伤害，防御塔除外。",
+        "skill2": "立即恢复<#81edacff>150<>点生命值。<#ffce49ff>6秒<>内普攻命中敌方英雄时，对目标周围<#ffce49ff>30<>范围内最多两名其他敌方英雄各造成<i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>133%<>物理伤害。",
+        "ult": "<#ffce49ff>6秒<>内普通技能和已有被动层数的效果增强<#c0f363ff>33%<>，自身周围<#ffce49ff>50<>范围内的敌人减速<#ff9370ff>18%<>。新获得的层数在结束后生效。"
+      },
+      "original_jeoseung_saja": {
+        "name": "引魂使",
+        "attack": "造成<#a994f7ff>32<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>70%<>魔法伤害。",
+        "passive": "标记生命值低于<#81edacff>35%<>的敌方英雄。直接命中额外造成<#a994f7ff>12<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>12%<>魔法伤害。参与击杀标记目标时，两个普通技能的剩余冷却时间缩短<#ffce49ff>1.5秒<>，每秒至多一次。",
+        "skill": "造成<#a994f7ff>65<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>65%<>魔法伤害。英雄的魔法抗性降低<#ff9370ff>8<>，持续<#ffce49ff>3秒<>。附近至多2个小兵或普通野怪受到一半基础伤害。",
+        "skill2": "闪至最近可安全抵达的标记目标身后，造成<#a994f7ff>70<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>60%<>魔法伤害并减速<#ff9370ff>25%<>，持续<#ffce49ff>1秒<>。若其孤立或已被恐惧，留下灵火造成2次<#a994f7ff>20<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>10%<>伤害。无法位移时原地闪光，基础伤害和冷却时间减半。",
+        "ult": "压制目标<#ffce49ff>2秒<>，随后拉近至多<#ffce49ff>24<>并造成<#a994f7ff>100<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>50%<>魔法伤害。恐惧附近至多2名其他敌方英雄<#ffce49ff>0.6秒<>。断链则中断。"
+      },
+      "original_blood_knight": {
+        "name": "血骑士",
+        "attack": "造成<i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>100%<>物理伤害。",
+        "passive": "每损失<#81edacff>1%<>生命值，攻击速度提高<#c0f363ff>0.5%<>，生命偷取提高<#81edacff>0.25<>个百分点。各项总加成向下取整。",
+        "skill": "横扫前方，造成<#ff9028ff>60<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>110%<>物理伤害。回复相当于本次攻击使敌方英雄损失生命值的<#81edacff>20%<>、小兵和普通野怪损失生命值的<#81edacff>10%<>的生命值。",
+        "skill2": "对敌方英雄造成<#ff9028ff>40<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>50%<>物理伤害，将其向自己拉近最多<#ffce49ff>36<>距离，随后使其眩晕<#ffce49ff>1秒<>。",
+        "ult": "<#ffce49ff>8秒<>内攻击力提高<#ff9028ff>25%<>，攻击速度提高<#c0f363ff>30%<>，生命偷取提高<#81edacff>15<>个百分点。"
+      },
+      "original_librarian": {
+        "name": "图书管理员",
+        "attack": "造成<i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>85%<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>50%<>魔法伤害。",
+        "skill": "用书猛击一名敌人，造成<#a994f7ff>90<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>80%<>魔法伤害并使其眩晕<#ffce49ff>0.75秒<>。",
+        "skill2": "召唤生命值为<#81edacff>260<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>60%<>的书架，持续<#ffce49ff>4秒<>。每名敌方英雄首次接触时被禁锢<#ffce49ff>0.6秒<>。书架被摧毁时，书本散落，对周围敌人造成<#a994f7ff>70<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>60%<>魔法伤害。",
+        "ult": "推出直线行驶的书车。撞到墙壁或敌方英雄时，对周围敌人造成<#a994f7ff>125<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>75%<>魔法伤害。被直接撞中的英雄额外受到<#a994f7ff>75<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>45%<>魔法伤害并眩晕<#ffce49ff>1.25秒<>。散落的书本持续<#ffce49ff>3秒<>，使站在上面的敌人减速<#ff9370ff>30%<>。"
       }
     },
     "skill_name": {
@@ -140,6 +391,39 @@
         "skill1": "绳袋擒拿",
         "skill2": "摇袋震响",
         "ult": "收入袋中"
+      },
+      "original_brewmaster": {
+        "attack": "酒杯挥击",
+        "skill1": "精酿啤酒",
+        "skill2": "炭烤肉排",
+        "ult": "干杯！"
+      },
+      "original_ace": {
+        "attack": "直球",
+        "passive": "振臂蓄力",
+        "skill1": "开球！",
+        "skill2": "三上三下",
+        "ult": "完全比赛"
+      },
+      "original_jeoseung_saja": {
+        "attack": "挥笔",
+        "passive": "生死簿",
+        "skill1": "索命书",
+        "skill2": "引魂灯步",
+        "ult": "黄泉引路"
+      },
+      "original_blood_knight": {
+        "attack": "巨剑斩击",
+        "passive": "嗜血",
+        "skill1": "血剑",
+        "skill2": "鲜血锁链",
+        "ult": "鲜血狂怒"
+      },
+      "original_librarian": {
+        "attack": "挥书横扫",
+        "skill1": "重书猛击",
+        "skill2": "召唤书架",
+        "ult": "失控的书车"
       }
     }
   },
@@ -160,6 +444,44 @@
         "skill": "<#5ad0e6ff>繩袋擒拿<> — 對敵方英雄造成<#a994f7ff>45 + 70%攻擊力<>的物理傷害並拉近至多12。目標已被緩速或恐懼時至多拉近20。",
         "skill2": "<#5ad0e6ff>搖袋震響<> — 對扇形範圍造成<#a994f7ff>55 + 80%攻擊力<>的物理傷害，並<#a994f7ff>緩速30%，持續1.25秒<>。",
         "ult": "<#5ad0e6ff>收入袋中<> — 將一名敵方英雄裝入袋中<#a994f7ff>5秒<>。目標無法被選取或行動。最多搬運24，放出時造成<#a994f7ff>80 + 80%攻擊力<>的物理傷害，並恐懼附近至多2名其他敵人0.75秒。基礎冷卻<#a994f7ff>19秒<>。"
+      },
+      "original_brewmaster": {
+        "name": "釀酒師",
+        "attack": "造成<i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>100%<>的物理傷害。",
+        "skill": "為另一名友方英雄恢復<#81edacff>90<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>55%<>點生命值，並使其攻擊速度提高<#c0f363ff>25%<>，持續<#ffce49ff>3秒<>。",
+        "skill2": "為另一名友方英雄恢復<#81edacff>110<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>65%<>點生命值，並在<#ffce49ff>1.25秒<>內阻擋新的拉扯、抓取和擊退效果。",
+        "ult": "周圍所有英雄（包括自身與敵方英雄）的攻擊速度提高<#c0f363ff>15%<>，持續<#ffce49ff>4秒<>。期間敵方英雄的物理防禦和魔法防禦各降低<#ff9370ff>12<>點。"
+      },
+      "original_ace": {
+        "name": "王牌投手",
+        "attack": "投出棒球，造成<i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>100%<>物理傷害。",
+        "passive": "每參與<#ffce49ff>3<>次擊殺敵方英雄，攻擊力和攻擊速度永久提升<#c0f363ff>3%<>，最多疊加<#ffce49ff>9<>層。",
+        "skill": "<#ffce49ff>3秒<>內移動速度提升<#c0f363ff>15%<>，普攻對主要目標額外造成<i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>24%<>物理傷害，防禦塔除外。",
+        "skill2": "立即恢復<#81edacff>150<>點生命值。<#ffce49ff>6秒<>內普攻命中敵方英雄時，對目標周圍<#ffce49ff>30<>範圍內最多兩名其他敵方英雄各造成<i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>133%<>物理傷害。",
+        "ult": "<#ffce49ff>6秒<>內一般技能和已有被動層數的效果增強<#c0f363ff>33%<>，自身周圍<#ffce49ff>50<>範圍內的敵人減速<#ff9370ff>18%<>。新獲得的層數在結束後生效。"
+      },
+      "original_jeoseung_saja": {
+        "name": "引魂使",
+        "attack": "造成<#a994f7ff>32<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>70%<>魔法傷害。",
+        "passive": "標記生命值低於<#81edacff>35%<>的敵方英雄。直接命中額外造成<#a994f7ff>12<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>12%<>魔法傷害。參與擊殺標記目標時，兩個普通技能的剩餘冷卻時間縮短<#ffce49ff>1.5秒<>，每秒至多一次。",
+        "skill": "造成<#a994f7ff>65<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>65%<>魔法傷害。英雄的魔法抗性降低<#ff9370ff>8<>，持續<#ffce49ff>3秒<>。附近至多2個小兵或普通野怪受到一半基礎傷害。",
+        "skill2": "閃至最近可安全抵達的標記目標身後，造成<#a994f7ff>70<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>60%<>魔法傷害並緩速<#ff9370ff>25%<>，持續<#ffce49ff>1秒<>。若其孤立或已被恐懼，留下靈火造成2次<#a994f7ff>20<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>10%<>傷害。無法位移時原地閃光，基礎傷害和冷卻時間減半。",
+        "ult": "壓制目標<#ffce49ff>2秒<>，隨後拉近至多<#ffce49ff>24<>並造成<#a994f7ff>100<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>50%<>魔法傷害。恐懼附近至多2名其他敵方英雄<#ffce49ff>0.6秒<>。斷鏈則中斷。"
+      },
+      "original_blood_knight": {
+        "name": "血騎士",
+        "attack": "造成<i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>100%<>物理傷害。",
+        "passive": "每失去<#81edacff>1%<>生命，攻速提高<#c0f363ff>0.5%<>，普攻吸血提高<#81edacff>0.25<>個百分點。各項總加成無條件捨去小數。",
+        "skill": "橫掃前方，造成<#ff9028ff>60<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>110%<>物理傷害。依本次攻擊使目標損失的生命回復自身生命，英雄為<#81edacff>20%<>，小兵與一般野怪為<#81edacff>10%<>。",
+        "skill2": "對敵方英雄造成<#ff9028ff>40<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>50%<>物理傷害，將其拉近最多<#ffce49ff>36<>距離，接著暈眩<#ffce49ff>1秒<>。",
+        "ult": "<#ffce49ff>8秒<>內攻擊力提高<#ff9028ff>25%<>，攻速提高<#c0f363ff>30%<>，普攻吸血提高<#81edacff>15<>個百分點。"
+      },
+      "original_librarian": {
+        "name": "圖書管理員",
+        "attack": "造成<i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>85%<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>50%<>魔法傷害。",
+        "skill": "用書猛擊一名敵人，造成<#a994f7ff>90<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>80%<>魔法傷害並使其暈眩<#ffce49ff>0.75秒<>。",
+        "skill2": "召喚生命值為<#81edacff>260<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>60%<>的書架，持續<#ffce49ff>4秒<>。每名敵方英雄首次碰觸時會被束縛<#ffce49ff>0.6秒<>。書架遭摧毀時，散落的書本對周圍敵人造成<#a994f7ff>70<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>60%<>魔法傷害。",
+        "ult": "推出直線行駛的書車。撞上牆壁或敵方英雄時，對周圍敵人造成<#a994f7ff>125<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>75%<>魔法傷害。被直接撞中的英雄額外受到<#a994f7ff>75<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>45%<>魔法傷害並暈眩<#ffce49ff>1.25秒<>。散落的書本持續<#ffce49ff>3秒<>，使站在上面的敵人緩速<#ff9370ff>30%<>。"
       }
     },
     "skill_name": {
@@ -176,6 +498,39 @@
         "skill1": "繩袋擒拿",
         "skill2": "搖袋震響",
         "ult": "收入袋中"
+      },
+      "original_brewmaster": {
+        "attack": "酒杯揮擊",
+        "skill1": "精釀啤酒",
+        "skill2": "炭烤肉排",
+        "ult": "乾杯！"
+      },
+      "original_ace": {
+        "attack": "直球",
+        "passive": "振臂蓄力",
+        "skill1": "開球！",
+        "skill2": "三上三下",
+        "ult": "完全比賽"
+      },
+      "original_jeoseung_saja": {
+        "attack": "揮筆",
+        "passive": "生死簿",
+        "skill1": "索命書",
+        "skill2": "引魂燈步",
+        "ult": "黃泉引路"
+      },
+      "original_blood_knight": {
+        "attack": "巨劍斬擊",
+        "passive": "嗜血",
+        "skill1": "血劍",
+        "skill2": "鮮血鎖鏈",
+        "ult": "鮮血狂怒"
+      },
+      "original_librarian": {
+        "attack": "揮書橫掃",
+        "skill1": "重書猛擊",
+        "skill2": "召喚書架",
+        "ult": "失控的書車"
       }
     }
   },
@@ -196,6 +551,44 @@
         "skill": "<#5ad0e6ff>Prise à la corde<> — Inflige <#a994f7ff>45 + 70 % de l’Attaque<> en dégâts physiques et attire un champion de 12 unités au plus, ou 20 s’il est ralenti ou apeuré.",
         "skill2": "<#5ad0e6ff>Hotte secouée<> — Inflige <#a994f7ff>55 + 80 % de l’Attaque<> en dégâts physiques dans un cône et ralentit de <#a994f7ff>30 % pendant 1,25 s<>.",
         "ult": "<#5ad0e6ff>Dans la hotte<> — Enferme un champion ennemi pendant <#a994f7ff>5 s<>. La cible est intouchable et ne peut agir. La transporte sur 24 unités au plus, puis inflige <#a994f7ff>80 + 80 % de l’Attaque<> en dégâts physiques et apeure jusqu’à 2 autres ennemis proches pendant 0,75 s. Recharge de base de <#a994f7ff>19 s<>."
+      },
+      "original_brewmaster": {
+        "name": "Brasseur",
+        "attack": "Inflige <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>100%<> de dégâts physiques.",
+        "skill": "Rend <#81edacff>90<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>55%<> PV à un coéquipier et augmente sa vitesse d’attaque de <#c0f363ff>25%<> pendant <#ffce49ff>3 s<>.",
+        "skill2": "Rend <#81edacff>110<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>65%<> PV à un autre champion allié. Bloque les tentatives d’attraction, de saisie et de repoussement pendant <#ffce49ff>1,25 s<>.",
+        "ult": "Tous les champions proches, Brasseur et ennemis compris, gagnent <#c0f363ff>15%<> de vitesse d’attaque pendant <#ffce49ff>4 s<>. Les ennemis perdent aussi <#ff9370ff>12<> points d’armure et de résistance magique."
+      },
+      "original_ace": {
+        "name": "As",
+        "attack": "Lance une balle qui inflige <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>100%<> de dégâts physiques.",
+        "passive": "Chaque série de <#ffce49ff>3<> éliminations ou assistances augmente définitivement l’attaque et la vitesse d’attaque de <#c0f363ff>3%<>. Maximum de <#ffce49ff>9<> cumuls.",
+        "skill": "Pendant <#ffce49ff>3 s<>, vitesse de déplacement +<#c0f363ff>15%<>. Les attaques de base infligent <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>24%<> de dégâts physiques en plus à la cible principale, sauf aux tours.",
+        "skill2": "Rend <#81edacff>150<> PV. Pendant <#ffce49ff>6 s<>, attaquer un champion inflige aussi <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>133%<> de dégâts physiques à deux autres champions ennemis au plus dans un rayon de <#ffce49ff>30<> autour de la cible.",
+        "ult": "Pendant <#ffce49ff>6 s<>, renforce de <#c0f363ff>33%<> les compétences de base et les cumuls acquis. Ralentit de <#ff9370ff>18%<> les ennemis dans un rayon de <#ffce49ff>50<>. Les nouveaux cumuls sont appliqués à la fin."
+      },
+      "original_jeoseung_saja": {
+        "name": "Passeur des âmes",
+        "attack": "Inflige <#a994f7ff>32<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>70%<> dégâts magiques.",
+        "passive": "Marque les champions sous <#81edacff>35%<> de PV. Les coups directs infligent <#a994f7ff>12<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>12%<> dégâts magiques bonus. Participer à leur élimination réduit les délais des deux compétences de base de <#ffce49ff>1,5 s<>, une fois par seconde.",
+        "skill": "Inflige <#a994f7ff>65<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>65%<> dégâts magiques et réduit la résistance magique des champions de <#ff9370ff>8<> pendant <#ffce49ff>3 s<>. Jusqu’à 2 sbires ou monstres ordinaires proches subissent la moitié des dégâts de base.",
+        "skill2": "Traverse la marque accessible la plus proche. Inflige <#a994f7ff>70<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>60%<> dégâts magiques et ralentit de <#ff9370ff>25%<> pendant <#ffce49ff>1 s<>. Si la cible est isolée ou effrayée, le feu inflige 2 fois <#a994f7ff>20<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>10%<>. Sur place, dégâts de base et délai divisés par deux.",
+        "ult": "Immobilise et empêche toute attaque ou compétence pendant <#ffce49ff>2 s<>, attire sur <#ffce49ff>24<> max et inflige <#a994f7ff>100<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>50%<> dégâts magiques. Effraie jusqu’à 2 autres champions pendant <#ffce49ff>0,6 s<>. Si la chaîne casse, tout cesse."
+      },
+      "original_blood_knight": {
+        "name": "Chevalier de sang",
+        "attack": "Inflige <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>100%<> dégâts physiques.",
+        "passive": "Par tranche de <#81edacff>1%<> de PV manquants, gagne <#c0f363ff>0,5%<> de vitesse d’attaque et <#81edacff>0,25<> point de vol de vie. Chaque total est arrondi à l’entier inférieur.",
+        "skill": "Frappe devant lui et inflige <#ff9028ff>60<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>110%<> dégâts physiques. Récupère <#81edacff>20%<> des PV perdus par les champions touchés et <#81edacff>10%<> de ceux perdus par les sbires et monstres ordinaires.",
+        "skill2": "Inflige <#ff9028ff>40<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>50%<> dégâts physiques à un champion ennemi, l’attire sur un maximum de <#ffce49ff>36<> unités, puis l’étourdit pendant <#ffce49ff>1 s<>.",
+        "ult": "Pendant <#ffce49ff>8 s<>, gagne <#ff9028ff>25%<> d’attaque, <#c0f363ff>30%<> de vitesse d’attaque et <#81edacff>15<> points de vol de vie."
+      },
+      "original_librarian": {
+        "name": "Bibliothécaire",
+        "attack": "Inflige <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>85%<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>50%<> dégâts magiques.",
+        "skill": "Frappe un ennemi avec un livre, lui inflige <#a994f7ff>90<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>80%<> dégâts magiques et l’étourdit pendant <#ffce49ff>0,75 s<>.",
+        "skill2": "Invoque une étagère de <#81edacff>260<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>60%<> PV pendant <#ffce49ff>4 s<>. Chaque champion ennemi est enraciné <#ffce49ff>0,6 s<> au premier contact. Si elle est détruite, les livres infligent <#a994f7ff>70<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>60%<> dégâts magiques aux ennemis proches.",
+        "ult": "Le chariot file tout droit. Au choc contre un mur ou un champion ennemi, il inflige <#a994f7ff>125<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>75%<> dégâts magiques autour de lui. Le champion percuté subit <#a994f7ff>75<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>45%<> dégâts magiques de plus et un étourdissement de <#ffce49ff>1,25 s<>. Les livres restent <#ffce49ff>3 s<> au sol et ralentissent de <#ff9370ff>30%<> les ennemis dessus."
       }
     },
     "skill_name": {
@@ -212,6 +605,39 @@
         "skill1": "Prise à la corde",
         "skill2": "Hotte secouée",
         "ult": "Dans la hotte"
+      },
+      "original_brewmaster": {
+        "attack": "Coup de chope",
+        "skill1": "Bière artisanale",
+        "skill2": "Grillades",
+        "ult": "Santé !"
+      },
+      "original_ace": {
+        "attack": "Balle rapide",
+        "passive": "Élan",
+        "skill1": "En jeu !",
+        "skill2": "Trois retraits",
+        "ult": "Match parfait"
+      },
+      "original_jeoseung_saja": {
+        "attack": "Coup de pinceau",
+        "passive": "Registre des morts",
+        "skill1": "Arrêt de mort",
+        "skill2": "Pas de la lanterne",
+        "ult": "Vers les enfers"
+      },
+      "original_blood_knight": {
+        "attack": "Coup d’espadon",
+        "passive": "Soif de sang",
+        "skill1": "Lame de sang",
+        "skill2": "Chaîne de sang",
+        "ult": "Frénésie sanguine"
+      },
+      "original_librarian": {
+        "attack": "Revers de livre",
+        "skill1": "Coup de grimoire",
+        "skill2": "Étagère",
+        "ult": "Chariot fou"
       }
     }
   },
@@ -232,6 +658,44 @@
         "skill": "<#5ad0e6ff>Захват верёвкой<> — Наносит чемпиону <#a994f7ff>45 + 70% силы атаки<> физического урона и притягивает его на расстояние до 12, либо до 20 под замедлением или страхом.",
         "skill2": "<#5ad0e6ff>Тряска корзины<> — Наносит в конусе <#a994f7ff>55 + 80% силы атаки<> физического урона и замедляет на <#a994f7ff>30% на 1,25 с<>.",
         "ult": "<#5ad0e6ff>В корзину<> — Сажает вражеского чемпиона в корзину на <#a994f7ff>5 с<>. Он не может действовать, и его нельзя выбрать целью. Переносит до 24 и при выпуске наносит <#a994f7ff>80 + 80% силы атаки<> физического урона. До 2 других врагов рядом пугаются на 0,75 с. Базовая перезарядка <#a994f7ff>19 с<>."
+      },
+      "original_brewmaster": {
+        "name": "Пивовар",
+        "attack": "Наносит физический урон в размере <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>100%<>.",
+        "skill": "Восстанавливает другому союзному чемпиону <#81edacff>90<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>55%<> ОЗ и повышает его скорость атаки на <#c0f363ff>25%<> на <#ffce49ff>3 с<>.",
+        "skill2": "Восстанавливает другому союзному чемпиону <#81edacff>110<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>65%<> ОЗ. На <#ffce49ff>1,25 с<> защищает от новых притягиваний, захватов и отбрасываний.",
+        "ult": "На <#ffce49ff>4 с<> скорость атаки всех чемпионов рядом, включая Пивовара и врагов, растёт на <#c0f363ff>15%<>. Броня и сопротивление магии врагов снижаются на <#ff9370ff>12<>."
+      },
+      "original_ace": {
+        "name": "Ас",
+        "attack": "Бросает мяч, нанося <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>100%<> физического урона.",
+        "passive": "Каждые <#ffce49ff>3<> убийства или содействия навсегда повышают атаку и скорость атаки на <#c0f363ff>3%<>. До <#ffce49ff>9<> зарядов.",
+        "skill": "На <#ffce49ff>3 с<> скорость передвижения растёт на <#c0f363ff>15%<>. Автоатаки наносят основной цели ещё <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>24%<> физического урона. Не действует на башни.",
+        "skill2": "Восстанавливает <#81edacff>150<> ОЗ. В течение <#ffce49ff>6 с<> автоатаки по чемпиону наносят по <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>133%<> физического урона ещё двум вражеским чемпионам в радиусе <#ffce49ff>30<> от цели.",
+        "ult": "На <#ffce49ff>6 с<> усиливает обычные навыки и текущие заряды на <#c0f363ff>33%<>. Замедляет врагов в радиусе <#ffce49ff>50<> на <#ff9370ff>18%<>. Новые заряды применяются после окончания эффекта."
+      },
+      "original_jeoseung_saja": {
+        "name": "Проводник душ",
+        "attack": "Наносит <#a994f7ff>32<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>70%<> магического урона.",
+        "passive": "Отмечает чемпионов с запасом здоровья ниже <#81edacff>35%<>. Прямые удары наносят ещё <#a994f7ff>12<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>12%<> магического урона. Участие в убийстве отмеченного врага сокращает перезарядку обычных умений на <#ffce49ff>1,5 с<> раз в секунду.",
+        "skill": "Наносит <#a994f7ff>65<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>65%<> магического урона и снижает сопротивление магии чемпионов на <#ff9370ff>8<> на <#ffce49ff>3 с<>. До 2 ближайших миньонов или обычных монстров получают половину базового урона.",
+        "skill2": "Проходит сквозь ближайшую доступную метку, наносит <#a994f7ff>70<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>60%<> магического урона и замедляет на <#ff9370ff>25%<> на <#ffce49ff>1 с<>. Если цель одна или напугана, огонь дважды наносит <#a994f7ff>20<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>10%<> урона. Без рывка базовый урон и перезарядка вдвое меньше.",
+        "ult": "Подавляет на <#ffce49ff>2 с<>, притягивает на расстояние до <#ffce49ff>24<> и наносит <#a994f7ff>100<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>50%<> магического урона. Пугает до 2 других чемпионов рядом на <#ffce49ff>0,6 с<>. Обрыв цепи прерывает умение."
+      },
+      "original_blood_knight": {
+        "name": "Рыцарь крови",
+        "attack": "Наносит <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>100%<> физического урона.",
+        "passive": "За каждый <#81edacff>1%<> потерянного здоровья скорость атаки растёт на <#c0f363ff>0,5%<>, вампиризм — на <#81edacff>0,25<> п. п. Суммарные бонусы округляются вниз.",
+        "skill": "Удар перед собой наносит <#ff9028ff>60<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>110%<> физического урона. Рыцарь восстанавливает <#81edacff>20%<> здоровья, потерянного от удара чемпионами, и <#81edacff>10%<> от потерь миньонов и обычных монстров.",
+        "skill2": "Наносит чемпиону <#ff9028ff>40<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>50%<> физического урона, притягивает его на расстояние до <#ffce49ff>36<> ед. и оглушает на <#ffce49ff>1 с<>.",
+        "ult": "На <#ffce49ff>8 с<> повышает силу атаки на <#ff9028ff>25%<>, скорость атаки на <#c0f363ff>30%<> и вампиризм на <#81edacff>15<> п. п."
+      },
+      "original_librarian": {
+        "name": "Библиотекарь",
+        "attack": "Наносит <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>85%<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>50%<> магического урона.",
+        "skill": "Бьёт врага книгой, нанося <#a994f7ff>90<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>80%<> магического урона и оглушая на <#ffce49ff>0,75 с<>.",
+        "skill2": "Призывает шкаф с <#81edacff>260<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>60%<> ОЗ на <#ffce49ff>4 с<>. При первом касании каждый вражеский чемпион обездвиживается на <#ffce49ff>0,6 с<>. Если шкаф разрушен, книги наносят врагам рядом <#a994f7ff>70<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>60%<> магического урона.",
+        "ult": "Тележка едет прямо. При ударе о стену или вражеского чемпиона наносит <#a994f7ff>125<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>75%<> магического урона вокруг. Сбитый чемпион получает ещё <#a994f7ff>75<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>45%<> магического урона и оглушение на <#ffce49ff>1,25 с<>. Книги лежат <#ffce49ff>3 с<> и замедляют стоящих на них врагов на <#ff9370ff>30%<>."
       }
     },
     "skill_name": {
@@ -248,6 +712,39 @@
         "skill1": "Захват верёвкой",
         "skill2": "Тряска корзины",
         "ult": "В корзину"
+      },
+      "original_brewmaster": {
+        "attack": "Удар кружкой",
+        "skill1": "Крафтовое пиво",
+        "skill2": "Жаркое",
+        "ult": "Будем!"
+      },
+      "original_ace": {
+        "attack": "Фастбол",
+        "passive": "Замах",
+        "skill1": "Играем!",
+        "skill2": "Три аута",
+        "ult": "Идеальная игра"
+      },
+      "original_jeoseung_saja": {
+        "attack": "Взмах кисти",
+        "passive": "Книга мёртвых",
+        "skill1": "Смертный приговор",
+        "skill2": "Шаг фонаря",
+        "ult": "В загробный мир"
+      },
+      "original_blood_knight": {
+        "attack": "Удар двуручником",
+        "passive": "Жажда крови",
+        "skill1": "Кровавый меч",
+        "skill2": "Кровавая цепь",
+        "ult": "Кровавое неистовство"
+      },
+      "original_librarian": {
+        "attack": "Взмах книгой",
+        "skill1": "Удар томом",
+        "skill2": "Книжный шкаф",
+        "ult": "Неуправляемая тележка"
       }
     }
   },
@@ -268,6 +765,44 @@
         "skill": "<#5ad0e6ff>Dây Giỏ Móc Kéo<> — Gây <#a994f7ff>45 + 70% sức tấn công<> sát thương vật lý và kéo tướng địch tối đa 12 đơn vị, hoặc 20 nếu đang bị làm chậm hay hoảng sợ.",
         "skill2": "<#5ad0e6ff>Lắc Giỏ<> — Gây <#a994f7ff>55 + 80% sức tấn công<> sát thương vật lý theo hình nón và làm chậm <#a994f7ff>30% trong 1,25 giây<>.",
         "ult": "<#5ad0e6ff>Vào Trong Giỏ<> — Nhốt một tướng địch vào giỏ trong <#a994f7ff>5 giây<>. Mục tiêu không thể hành động hay bị chọn. Mang đi tối đa 24 đơn vị. Khi thả, gây <#a994f7ff>80 + 80% sức tấn công<> sát thương vật lý và làm tối đa 2 kẻ địch khác gần đó hoảng sợ 0,75 giây. Hồi chiêu cơ bản <#a994f7ff>19 giây<>."
+      },
+      "original_brewmaster": {
+        "name": "Thợ Nấu Bia",
+        "attack": "Gây <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>100%<> sát thương vật lý.",
+        "skill": "Hồi <#81edacff>90<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>55%<> máu cho một tướng đồng minh khác và tăng <#c0f363ff>25%<> tốc độ đánh trong <#ffce49ff>3 giây<>.",
+        "skill2": "Hồi <#81edacff>110<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>65%<> máu cho một tướng đồng minh khác. Chặn các hiệu ứng kéo, bắt giữ và đẩy lùi mới trong <#ffce49ff>1,25 giây<>.",
+        "ult": "Mọi tướng ở gần, kể cả bản thân và tướng địch, được tăng <#c0f363ff>15%<> tốc độ đánh trong <#ffce49ff>4 giây<>. Tướng địch còn bị giảm <#ff9370ff>12<> giáp và kháng phép trong thời gian này."
+      },
+      "original_ace": {
+        "name": "Tay Ném Át Chủ",
+        "attack": "Ném bóng gây <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>100%<> sát thương vật lý.",
+        "passive": "Cứ <#ffce49ff>3<> lần hạ gục hoặc hỗ trợ, tăng vĩnh viễn <#c0f363ff>3%<> công và tốc đánh. Tối đa <#ffce49ff>9<> cộng dồn.",
+        "skill": "Tăng <#c0f363ff>15%<> tốc chạy trong <#ffce49ff>3 giây<>. Đòn đánh thường gây thêm <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>24%<> sát thương vật lý lên mục tiêu chính, trừ trụ.",
+        "skill2": "Hồi <#81edacff>150<> máu. Trong <#ffce49ff>6 giây<>, đòn đánh thường trúng tướng địch gây <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>133%<> sát thương vật lý lên mỗi tướng địch khác trong bán kính <#ffce49ff>30<> quanh mục tiêu, tối đa 2 tướng.",
+        "ult": "Trong <#ffce49ff>6 giây<>, tăng <#c0f363ff>33%<> hiệu quả kỹ năng thường và cộng dồn hiện có. Làm chậm <#ff9370ff>18%<> kẻ địch trong bán kính <#ffce49ff>50<>. Cộng dồn mới có hiệu lực khi kết thúc."
+      },
+      "original_jeoseung_saja": {
+        "name": "Sứ Giả Dẫn Hồn",
+        "attack": "Gây <#a994f7ff>32<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>70%<> sát thương phép.",
+        "passive": "Đánh dấu tướng địch dưới <#81edacff>35%<> máu. Đòn trực tiếp gây thêm <#a994f7ff>12<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>12%<> sát thương phép. Tham gia hạ gục mục tiêu đã đánh dấu giảm <#ffce49ff>1,5 giây<> hồi chiêu của hai kỹ năng thường, tối đa một lần mỗi giây.",
+        "skill": "Gây <#a994f7ff>65<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>65%<> sát thương phép và giảm <#ff9370ff>8<> kháng phép của tướng trong <#ffce49ff>3 giây<>. Tối đa 2 lính hoặc quái thường gần đó chịu nửa sát thương cơ bản.",
+        "skill2": "Lướt qua mục tiêu có dấu gần nhất nếu an toàn, gây <#a994f7ff>70<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>60%<> sát thương phép và làm chậm <#ff9370ff>25%<> trong <#ffce49ff>1 giây<>. Nếu địch cô lập hoặc hoảng sợ, lửa gây <#a994f7ff>20<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>10%<> sát thương 2 lần. Khi đứng yên, sát thương cơ bản và hồi chiêu giảm một nửa.",
+        "ult": "Áp chế địch trong <#ffce49ff>2 giây<>, kéo tối đa <#ffce49ff>24<> và gây <#a994f7ff>100<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>50%<> sát thương phép. Gây hoảng sợ cho tối đa 2 tướng địch khác ở gần trong <#ffce49ff>0,6 giây<>. Đứt xích sẽ ngắt chiêu."
+      },
+      "original_blood_knight": {
+        "name": "Kỵ Sĩ Máu",
+        "attack": "Gây <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>100%<> sát thương vật lý.",
+        "passive": "Mỗi <#81edacff>1%<> máu đã mất tăng <#c0f363ff>0,5%<> tốc đánh và <#81edacff>0,25<> điểm phần trăm hút máu. Làm tròn xuống từng tổng chỉ số.",
+        "skill": "Chém phía trước, gây <#ff9028ff>60<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>110%<> sát thương vật lý. Hồi máu bằng <#81edacff>20%<> lượng máu tướng địch mất do đòn này và <#81edacff>10%<> lượng máu lính và quái rừng thường mất.",
+        "skill2": "Gây <#ff9028ff>40<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>50%<> sát thương vật lý lên một tướng địch, kéo mục tiêu lại gần tối đa <#ffce49ff>36<> đơn vị rồi làm choáng trong <#ffce49ff>1 giây<>.",
+        "ult": "Trong <#ffce49ff>8 giây<>, tăng <#ff9028ff>25%<> sức mạnh công kích, <#c0f363ff>30%<> tốc đánh và <#81edacff>15<> điểm phần trăm hút máu."
+      },
+      "original_librarian": {
+        "name": "Thủ Thư",
+        "attack": "Gây <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>85%<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>50%<> sát thương phép.",
+        "skill": "Nện sách vào một kẻ địch, gây <#a994f7ff>90<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>80%<> sát thương phép và làm choáng trong <#ffce49ff>0,75 giây<>.",
+        "skill2": "Triệu hồi kệ sách có <#81edacff>260<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>60%<> Máu trong <#ffce49ff>4 giây<>. Mỗi tướng địch bị trói chân <#ffce49ff>0,6 giây<> khi chạm lần đầu. Khi kệ bị phá hủy, sách rơi ra gây <#a994f7ff>70<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>60%<> sát thương phép lên kẻ địch gần đó.",
+        "ult": "Đẩy xe đi thẳng. Khi va vào tường hoặc tướng địch, xe gây <#a994f7ff>125<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>75%<> sát thương phép xung quanh. Tướng bị đâm trực tiếp chịu thêm <#a994f7ff>75<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>45%<> sát thương phép và bị choáng <#ffce49ff>1,25 giây<>. Sách nằm trên đất <#ffce49ff>3 giây<>, làm chậm <#ff9370ff>30%<> kẻ địch đứng trên đó."
       }
     },
     "skill_name": {
@@ -284,6 +819,39 @@
         "skill1": "Dây Giỏ Móc Kéo",
         "skill2": "Lắc Giỏ",
         "ult": "Vào Trong Giỏ"
+      },
+      "original_brewmaster": {
+        "attack": "Vung Cốc",
+        "skill1": "Bia Thủ Công",
+        "skill2": "Thịt Nướng",
+        "ult": "Cạn Ly!"
+      },
+      "original_ace": {
+        "attack": "Bóng Nhanh",
+        "passive": "Lấy Đà",
+        "skill1": "Vào Trận!",
+        "skill2": "Ba Lần Loại",
+        "ult": "Trận Đấu Hoàn Hảo"
+      },
+      "original_jeoseung_saja": {
+        "attack": "Vung Bút",
+        "passive": "Sổ Sinh Tử",
+        "skill1": "Án Tử",
+        "skill2": "Bước Đèn Hồn",
+        "ult": "Dẫn Lối Hoàng Tuyền"
+      },
+      "original_blood_knight": {
+        "attack": "Chém Trọng Kiếm",
+        "passive": "Khát Máu",
+        "skill1": "Huyết Kiếm",
+        "skill2": "Xích Máu",
+        "ult": "Cuồng Huyết"
+      },
+      "original_librarian": {
+        "attack": "Quét Sách",
+        "skill1": "Nện Sách",
+        "skill2": "Triệu Hồi Kệ Sách",
+        "ult": "Xe Sách Mất Lái"
       }
     }
   }

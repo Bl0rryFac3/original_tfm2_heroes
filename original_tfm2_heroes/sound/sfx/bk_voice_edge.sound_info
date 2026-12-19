@@ -1,0 +1,9 @@
+{
+  "plays": [
+    {
+      "delay": 0,
+      "clip": "bk_voice_edge_clip",
+      "volume": 0.4
+    }
+  ]
+}

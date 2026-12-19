@@ -1,0 +1,9 @@
+{
+  "plays": [
+    {
+      "delay": 0,
+      "clip": "ac_play_clip",
+      "volume": 0.4
+    }
+  ]
+}

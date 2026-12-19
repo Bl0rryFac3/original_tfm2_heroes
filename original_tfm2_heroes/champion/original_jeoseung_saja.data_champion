@@ -1,0 +1,251 @@
+{
+  "id": "original_jeoseung_saja",
+  "category": "Assassin",
+  "tags": [
+    "AP",
+    "Melee"
+  ],
+  "stat": {
+    "hp": 900,
+    "attack": 65,
+    "magic_power": 64,
+    "defence": 22,
+    "magic_resistance": 17,
+    "move_speed": 1120,
+    "hp_regen": 0,
+    "stack": 0,
+    "crit_chance": 0
+  },
+  "growth": {
+    "hp": 85,
+    "attack": 5,
+    "magic_power": 13,
+    "defence": 5,
+    "magic_resistance": 3,
+    "move_speed": 8,
+    "hp_regen": 0,
+    "stack": 0,
+    "crit_chance": 0
+  },
+  "sprite": "asset/original_tfm2_heroes/sprite/soul",
+  "anim_prefix": "",
+  "view_effects": [
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "se_ink",
+      "anim": "asset/original_tfm2_heroes/effects/se_ink",
+      "tag": "play",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "se_ink_l",
+      "anim": "asset/original_tfm2_heroes/effects/se_ink_l",
+      "tag": "play",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "se_page",
+      "anim": "asset/original_tfm2_heroes/effects/se_page",
+      "tag": "play",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "se_writ",
+      "anim": "asset/original_tfm2_heroes/effects/se_writ",
+      "tag": "play",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "se_depart",
+      "anim": "asset/original_tfm2_heroes/effects/se_depart",
+      "tag": "play",
+      "z": 3
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "se_arrive",
+      "anim": "asset/original_tfm2_heroes/effects/se_arrive",
+      "tag": "play",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "se_arc",
+      "anim": "asset/original_tfm2_heroes/effects/se_arc",
+      "tag": "play",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "se_arc_l",
+      "anim": "asset/original_tfm2_heroes/effects/se_arc_l",
+      "tag": "play",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "se_fire",
+      "anim": "asset/original_tfm2_heroes/effects/se_fire",
+      "tag": "play",
+      "z": 3
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "se_link",
+      "anim": "asset/original_tfm2_heroes/effects/se_link",
+      "tag": "play",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "se_snap",
+      "anim": "asset/original_tfm2_heroes/effects/se_snap",
+      "tag": "play",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "se_gate",
+      "anim": "asset/original_tfm2_heroes/effects/se_gate",
+      "tag": "play",
+      "z": 3
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "se_fear",
+      "anim": "asset/original_tfm2_heroes/effects/se_fear",
+      "tag": "play",
+      "z": 6
+    }
+  ],
+  "view_buffs": [
+    {
+      "type": "Animated",
+      "name": "se_mark",
+      "anim": "asset/original_tfm2_heroes/effects/se_mark",
+      "tag": "play",
+      "z": 7
+    },
+    {
+      "type": "Animated",
+      "name": "se_broken",
+      "anim": "asset/original_tfm2_heroes/effects/se_broken",
+      "tag": "play",
+      "z": 5
+    },
+    {
+      "type": "Animated",
+      "name": "se_slow",
+      "anim": "asset/original_tfm2_heroes/effects/se_slow",
+      "tag": "play",
+      "z": 3
+    },
+    {
+      "type": "Animated",
+      "name": "se_clasp",
+      "anim": "asset/original_tfm2_heroes/effects/se_clasp",
+      "tag": "play",
+      "z": 5
+    },
+    {
+      "type": "Animated",
+      "name": "se_ring",
+      "anim": "asset/original_tfm2_heroes/effects/se_ring",
+      "tag": "play",
+      "z": 2
+    }
+  ],
+  "passive": {
+    "passive_ref": "original_tfm2_heroes:se_ledger"
+  },
+  "attack": {
+    "action_name": "attack",
+    "description": "#asset/base/text/champion?description.original_jeoseung_saja.attack",
+    "duration": 26,
+    "start_timing": 10,
+    "cooltime": 54,
+    "range": 23000,
+    "casting_type": "Targeting",
+    "casting_target": "Enemy",
+    "cancelable": false,
+    "can_use_with_move": false,
+    "attack_type": "BaseAttack",
+    "effect": {
+      "type": "Native",
+      "effect_ref": "original_tfm2_heroes:se_attack"
+    }
+  },
+  "skill": {
+    "action_name": "skill",
+    "description": "#asset/base/text/champion?description.original_jeoseung_saja.skill",
+    "duration": 27,
+    "start_timing": 12,
+    "cooltime": 360,
+    "range": 38000,
+    "casting_type": "Targeting",
+    "casting_target": "EnemyWithoutTower",
+    "cancelable": false,
+    "can_use_with_move": false,
+    "attack_type": "Skill",
+    "effect": {
+      "type": "Native",
+      "effect_ref": "original_tfm2_heroes:se_skill"
+    }
+  },
+  "skill2": {
+    "action_name": "skill2",
+    "description": "#asset/base/text/champion?description.original_jeoseung_saja.skill2",
+    "duration": 26,
+    "start_timing": 10,
+    "cooltime": 480,
+    "range": 60000,
+    "casting_type": "Targeting",
+    "casting_target": "EnemyChampion",
+    "cancelable": false,
+    "can_use_with_move": false,
+    "attack_type": "Skill",
+    "effect": {
+      "type": "Native",
+      "effect_ref": "original_tfm2_heroes:se_skill2"
+    }
+  },
+  "ult": {
+    "action_name": "ult",
+    "description": "#asset/base/text/champion?description.original_jeoseung_saja.ult",
+    "duration": 39,
+    "start_timing": 21,
+    "cooltime": 2160,
+    "range": 24000,
+    "casting_type": "Targeting",
+    "casting_target": "EnemyChampion",
+    "cancelable": false,
+    "can_use_with_move": false,
+    "attack_type": "Skill",
+    "effect": {
+      "type": "Native",
+      "effect_ref": "original_tfm2_heroes:se_ult"
+    }
+  },
+  "skill_icons": [
+    "asset/original_tfm2_heroes/icons/se_skill",
+    "asset/original_tfm2_heroes/icons/se_skill2",
+    "asset/original_tfm2_heroes/icons/se_ult"
+  ]
+}

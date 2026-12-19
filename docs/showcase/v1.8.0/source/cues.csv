@@ -1,0 +1,113 @@
+film,in_seconds,out_seconds,title,mode_rate,caption
+mg,0.0,0.9167,Maiden Ghost,,
+mg,0.9167,3.0417,Maiden Ghost,ARCHIVE   ·   1×,She floats into range.
+mg,3.0417,5.5417,Spectral Swipe,ARCHIVE   ·   1×,The sleeve connects for magic damage.
+mg,5.5417,6.875,Resentment,ARCHIVE   ·   1×,Each champion death adds a stack while she lives.
+mg,6.875,8.125,Resentment,ARCHIVE   ·   1×,Six pips. No stack limit.
+mg,8.125,11.2083,Presence Behind,ARCHIVE   ·   1×,She blinks behind her target and inflicts Fear.
+mg,11.2083,13.0417,Ghostly Touch,ARCHIVE   ·   1×,She heals on contact.
+mg,13.0417,13.875,Possession,ARCHIVE   ·   1×,She attaches to the host.
+mg,13.875,15.0,Possession,ARCHIVE   ·   1×,She steers for the first 3 seconds.
+mg,15.0,16.8333,Possession,ARCHIVE   ·   1×,A warning precedes Fear.
+mg,16.8333,20.0417,Possession,ARCHIVE   ·   1×,The host can act again.
+mg,20.0417,23.75,Possession,ARCHIVE   ·   1×,The tether follows the host.
+mg,23.75,24.5417,Possession,ARCHIVE   ·   1×,She breaks away.
+mg,24.5417,25.125,Maiden Ghost,,
+sm,0.0,0.9167,Sack Man,,
+sm,0.9167,3.8333,Sack Man,CONTROLLED TEST   ·   1×,Each step rocks the basket.
+sm,3.8333,6.0417,Sack Swing,CONTROLLED TEST   ·   1×,The basket swings forward for a physical hit.
+sm,6.0417,7.1667,Crying Burden,CONTROLLED TEST   ·   1×,A nearby stun grants Burden.
+sm,7.1667,8.9167,Crying Burden,CONTROLLED TEST   ·   1×,1 stack   /   +5 armor
+sm,8.9167,10.625,Crying Burden,CONTROLLED TEST   ·   1×,2 stacks   /   +10 armor
+sm,10.625,11.7917,Crying Burden,CONTROLLED TEST   ·   1×,3 stacks   /   +15 armor
+sm,11.7917,12.8333,Crying Burden,CONTROLLED TEST   ·   1×,His swing now slows the target.
+sm,12.8333,15.5833,Basket Snatch,CONTROLLED TEST   ·   1×,Pull up to 12 units.
+sm,15.5833,18.5,Basket Rattle,CONTROLLED TEST   ·   0.5×,Slow enemies in a cone by 30% for 1.25s.
+sm,18.5,22.25,Basket Snatch,CONTROLLED TEST   ·   1×,Pull a slowed target up to 20 units.
+sm,22.25,24.0,Into the Sack,CONTROLLED TEST   ·   1×,He closes in on one champion.
+sm,24.0,24.8333,Into the Sack,CONTROLLED TEST   ·   1×,Captured for 5 seconds.
+sm,24.8333,26.625,Into the Sack,CONTROLLED TEST   ·   1×,The basket moves with him.
+sm,26.625,29.0,Into the Sack,CONTROLLED TEST   ·   1×,The captive cannot act or be targeted.
+sm,29.0,30.5,Into the Sack,CONTROLLED TEST   ·   1×,One hit on release. Two enemies flee.
+sm,30.5,34.0,Into the Sack,CONTROLLED TEST   ·   1×,At 24 units the basket stays put.
+sm,34.0,34.5833,Sack Man,,
+bm,0.0,0.9667,Brewmaster,,
+bm,0.9667,2.8,Brewmaster,5v5  /  DEATHMATCH   ·   1×,Two mugs in the middle of a team fight.
+bm,2.8,5.3333,Mug Swing,DM  /  STAGED   ·   1×,A mug swing hits the enemy on his right.
+bm,5.3333,8.2333,Craft Beer,DM  /  STAGED   ·   1×,The beer heals Ace on the left.
+bm,8.2333,9.8333,Craft Beer,DM  /  STAGED   ·   1×,Attack speed rises for 3s.
+bm,9.8333,12.7667,Well-Grilled BBQ,DM  /  STAGED   ·   1×,The meal heals Ace and blocks new pulls for 1.25s.
+bm,12.7667,15.9667,Cheers!,DM  /  STAGED   ·   1×,Both sides attack faster for 4s.
+bm,15.9667,19.4667,Cheers!,DM  /  STAGED   ·   1×,Only enemies lose Armor and Magic Resistance.
+bm,19.4667,20.1,Brewmaster,,
+ac,0.0,0.9667,Ace,,
+ac,0.9667,2.8667,Ace,5v5  /  DEATHMATCH   ·   1×,Ace takes aim from the back line.
+ac,2.8667,5.4,Fastball,DM  /  SET SCORE   ·   1×,One pitch hits a single target.
+ac,5.4,8.6,Windup,DM  /  SET SCORE   ·   1×,Three staged takedown credits grant one stack.
+ac,8.6,11.7333,Play Ball!,DM  /  SET SCORE   ·   1×,Pitches deal extra damage for 3s.
+ac,11.7333,13.9333,"Three Up, Three Down",DM  /  SET SCORE   ·   1×,He heals for 150 HP.
+ac,13.9333,16.0333,"Three Up, Three Down",DM  /  SET SCORE   ·   1×,The pitch splits toward two more enemies.
+ac,16.0333,18.8667,Perfect Game,DM  /  SET SCORE   ·   1×,"For 6s, his skills and first stack grow stronger."
+ac,18.8667,21.3333,Perfect Game,DM  /  SET SCORE   ·   1×,Nearby enemies slow down.
+ac,21.3333,23.5,Perfect Game,DM  /  SET SCORE   ·   1×,The new stack applies when the boost ends.
+ac,23.5,24.1333,Ace,,
+se,0.0,0.9667,Soul Escort,,
+se,0.9667,2.8667,Soul Escort,5v5  /  DEATHMATCH   ·   1×,Watch the black hat approach from the left.
+se,2.8667,5.3333,Brush,DM  /  STAGED   ·   1×,A brush stroke deals magic damage.
+se,5.3333,7.9667,Death Writ,DM  /  STAGED   ·   1×,The seal cuts Magic Resistance by 8 for 3s.
+se,7.9667,10.1,Soul Lantern Step,DM  /  STAGED   ·   1×,"Without a mark, he flashes in place."
+se,10.1,11.9667,Death Ledger,DM  /  STAGED   ·   1×,A red mark appears below 35% HP.
+se,11.9667,14.2333,Soul Lantern Step,DM  /  STAGED   ·   1×,He blinks through the mark and leaves a flame.
+se,14.2333,17.4,Escort to the Underworld,DM  /  STAGED   ·   1×,The chain holds one enemy for 2s.
+se,17.4,19.8,Escort to the Underworld,DM  /  STAGED   ·   1×,One enemy is pulled in. Two others flee.
+se,19.8,20.4333,Soul Escort,,
+bk,0.0,0.9667,Blood Knight,,
+bk,0.9667,2.8333,Blood Knight,5v5  /  DEATHMATCH   ·   1×,Follow the red cape into the fight.
+bk,2.8333,5.3667,Greatsword Strike,DM  /  STAGED   ·   1×,A close swing hits one enemy.
+bk,5.3667,7.1667,Bloodthirst,DM  /  STAGED   ·   1×,At 20% HP he attacks 40% faster.
+bk,7.1667,10.1333,Blood Chain,DM  /  STAGED   ·   1×,The pull ends in a 1s stun.
+bk,10.1333,11.9667,Blood Sword,DM  /  STAGED   ·   1×,The sweep restores HP on contact.
+bk,11.9667,13.8667,Greatsword Strike,DM  /  STAGED   ·   1×,He steals HP on the next hit.
+bk,13.8667,17.1667,Blood Frenzy,DM  /  STAGED   ·   1×,"The red aura adds Attack, speed and Life Steal."
+bk,17.1667,20.3333,Blood Frenzy,DM  /  STAGED   ·   1×,The boost stacks with Bloodthirst.
+bk,20.3333,23.6667,Blood Frenzy,DM  /  STAGED   ·   1×,The aura fades after 8s.
+bk,23.6667,24.3,Blood Knight,,
+lb,0.0,0.9667,Librarian,,
+lb,0.9667,2.9,Librarian,5v5  /  DEATHMATCH   ·   1×,She walks into range with her book.
+lb,2.9,4.9667,Librarian,DM  /  STAGED   ·   1×,She raises a finger. The locks are test controls.
+lb,4.9667,6.8,Book Swipe,DM  /  STAGED   ·   1×,Pages fly as her book connects.
+lb,6.8,9.4333,Book Slam,DM  /  STAGED   ·   1×,The slam stuns for 0.75s.
+lb,9.4333,12.3667,Bookshelf,DM  /  STAGED   ·   1×,First contact roots the enemy for 0.6s.
+lb,12.3667,14.5333,Bookshelf,DM  /  STAGED   ·   1×,The shelf breaks and deals damage nearby.
+lb,14.5333,17.4667,Bookshelf,DM  /  STAGED   ·   1×,A second shelf rises behind the target.
+lb,17.4667,20.4667,Bookshelf,DM  /  STAGED   ·   1×,After 4s it vanishes without damage.
+lb,20.4667,24.4333,Runaway Book Cart,DM  /  STAGED   ·   1×,A clean miss leaves no books.
+lb,24.4333,27.3667,Runaway Book Cart,DM  /  STAGED   ·   1×,The cart hits a wall. No stun.
+lb,27.3667,29.5,Runaway Book Cart,DM  /  STAGED   ·   1×,The books slow nearby enemies for up to 3s.
+lb,29.5,32.4667,Runaway Book Cart,DM  /  STAGED   ·   1×,A direct hit adds damage and a 1.25s stun.
+lb,32.4667,35.0667,Runaway Book Cart,DM  /  STAGED   ·   1×,The slow ends as the books disappear.
+lb,35.0667,35.7,Librarian,,
+all,0.0,1.5,CHAMPION COLLECTION,,
+all,1.5,2.3,Possession,ARCHIVE   ·   1×,She attaches to the host.
+all,2.3,3.4333,Possession,ARCHIVE   ·   1×,She steers for the first 3 seconds.
+all,3.4333,5.2333,Possession,ARCHIVE   ·   1×,A warning precedes Fear.
+all,5.2333,6.1333,Possession,ARCHIVE   ·   1×,The host can act again.
+all,6.1333,6.4,Into the Sack,CONTROLLED TEST   ·   1×,He closes in on one champion.
+all,6.4,7.2,Into the Sack,CONTROLLED TEST   ·   1×,Captured for 5 seconds.
+all,7.2,9.0,Into the Sack,CONTROLLED TEST   ·   1×,The basket moves with him.
+all,9.0,11.4,Into the Sack,CONTROLLED TEST   ·   1×,The captive cannot act or be targeted.
+all,11.4,12.8667,Into the Sack,CONTROLLED TEST   ·   1×,One hit on release. Two enemies flee.
+all,12.8667,16.1667,Well-Grilled BBQ,DM  /  STAGED   ·   1×,The meal heals Ace and blocks new pulls for 1.25s.
+all,16.1667,19.1667,Cheers!,DM  /  STAGED   ·   1×,Both sides attack faster for 4s.
+all,19.1667,21.2333,"Three Up, Three Down",DM  /  SET SCORE   ·   1×,He heals for 150 HP.
+all,21.2333,23.3333,"Three Up, Three Down",DM  /  SET SCORE   ·   1×,The pitch splits toward two more enemies.
+all,23.3333,25.4,Perfect Game,DM  /  SET SCORE   ·   1×,"For 6s, his skills and first stack grow stronger."
+all,25.4,27.8667,Soul Lantern Step,DM  /  STAGED   ·   1×,He blinks through the mark and leaves a flame.
+all,27.8667,30.5,Escort to the Underworld,DM  /  STAGED   ·   1×,The chain holds one enemy for 2s.
+all,30.5,32.5,Escort to the Underworld,DM  /  STAGED   ·   1×,One enemy is pulled in. Two others flee.
+all,32.5,34.7667,Blood Chain,DM  /  STAGED   ·   1×,The pull ends in a 1s stun.
+all,34.7667,36.7,Blood Sword,DM  /  STAGED   ·   1×,The sweep restores HP on contact.
+all,36.7,39.7667,Blood Frenzy,DM  /  STAGED   ·   1×,"The red aura adds Attack, speed and Life Steal."
+all,39.7667,42.7333,Runaway Book Cart,DM  /  STAGED   ·   1×,A direct hit adds damage and a 1.25s stun.
+all,42.7333,45.3333,Runaway Book Cart,DM  /  STAGED   ·   1×,The slow ends as the books disappear.
+all,45.3333,46.3333,CHAMPION COLLECTION,,

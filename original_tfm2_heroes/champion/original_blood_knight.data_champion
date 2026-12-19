@@ -1,0 +1,344 @@
+{
+  "id": "original_blood_knight",
+  "category": "Melee",
+  "tags": [
+    "AD",
+    "Melee"
+  ],
+  "stat": {
+    "hp": 975,
+    "attack": 100,
+    "magic_power": 0,
+    "defence": 28,
+    "magic_resistance": 18,
+    "move_speed": 1000,
+    "hp_regen": 0,
+    "stack": 0,
+    "crit_chance": 0
+  },
+  "growth": {
+    "hp": 95,
+    "attack": 22,
+    "magic_power": 0,
+    "defence": 7,
+    "magic_resistance": 4,
+    "move_speed": 12,
+    "hp_regen": 0,
+    "stack": 0,
+    "crit_chance": 0
+  },
+  "sprite": "asset/original_tfm2_heroes/sprite/blood",
+  "anim_prefix": "",
+  "view_effects": [
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "bk_awaken",
+      "anim": "asset/original_tfm2_heroes/effects/bk_awaken",
+      "tag": "play",
+      "z": 1
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "bk_edge",
+      "anim": "asset/original_tfm2_heroes/effects/bk_edge",
+      "tag": "play",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "bk_edge_l",
+      "anim": "asset/original_tfm2_heroes/effects/bk_edge_l",
+      "tag": "play",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "bk_hit",
+      "anim": "asset/original_tfm2_heroes/effects/bk_hit",
+      "tag": "play",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "bk_sword",
+      "anim": "asset/original_tfm2_heroes/effects/bk_sword",
+      "tag": "play",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "bk_sword_l",
+      "anim": "asset/original_tfm2_heroes/effects/bk_sword_l",
+      "tag": "play",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "bk_recover",
+      "anim": "asset/original_tfm2_heroes/effects/bk_recover",
+      "tag": "play",
+      "z": 6
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "bk_latch",
+      "anim": "asset/original_tfm2_heroes/effects/bk_latch",
+      "tag": "play",
+      "z": 6
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "bk_ring",
+      "anim": "asset/original_tfm2_heroes/effects/bk_ring",
+      "tag": "play",
+      "z": 1
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "bk_ignite",
+      "anim": "asset/original_tfm2_heroes/effects/bk_ignite",
+      "tag": "play",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "bk_head0",
+      "anim": "asset/original_tfm2_heroes/effects/bk_head0",
+      "tag": "play",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "bk_head1",
+      "anim": "asset/original_tfm2_heroes/effects/bk_head1",
+      "tag": "play",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "bk_head2",
+      "anim": "asset/original_tfm2_heroes/effects/bk_head2",
+      "tag": "play",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "bk_head3",
+      "anim": "asset/original_tfm2_heroes/effects/bk_head3",
+      "tag": "play",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "bk_head4",
+      "anim": "asset/original_tfm2_heroes/effects/bk_head4",
+      "tag": "play",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "bk_head5",
+      "anim": "asset/original_tfm2_heroes/effects/bk_head5",
+      "tag": "play",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "bk_head6",
+      "anim": "asset/original_tfm2_heroes/effects/bk_head6",
+      "tag": "play",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "bk_head7",
+      "anim": "asset/original_tfm2_heroes/effects/bk_head7",
+      "tag": "play",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "bk_link0",
+      "anim": "asset/original_tfm2_heroes/effects/bk_link0",
+      "tag": "play",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "bk_link1",
+      "anim": "asset/original_tfm2_heroes/effects/bk_link1",
+      "tag": "play",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "bk_link2",
+      "anim": "asset/original_tfm2_heroes/effects/bk_link2",
+      "tag": "play",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "bk_link3",
+      "anim": "asset/original_tfm2_heroes/effects/bk_link3",
+      "tag": "play",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "bk_link4",
+      "anim": "asset/original_tfm2_heroes/effects/bk_link4",
+      "tag": "play",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "bk_link5",
+      "anim": "asset/original_tfm2_heroes/effects/bk_link5",
+      "tag": "play",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "bk_link6",
+      "anim": "asset/original_tfm2_heroes/effects/bk_link6",
+      "tag": "play",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "bk_link7",
+      "anim": "asset/original_tfm2_heroes/effects/bk_link7",
+      "tag": "play",
+      "z": 5
+    }
+  ],
+  "view_buffs": [
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "bk_low",
+      "anim": "asset/original_tfm2_heroes/effects/bk_low",
+      "tag": "play",
+      "z": 3
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "bk_dazed",
+      "anim": "asset/original_tfm2_heroes/effects/bk_dazed",
+      "tag": "play",
+      "z": 6
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "bk_aura",
+      "anim": "asset/original_tfm2_heroes/effects/bk_aura",
+      "tag": "play",
+      "z": 2
+    }
+  ],
+  "passive": {
+    "passive_ref": "original_tfm2_heroes:bk_thirst"
+  },
+  "attack": {
+    "action_name": "attack",
+    "description": "#asset/base/text/champion?description.original_blood_knight.attack",
+    "duration": 20,
+    "start_timing": 6,
+    "cooltime": 60,
+    "range": 25000,
+    "casting_type": "Targeting",
+    "casting_target": "Enemy",
+    "cancelable": true,
+    "can_use_with_move": false,
+    "attack_type": "BaseAttack",
+    "effect": {
+      "type": "Native",
+      "effect_ref": "original_tfm2_heroes:bk_attack"
+    }
+  },
+  "skill": {
+    "action_name": "skill",
+    "description": "#asset/base/text/champion?description.original_blood_knight.skill",
+    "duration": 32,
+    "start_timing": 14,
+    "cooltime": 360,
+    "range": 35000,
+    "casting_type": "Targeting",
+    "casting_target": "EnemyWithoutTower",
+    "cancelable": false,
+    "can_use_with_move": false,
+    "attack_type": "Skill",
+    "effect": {
+      "type": "Native",
+      "effect_ref": "original_tfm2_heroes:bk_skill"
+    }
+  },
+  "skill2": {
+    "action_name": "skill2",
+    "description": "#asset/base/text/champion?description.original_blood_knight.skill2",
+    "duration": 32,
+    "start_timing": 10,
+    "cooltime": 600,
+    "range": 40000,
+    "casting_type": "Targeting",
+    "casting_target": "EnemyChampion",
+    "cancelable": false,
+    "can_use_with_move": false,
+    "attack_type": "Skill",
+    "effect": {
+      "type": "Native",
+      "effect_ref": "original_tfm2_heroes:bk_skill2"
+    }
+  },
+  "ult": {
+    "action_name": "ult",
+    "description": "#asset/base/text/champion?description.original_blood_knight.ult",
+    "duration": 34,
+    "start_timing": 16,
+    "cooltime": 3600,
+    "range": 40000,
+    "casting_type": "None",
+    "casting_target": "EnemyChampion",
+    "cancelable": false,
+    "can_use_with_move": false,
+    "attack_type": "Skill",
+    "effect": {
+      "type": "Native",
+      "effect_ref": "original_tfm2_heroes:bk_ult"
+    }
+  },
+  "skill_icons": [
+    "asset/original_tfm2_heroes/icons/bk_skill",
+    "asset/original_tfm2_heroes/icons/bk_skill2",
+    "asset/original_tfm2_heroes/icons/bk_ult"
+  ]
+}

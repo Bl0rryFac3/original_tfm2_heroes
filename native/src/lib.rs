@@ -1,3 +1,8 @@
+mod librarian;
+mod blood;
+mod soul;
+mod ace;
+mod brewmaster;
 mod mangtae;
 
 use mod_api_stable::*;
@@ -124,11 +129,13 @@ fn voice(s: &mut StableSim, owner: usize, key: &str) {
     if key == "basic" && has(s, owner, "mg_breath_lock") {
         return;
     }
-    if champions(s).any(|id| has(s, id, "mg_voice_lock") || has(s, id, "mt_voice_lock")) {
+    if champions(s).any(|id| {
+        has(s, id, "mg_voice_lock") || has(s, id, "mt_voice_lock") || has(s, id, "bm_voice_lock") || has(s, id, "ac_voice_lock") || has(s, id, "se_voice_lock") || has(s, id, "bk_voice_lock") || has(s, id, "lb_voice_lock")
+    }) {
         return;
     }
     if s.play_sfx(&format!("mg_voice_{key}"), owner, &target(owner)) {
-        s.add_buff(owner, &BuffV1::timed("mg_voice_lock", 65));
+        s.add_buff(owner, &BuffV1::timed("mg_voice_lock", 90));
         if key == "basic" {
             s.add_buff(owner, &BuffV1::timed("mg_breath_lock", 240));
         }
@@ -216,6 +223,7 @@ impl StableMapCustomizer for Terrain {
         positions.sort();
         let mut maps = MAPS.lock().unwrap();
         maps.retain(|(k, _)| k != &positions);
+        librarian::capture(&positions, doc);
         maps.push((positions, walls));
     }
 }
@@ -228,6 +236,9 @@ fn landing(s: &StableSim, owner: usize, id: usize) -> Option<Point> {
     )
 }
 fn landing_from(s: &StableSim, owner: usize, p: Point, t: Point) -> Option<Point> {
+    checked_landing(s, owner, p, t, false)
+}
+fn checked_landing(s: &StableSim, owner: usize, p: Point, t: Point, allow_partial: bool) -> Option<Point> {
     let a = s.get_entity(owner)?;
     let team = a.team();
     let (dx, dy) = (t.0 as f64 - p.0 as f64, t.1 as f64 - p.1 as f64);
@@ -240,8 +251,12 @@ fn landing_from(s: &StableSim, owner: usize, p: Point, t: Point) -> Option<Point
         .collect();
     towers.sort_by_key(|e| e.pos());
     let layout: Vec<_> = towers.iter().map(|e| e.pos()).collect();
-    let maps = MAPS.lock().unwrap();
-    let (_, walls) = maps.iter().find(|(k, _)| k == &layout)?;
+    let maps = MAPS.lock().ok()?;
+    let walls = if allow_partial {
+        soul::resolve_layout(s, &maps, &layout)?
+    } else {
+        &maps.iter().find(|(k, _)| k == &layout)?.1
+    };
     for (cos, sin) in [(1., 0.), (0.707, 0.707), (0.707, -0.707)] {
         let x = t.0 as f64 + 12000. * (dx * cos - dy * sin) / len;
         let y = t.1 as f64 + 12000. * (dy * cos + dx * sin) / len;
@@ -316,6 +331,9 @@ impl StableEffectType for Cast {
                 audio(s, owner, "arrive", &point(dest));
                 voice(s, owner, "blink");
                 s.deal_damage(owner, id, 0, 60 + ap * 55 / 100, AttackTypeV1::Skill);
+                if has(s, id, brewmaster::GUARD) {
+                    return;
+                }
                 s.apply_cc(
                     id,
                     &CcV1 {
@@ -366,7 +384,9 @@ impl StableEffectType for Cast {
                     id,
                     &BuffV1::timed(&format!("{HOST_LINK}{owner}"), POSSESSION_TICKS),
                 );
-                s.add_buff(id, &BuffV1::timed(CONTROL, CONTROL_TICKS));
+                if !has(s, id, brewmaster::GUARD) {
+                    s.add_buff(id, &BuffV1::timed(CONTROL, CONTROL_TICKS));
+                }
                 effect(s, owner, "entry", &aim);
                 audio(s, owner, "entry", &aim);
                 voice(s, owner, "possess");
@@ -486,6 +506,9 @@ impl Ride {
                     let (x, y) = enemy.pos();
                     let dx = x as i64 - host_pos.0 as i64;
                     let dy = y as i64 - host_pos.1 as i64;
+                    if has(s, victim, brewmaster::GUARD) {
+                        return;
+                    }
                     s.apply_cc(
                         victim,
                         &CcV1 {
@@ -748,6 +771,11 @@ fn init(host: &StableHost) -> StableMod {
     }
     m.add_native_passive(format!("{MOD}:resentment"), Passive::default());
     mangtae::register(&mut m);
+    brewmaster::register(&mut m);
+    ace::register(&mut m);
+    soul::register(&mut m);
+    blood::register(&mut m);
+    librarian::register(&mut m);
     m
 }
 declare_stable_mod!(init, requires = 13);

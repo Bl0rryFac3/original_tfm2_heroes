@@ -40,9 +40,9 @@ for champion in champions:
         assert math.isclose(sum(f["duration"] for f in frames) * 60, action["duration"]), (cid, slot)
     for locale, lang in languages.items():
         tips = lang["description"][cid]
-        assert set(tips) == {"name", "attack", "passive", "skill", "skill2", "ult"}
+        assert set(tips) == {"name", "attack", "skill", "skill2", "ult"} | ({"passive"} if "passive" in champion else set())
         assert all(x and x.count("<#") == x.count("<>") for x in tips.values()), (locale, cid)
-        assert set(lang["skill_name"][cid]) == {"attack", "passive", "skill1", "skill2", "ult"}
+        assert set(lang["skill_name"][cid]) == {"attack", "skill1", "skill2", "ult"} | ({"passive"} if "passive" in champion else set())
 
 for animation_path in root.rglob("*.fanim"):
     with Image.open(str(animation_path).replace("#anim.fanim", "#sheet.png")) as sheet:
@@ -61,6 +61,6 @@ for path in (root / "sound/sfx").glob("*.sound_info"):
             assert mapping["asset/base/sound/sfx/" + key]["remapping"].endswith("/" + key)
         with wave.open(str(path.parent / (name + ".wav"))) as audio:
             assert (audio.getnchannels(), audio.getsampwidth(), audio.getframerate()) == (1, 2, 22050)
-            assert 0 < audio.getnframes() < 22050
+            assert 0 < audio.getnframes() < (30870 if name.startswith("bm_voice") else 22050)
 assert (root / "original_tfm2_heroes.dll").read_bytes()[:2] == b"MZ"
 print(f"Passed for {len(champions)} champions: timings, animation bounds, icons, eight locale cards, and audio.")

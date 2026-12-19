@@ -1,0 +1,387 @@
+{
+  "title": "Original Heroes",
+  "roster": "CHAMPION COLLECTION",
+  "card": "CHAMPION SHOWCASE",
+  "end": "TEAMFIGHT MANAGER 2   /   0.8.0     ·     v1.8.0",
+  "cd": "s cooldown",
+  "tags": [
+    "BASIC ATTACK",
+    "PASSIVE",
+    "SKILL 1",
+    "SKILL 2",
+    "ULTIMATE"
+  ],
+  "half": "0.5×   /   CAST DETAIL",
+  "combo": "COMBO",
+  "mg": {
+    "name": "Maiden Ghost",
+    "role": "MAGIC ASSASSIN",
+    "tagline": "Slip behind the line and steer the strongest enemy.",
+    "kit": [
+      "Spectral Swipe",
+      "Resentment",
+      "Presence Behind",
+      "Ghostly Touch",
+      "Possession"
+    ],
+    "copy": [
+      "A sweep of her sleeve deals 24 + 70% AP magic damage.",
+      "Each champion death while she is alive grants 8% magic power and attack speed. Stacks persist through respawn with no limit. Only the first six light up pips.",
+      "Blinks behind the farthest eligible enemy champion, deals 60 + 55% AP magic damage and inflicts Fear for 1s.",
+      "Deals 20 + 30% AP plus 3% of the target’s max HP as magic damage. The bonus caps at 30 against non-champions. Champion hits heal 15% of HP removed, up to 3% of her max HP."
+    ],
+    "phases": [
+      [
+        "Attach",
+        "Possesses the highest-Attack enemy in range for up to 10s. Steers them for 3s. After a warning, she can Fear one of their teammates for 1s."
+      ],
+      [
+        "Drain and strike",
+        "Each second deals 1% of the host’s max HP as magic damage. One strike can hit a teammate for 50% of the host’s Attack as physical damage. Each stack adds 8% of both base amounts."
+      ],
+      [
+        "Takedown",
+        "A kill or assist on the host refunds 90% of the remaining cooldown."
+      ]
+    ],
+    "summary": "Steer the host for 3s. Keep draining HP after they regain control.",
+    "still": "The violet tether follows the moving host.",
+    "lines": [
+      "She floats into range.",
+      "The sleeve connects for magic damage.",
+      "Each champion death adds a stack while she lives.",
+      "Six pips. No stack limit.",
+      "She blinks behind her target and inflicts Fear.",
+      "She heals on contact.",
+      "She attaches to the host.",
+      "She steers for the first 3 seconds.",
+      "The host can act again.",
+      "A warning precedes Fear.",
+      "The tether follows the host.",
+      "She breaks away."
+    ],
+    "numbers": [
+      "11",
+      "8",
+      "20"
+    ],
+    "lane": "Mid / Jungle"
+  },
+  "sm": {
+    "name": "Sack Man",
+    "role": "TANK",
+    "tagline": "Slow the group. Pick one to carry away.",
+    "kit": [
+      "Sack Swing",
+      "Crying Burden",
+      "Basket Snatch",
+      "Basket Rattle",
+      "Into the Sack"
+    ],
+    "copy": [
+      "Swings his basket for 100% AD as physical damage.",
+      "Gain a stack when hard crowd control hits a visible enemy champion within 50 units, once per 1.5s. Each stack gives 5 armor for 5s, up to 3 stacks. New stacks refresh the timer. While active, basic attacks slow champions by 20% for 0.6s.",
+      "Deals 45 + 70% AD physical damage and pulls an enemy champion up to 12 units. The pull reaches 20 units if the target is slowed or Feared.",
+      "Deals 55 + 80% AD physical damage in a short cone and slows enemies by 30% for 1.25s."
+    ],
+    "phases": [
+      [
+        "Capture",
+        "Traps one enemy champion for 5s. The captive cannot act or be targeted."
+      ],
+      [
+        "Carry",
+        "Moves the captive up to 24 units. At the limit, the occupied basket stays in place."
+      ],
+      [
+        "Release",
+        "On a full release, the captive takes 80 + 80% AD physical damage once. Up to two other nearby enemies flee in Fear for 0.75s."
+      ]
+    ],
+    "summary": "A slow extends the pull. Carry one enemy out of the fight for 5s.",
+    "still": "The violet rim marks an occupied basket.",
+    "lines": [
+      "Each step rocks the basket.",
+      "The basket swings forward for a physical hit.",
+      "A nearby stun grants Burden.",
+      "1 stack   /   +5 armor",
+      "2 stacks   /   +10 armor",
+      "3 stacks   /   +15 armor",
+      "His swing now slows the target.",
+      "Pull up to 12 units.",
+      "Slow enemies in a cone by 30% for 1.25s.",
+      "Rattle into Snatch",
+      "Pull a slowed target up to 20 units.",
+      "He closes in on one champion.",
+      "Captured for 5 seconds.",
+      "The basket moves with him.",
+      "The captive cannot act or be targeted.",
+      "One hit on release. Two enemies flee.",
+      "Carry limit",
+      "At 24 units the basket stays put."
+    ],
+    "numbers": [
+      "8",
+      "7",
+      "19"
+    ],
+    "lane": "Top / Support"
+  },
+  "bm": {
+    "name": "Brewmaster",
+    "role": "MELEE SUPPORT",
+    "lane": "Support",
+    "numbers": [
+      "7",
+      "12",
+      "30"
+    ],
+    "kit": [
+      "Mug Swing",
+      "",
+      "Craft Beer",
+      "Well-Grilled BBQ",
+      "Cheers!"
+    ],
+    "lines": [
+      "Two mugs, straight to the front line.",
+      "He swings at close range.",
+      "The meal heals Sack Man. Gold marks the guard.",
+      "Beer heals an ally and speeds up attacks for 3s.",
+      "Both teams attack faster at the clink.",
+      "Only enemies lose Armor and Magic Resistance.",
+      "Beer heals one ally.",
+      "Both teams attack faster."
+    ],
+    "tagline": "Serve the carry first. Save a toast for the fight.",
+    "still": "The gold ring protects Sack Man from displacement.",
+    "summary": "Heal a teammate. At the toast both teams swing faster, but only enemies lose defenses.",
+    "copy": [
+      "Strike at close range for 100% Attack as physical damage.",
+      "",
+      "Heal another allied champion for 90 + 55% AP. They gain 25% attack speed for 3s. Brewmaster cannot serve himself.",
+      "Heal another allied champion for 110 + 65% AP. For 1.25s the meal blocks new pulls, grabs and knockbacks. Existing control stays in place."
+    ],
+    "phases": [
+      [
+        "At the clink",
+        "Brewmaster and eligible champions on both teams within 60 units gain 15% attack speed for 4s."
+      ],
+      [
+        "Enemy penalty",
+        "Enemies also lose 12 Armor and 12 Magic Resistance for 4s."
+      ],
+      [
+        "After the toast",
+        "Leaving the area keeps the effect. With Craft Beer, attack speed rises by 40 percentage points."
+      ]
+    ]
+  },
+  "ac": {
+    "name": "Ace",
+    "role": "RANGED CARRY",
+    "lane": "Bottom",
+    "numbers": [
+      "9",
+      "15",
+      "60"
+    ],
+    "kit": [
+      "Fastball",
+      "Windup",
+      "Play Ball!",
+      "Three Up, Three Down",
+      "Perfect Game"
+    ],
+    "lines": [
+      "One fastball, one target.",
+      "Three takedowns fill the first stack.",
+      "The first target takes extra damage.",
+      "He runs faster for 3s.",
+      "He heals for 150 HP.",
+      "The pitch splits to hit two more champions.",
+      "Skills and existing stacks grow stronger for 6s.",
+      "New stacks take effect when the boost ends.",
+      "The pitch splits to hit two more champions."
+    ],
+    "tagline": "Work the count. One pitch can reach three.",
+    "still": "One pitch can split toward two more champions.",
+    "summary": "Every third takedown adds a stack. Split a pitch between three champions.",
+    "copy": [
+      "A fastball deals 100% Attack as physical damage.",
+      "Every three kills or assists grant 3% Attack and attack speed for the match. Up to nine stacks (+27%). Progress survives death.",
+      "For 3s, move 15% faster. Basics deal an extra 24% Attack as physical damage to the primary target, excluding towers.",
+      "Heal 150 HP. For 6s, basic hits on a champion split to up to two others within 30 units. Each extra ball deals 133% Attack as physical damage."
+    ],
+    "phases": [
+      [
+        "Six seconds on the mound",
+        "Both normal skills and existing Windup bonuses grow 33% stronger. Enemies within 50 units are slowed by 18%."
+      ],
+      [
+        "At nine stacks",
+        "The bonus rises from 27% to 36%. A fresh Three Up, Three Down heals 200 HP and still hits at most three champions."
+      ],
+      [
+        "After the boost",
+        "New Windup progress takes effect when Perfect Game ends."
+      ]
+    ]
+  },
+  "se": {
+    "name": "Soul Escort",
+    "role": "MAGIC ASSASSIN",
+    "lane": "Mid / Jungle",
+    "numbers": [
+      "6",
+      "8",
+      "36"
+    ],
+    "kit": [
+      "Brush",
+      "Death Ledger",
+      "Death Writ",
+      "Soul Lantern Step",
+      "Escort to the Underworld"
+    ],
+    "lines": [
+      "Follow the black hat through the wave.",
+      "One brush stroke deals magic damage.",
+      "A red seal marks enemies below 35% HP.",
+      "The seal cuts Magic Resistance by 8 for 3s.",
+      "No safe mark. He flashes in place.",
+      "He blinks through the mark and leaves a flame.",
+      "The chain holds one enemy for 2s.",
+      "One enemy is pulled in. Two others flee.",
+      "A red seal marks enemies below 35% HP.",
+      "The chain holds, then pulls. Two others flee."
+    ],
+    "tagline": "A wounded enemy gives him a way in.",
+    "still": "Look for the red seal above the wounded enemy.",
+    "summary": "Blink through a wounded enemy. Keep the chain intact to pull them in.",
+    "copy": [
+      "Deal 32 + 70% AP magic damage at close range.",
+      "Mark visible enemies below 35% HP. Direct hits add 12 + 12% AP magic damage. A marked takedown cuts both normal cooldowns by 1.5s, once per second.",
+      "Deal 65 + 65% AP magic damage. Champions lose 8 Magic Resistance for 3s. Up to two nearby minions or regular monsters take half base damage.",
+      "Blink past the nearest safe mark for 70 + 60% AP magic damage. Blinking past a lone or Feared foe leaves two pulses of 20 + 10% AP at their position. No safe mark? Flash in place at half base damage with a 4s cooldown. Both slow by 25% for 1s."
+    ],
+    "phases": [
+      [
+        "Restrain",
+        "For 2s, one champion cannot move, attack or cast. They remain targetable."
+      ],
+      [
+        "Pull",
+        "If the chain holds, pull up to 24 units for 100 + 50% AP magic damage. A broken chain cancels the finish."
+      ],
+      [
+        "Fear",
+        "Up to two other enemy champions near the captive flee for 0.6s."
+      ]
+    ]
+  },
+  "bk": {
+    "name": "Blood Knight",
+    "role": "MELEE FIGHTER",
+    "lane": "Top / Jungle",
+    "numbers": [
+      "6",
+      "10",
+      "60"
+    ],
+    "kit": [
+      "Greatsword Strike",
+      "Bloodthirst",
+      "Blood Sword",
+      "Blood Chain",
+      "Blood Frenzy"
+    ],
+    "lines": [
+      "He swings into the wave.",
+      "At 20% HP he attacks 40% faster.",
+      "The pull ends in a 1s stun.",
+      "The sweep restores 51 HP.",
+      "Life Steal restores 30 on the next hit.",
+      "The red aura adds Attack, speed and Life Steal.",
+      "The 8s boost stacks with Bloodthirst.",
+      "The red aura adds Attack, speed and Life Steal."
+    ],
+    "tagline": "At low HP, each swing can buy another.",
+    "still": "The green 51 shows the healing from Blood Sword.",
+    "summary": "Pull a target into sword range. Low HP speeds up each swing and adds Life Steal.",
+    "copy": [
+      "Deal 100% Attack as physical damage. Gain 22 Attack per level, reaching 342 at level 12 before bonuses.",
+      "Each 1% missing HP adds 0.5% attack speed and 0.25 percentage points of Life Steal. Round both down. At half HP that gives 25% speed and 12 points of Life Steal.",
+      "Sweep a 120° arc for 60 + 110% Attack physical damage. Heal 20% of HP removed from champions and 10% from minions or regular monsters. Shields give no healing.",
+      "Deal 40 + 50% Attack physical damage. Pull a champion up to 36 units and stun for 1s on arrival."
+    ],
+    "phases": [
+      [
+        "Activation",
+        "Gain 25% Attack and 30% attack speed for 8s."
+      ],
+      [
+        "Life Steal",
+        "Gain 15 percentage points of Life Steal. Both speed and Life Steal stack with Bloodthirst."
+      ],
+      [
+        "Recovery",
+        "Healing shrinks the missing-HP bonuses while the full Frenzy boost lasts until its timer ends."
+      ]
+    ]
+  },
+  "lb": {
+    "name": "Librarian",
+    "role": "MELEE AP FIGHTER",
+    "lane": "Jungle / Top",
+    "numbers": [
+      "5",
+      "11",
+      "45"
+    ],
+    "kit": [
+      "Book Swipe",
+      "",
+      "Book Slam",
+      "Bookshelf",
+      "Runaway Book Cart"
+    ],
+    "lines": [
+      "Just a gesture. The locks belong to the test.",
+      "Pages fly as the book connects.",
+      "The slam stuns for 0.75s.",
+      "A shelf rises behind the target.",
+      "The shelf breaks and damages nearby enemies.",
+      "After 4s it vanishes without damage.",
+      "The teams meet at a narrow jungle entrance.",
+      "A wall crash hits three enemies. No stun.",
+      "A direct hit adds damage and a 1.25s stun.",
+      "The books slow enemies standing on them.",
+      "A direct hit adds damage and a 1.25s stun.",
+      "The books slow enemies standing on them."
+    ],
+    "tagline": "Catch a runner between a shelf and a cart.",
+    "still": "The cart is on its way. A direct hit also stuns.",
+    "summary": "Root pursuers with a shelf. Crash a cart at a jungle corner to slow the crowd.",
+    "copy": [
+      "A heavy swing deals 85% Attack + 50% AP as magic damage. Base attack interval is 1s.",
+      "",
+      "Slam one enemy for 90 + 80% AP magic damage. The 0.75s stun also works on jungle camps.",
+      "Place a shelf with 260 + 60% AP health behind a champion for 4s. Each enemy champion is rooted once for 0.6s and can pass through afterward. Breaking it deals 70 + 60% AP magic damage nearby. Expiry deals none."
+    ],
+    "phases": [
+      [
+        "Crash",
+        "Push the cart up to 96 units. A wall or enemy champion triggers 125 + 75% AP magic damage nearby."
+      ],
+      [
+        "Direct hit",
+        "One champion takes an extra 75 + 45% AP magic damage and a 1.25s stun. A wall alone causes no stun."
+      ],
+      [
+        "Scattered books",
+        "Slow enemies on the books by 30% for up to 3s. Step off to end it. Return to reapply it. A clean miss leaves no books."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,79 @@
+[
+  {
+    "key": "mg",
+    "theme": [
+      "33263F",
+      "E4D9F3",
+      "684088",
+      "D7B3FF"
+    ],
+    "hp": "900",
+    "file": "Maiden-Ghost-Showcase"
+  },
+  {
+    "key": "sm",
+    "theme": [
+      "432C27",
+      "EDD5AB",
+      "85501C",
+      "F3C77D"
+    ],
+    "hp": "1,150",
+    "file": "Sack-Man-Showcase"
+  },
+  {
+    "key": "bm",
+    "theme": [
+      "472617",
+      "FAE4AE",
+      "884411",
+      "FFD379"
+    ],
+    "hp": "1,000",
+    "file": "Brewmaster-Showcase"
+  },
+  {
+    "key": "ac",
+    "theme": [
+      "112E52",
+      "DAE9F8",
+      "1B5087",
+      "9ACEFF"
+    ],
+    "hp": "900",
+    "file": "Ace-Showcase"
+  },
+  {
+    "key": "se",
+    "theme": [
+      "23213F",
+      "DEDFF9",
+      "423F8F",
+      "BCB9FF"
+    ],
+    "hp": "900",
+    "file": "Soul-Escort-Showcase"
+  },
+  {
+    "key": "bk",
+    "theme": [
+      "331E29",
+      "EED7D7",
+      "932D40",
+      "FF9DAB"
+    ],
+    "hp": "975",
+    "file": "Blood-Knight-Showcase"
+  },
+  {
+    "key": "lb",
+    "theme": [
+      "232944",
+      "E0E1F0",
+      "364684",
+      "FFDA85"
+    ],
+    "hp": "1,000",
+    "file": "Librarian-Showcase"
+  }
+]

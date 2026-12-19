@@ -27,6 +27,76 @@
         "x": 0,
         "y": -12
       }
+    },
+    "original_brewmaster": {
+      "face": {
+        "x": -1,
+        "y": -36
+      },
+      "center": {
+        "x": 0,
+        "y": -20
+      },
+      "banpick_center": {
+        "x": 0,
+        "y": -13
+      }
+    },
+    "original_ace": {
+      "face": {
+        "x": -1,
+        "y": -36
+      },
+      "center": {
+        "x": 0,
+        "y": -20
+      },
+      "banpick_center": {
+        "x": 0,
+        "y": -13
+      }
+    },
+    "original_jeoseung_saja": {
+      "face": {
+        "x": 1,
+        "y": -31
+      },
+      "center": {
+        "x": 0,
+        "y": -20
+      },
+      "banpick_center": {
+        "x": 0,
+        "y": -12
+      }
+    },
+    "original_blood_knight": {
+      "face": {
+        "x": 1,
+        "y": -31
+      },
+      "center": {
+        "x": 0,
+        "y": -20
+      },
+      "banpick_center": {
+        "x": 0,
+        "y": -12
+      }
+    },
+    "original_librarian": {
+      "face": {
+        "x": 1,
+        "y": -34
+      },
+      "center": {
+        "x": 0,
+        "y": -22
+      },
+      "banpick_center": {
+        "x": 0,
+        "y": -14
+      }
     }
   }
 }

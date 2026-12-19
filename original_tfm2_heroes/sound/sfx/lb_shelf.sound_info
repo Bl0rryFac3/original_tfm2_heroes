@@ -1,0 +1,9 @@
+{
+  "plays": [
+    {
+      "delay": 0,
+      "clip": "lb_shelf_clip",
+      "volume": 0.35
+    }
+  ]
+}

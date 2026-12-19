@@ -1,0 +1,313 @@
+{
+  "id": "original_ace",
+  "category": "Range",
+  "tags": [
+    "AD",
+    "Range"
+  ],
+  "stat": {
+    "hp": 900,
+    "attack": 100,
+    "magic_power": 0,
+    "defence": 20,
+    "magic_resistance": 15,
+    "move_speed": 900,
+    "hp_regen": 0,
+    "stack": 0,
+    "crit_chance": 0
+  },
+  "growth": {
+    "hp": 90,
+    "attack": 15,
+    "magic_power": 0,
+    "defence": 7,
+    "magic_resistance": 3,
+    "move_speed": 9,
+    "hp_regen": 0,
+    "stack": 0,
+    "crit_chance": 0
+  },
+  "sprite": "asset/original_tfm2_heroes/sprite/ace",
+  "anim_prefix": "",
+  "view_effects": [
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "ac_impact",
+      "anim": "asset/original_tfm2_heroes/effects/ac_impact",
+      "tag": "play",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "ac_power",
+      "anim": "asset/original_tfm2_heroes/effects/ac_power",
+      "tag": "play",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "ac_step",
+      "anim": "asset/original_tfm2_heroes/effects/ac_step",
+      "tag": "play",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "ac_heal",
+      "anim": "asset/original_tfm2_heroes/effects/ac_heal",
+      "tag": "play",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "ac_plant",
+      "anim": "asset/original_tfm2_heroes/effects/ac_plant",
+      "tag": "play",
+      "z": 1
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "ac_open",
+      "anim": "asset/original_tfm2_heroes/effects/ac_open",
+      "tag": "play",
+      "z": 1
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "ac_gain",
+      "anim": "asset/original_tfm2_heroes/effects/ac_gain",
+      "tag": "play",
+      "z": 4
+    }
+  ],
+  "view_buffs": [
+    {
+      "type": "Animated",
+      "name": "ac_speed",
+      "anim": "asset/original_tfm2_heroes/effects/ac_speed",
+      "tag": "play",
+      "z": 3
+    },
+    {
+      "type": "Animated",
+      "name": "ac_seams",
+      "anim": "asset/original_tfm2_heroes/effects/ac_seams",
+      "tag": "play",
+      "z": 3
+    },
+    {
+      "type": "Animated",
+      "name": "ac_field",
+      "anim": "asset/original_tfm2_heroes/effects/ac_field",
+      "tag": "play",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "name": "ac_slow",
+      "anim": "asset/original_tfm2_heroes/effects/ac_slow",
+      "tag": "play",
+      "z": 3
+    },
+    {
+      "type": "Animated",
+      "name": "ac_stack_0",
+      "anim": "asset/original_tfm2_heroes/effects/ac_stack_0",
+      "tag": "play",
+      "z": 6
+    },
+    {
+      "type": "Animated",
+      "name": "ac_stack_1",
+      "anim": "asset/original_tfm2_heroes/effects/ac_stack_1",
+      "tag": "play",
+      "z": 6
+    },
+    {
+      "type": "Animated",
+      "name": "ac_stack_2",
+      "anim": "asset/original_tfm2_heroes/effects/ac_stack_2",
+      "tag": "play",
+      "z": 6
+    },
+    {
+      "type": "Animated",
+      "name": "ac_stack_3",
+      "anim": "asset/original_tfm2_heroes/effects/ac_stack_3",
+      "tag": "play",
+      "z": 6
+    },
+    {
+      "type": "Animated",
+      "name": "ac_stack_4",
+      "anim": "asset/original_tfm2_heroes/effects/ac_stack_4",
+      "tag": "play",
+      "z": 6
+    },
+    {
+      "type": "Animated",
+      "name": "ac_stack_5",
+      "anim": "asset/original_tfm2_heroes/effects/ac_stack_5",
+      "tag": "play",
+      "z": 6
+    },
+    {
+      "type": "Animated",
+      "name": "ac_stack_6",
+      "anim": "asset/original_tfm2_heroes/effects/ac_stack_6",
+      "tag": "play",
+      "z": 6
+    },
+    {
+      "type": "Animated",
+      "name": "ac_stack_7",
+      "anim": "asset/original_tfm2_heroes/effects/ac_stack_7",
+      "tag": "play",
+      "z": 6
+    },
+    {
+      "type": "Animated",
+      "name": "ac_stack_8",
+      "anim": "asset/original_tfm2_heroes/effects/ac_stack_8",
+      "tag": "play",
+      "z": 6
+    },
+    {
+      "type": "Animated",
+      "name": "ac_stack_9",
+      "anim": "asset/original_tfm2_heroes/effects/ac_stack_9",
+      "tag": "play",
+      "z": 6
+    },
+    {
+      "type": "Animated",
+      "name": "ac_part_0",
+      "anim": "asset/original_tfm2_heroes/effects/ac_part_0",
+      "tag": "play",
+      "z": 6
+    },
+    {
+      "type": "Animated",
+      "name": "ac_part_1",
+      "anim": "asset/original_tfm2_heroes/effects/ac_part_1",
+      "tag": "play",
+      "z": 6
+    },
+    {
+      "type": "Animated",
+      "name": "ac_part_2",
+      "anim": "asset/original_tfm2_heroes/effects/ac_part_2",
+      "tag": "play",
+      "z": 6
+    }
+  ],
+  "view_projectiles": [
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "ac_ball",
+      "anim": "asset/original_tfm2_heroes/effects/ac_ball",
+      "tag": "play",
+      "z": 4
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "ac_up",
+      "anim": "asset/original_tfm2_heroes/effects/ac_up",
+      "tag": "play",
+      "z": 4
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "ac_down",
+      "anim": "asset/original_tfm2_heroes/effects/ac_down",
+      "tag": "play",
+      "z": 4
+    }
+  ],
+  "passive": {
+    "passive_ref": "original_tfm2_heroes:ac_windup"
+  },
+  "attack": {
+    "action_name": "attack",
+    "description": "#asset/base/text/champion?description.original_ace.attack",
+    "duration": 24,
+    "start_timing": 12,
+    "cooltime": 60,
+    "range": 60000,
+    "casting_type": "Targeting",
+    "casting_target": "Enemy",
+    "cancelable": true,
+    "can_use_with_move": false,
+    "attack_type": "BaseAttack",
+    "effect": {
+      "type": "Native",
+      "effect_ref": "original_tfm2_heroes:ac_pitch"
+    }
+  },
+  "skill": {
+    "action_name": "skill",
+    "description": "#asset/base/text/champion?description.original_ace.skill",
+    "duration": 18,
+    "start_timing": 8,
+    "cooltime": 540,
+    "range": 60000,
+    "casting_type": "None",
+    "casting_target": "EnemyWithoutTower",
+    "cancelable": false,
+    "can_use_with_move": false,
+    "attack_type": "Skill",
+    "effect": {
+      "type": "Native",
+      "effect_ref": "original_tfm2_heroes:ac_play"
+    }
+  },
+  "skill2": {
+    "action_name": "skill2",
+    "description": "#asset/base/text/champion?description.original_ace.skill2",
+    "duration": 18,
+    "start_timing": 8,
+    "cooltime": 900,
+    "range": 60000,
+    "casting_type": "None",
+    "casting_target": "EnemyWithoutTower",
+    "cancelable": false,
+    "can_use_with_move": false,
+    "attack_type": "Skill",
+    "effect": {
+      "type": "Native",
+      "effect_ref": "original_tfm2_heroes:ac_three"
+    }
+  },
+  "ult": {
+    "action_name": "ult",
+    "description": "#asset/base/text/champion?description.original_ace.ult",
+    "duration": 26,
+    "start_timing": 16,
+    "cooltime": 3600,
+    "range": 50000,
+    "casting_type": "None",
+    "casting_target": "EnemyChampion",
+    "cancelable": false,
+    "can_use_with_move": false,
+    "attack_type": "Skill",
+    "effect": {
+      "type": "Native",
+      "effect_ref": "original_tfm2_heroes:ac_perfect"
+    }
+  },
+  "skill_icons": [
+    "asset/original_tfm2_heroes/icons/ac_skill",
+    "asset/original_tfm2_heroes/icons/ac_skill2",
+    "asset/original_tfm2_heroes/icons/ac_ult"
+  ]
+}

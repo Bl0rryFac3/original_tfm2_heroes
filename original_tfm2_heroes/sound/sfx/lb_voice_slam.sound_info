@@ -1,0 +1,9 @@
+{
+  "plays": [
+    {
+      "delay": 0,
+      "clip": "lb_voice_slam_clip",
+      "volume": 0.46
+    }
+  ]
+}

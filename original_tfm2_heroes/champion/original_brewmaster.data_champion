@@ -1,0 +1,202 @@
+{
+  "id": "original_brewmaster",
+  "category": "Util",
+  "tags": [
+    "Melee",
+    "AP",
+    "Heal"
+  ],
+  "stat": {
+    "hp": 1000,
+    "attack": 80,
+    "magic_power": 30,
+    "defence": 26,
+    "magic_resistance": 22,
+    "move_speed": 980,
+    "hp_regen": 0,
+    "stack": 0,
+    "crit_chance": 0
+  },
+  "growth": {
+    "hp": 100,
+    "attack": 6,
+    "magic_power": 15,
+    "defence": 8,
+    "magic_resistance": 4,
+    "move_speed": 10,
+    "hp_regen": 0,
+    "stack": 0,
+    "crit_chance": 0
+  },
+  "sprite": "asset/original_tfm2_heroes/sprite/brewmaster",
+  "anim_prefix": "",
+  "view_effects": [
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "bm_hit",
+      "anim": "asset/original_tfm2_heroes/effects/bm_hit",
+      "tag": "play",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "bm_heal",
+      "anim": "asset/original_tfm2_heroes/effects/bm_heal",
+      "tag": "play",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "bm_arc",
+      "anim": "asset/original_tfm2_heroes/effects/bm_arc",
+      "tag": "play",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "bm_arc_left",
+      "anim": "asset/original_tfm2_heroes/effects/bm_arc_left",
+      "tag": "play",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "bm_plate",
+      "anim": "asset/original_tfm2_heroes/effects/bm_plate",
+      "tag": "play",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "bm_plate_left",
+      "anim": "asset/original_tfm2_heroes/effects/bm_plate_left",
+      "tag": "play",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "bm_flash",
+      "anim": "asset/original_tfm2_heroes/effects/bm_flash",
+      "tag": "play",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "bm_foam",
+      "anim": "asset/original_tfm2_heroes/effects/bm_foam",
+      "tag": "play",
+      "z": 1
+    }
+  ],
+  "view_buffs": [
+    {
+      "type": "Animated",
+      "name": "bm_guard",
+      "anim": "asset/original_tfm2_heroes/effects/bm_guard",
+      "tag": "play",
+      "z": 4
+    },
+    {
+      "type": "Animated",
+      "name": "bm_beer",
+      "anim": "asset/original_tfm2_heroes/effects/bm_beer",
+      "tag": "play",
+      "z": 4
+    },
+    {
+      "type": "Animated",
+      "name": "bm_toast",
+      "anim": "asset/original_tfm2_heroes/effects/bm_toast",
+      "tag": "play",
+      "z": 4
+    },
+    {
+      "type": "Animated",
+      "name": "bm_exposed",
+      "anim": "asset/original_tfm2_heroes/effects/bm_exposed",
+      "tag": "play",
+      "z": 4
+    }
+  ],
+  "attack": {
+    "action_name": "attack",
+    "duration": 28,
+    "start_timing": 12,
+    "cooltime": 70,
+    "range": 25000,
+    "casting_type": "Targeting",
+    "casting_target": "Enemy",
+    "cancelable": false,
+    "can_use_with_move": false,
+    "attack_type": "BaseAttack",
+    "effect": {
+      "type": "Native",
+      "effect_ref": "original_tfm2_heroes:bm_swing"
+    },
+    "description": "#asset/base/text/champion?description.original_brewmaster.attack"
+  },
+  "skill": {
+    "action_name": "skill",
+    "duration": 31,
+    "start_timing": 14,
+    "cooltime": 420,
+    "range": 65000,
+    "casting_type": "Targeting",
+    "casting_target": "AllyNotSelf",
+    "cancelable": false,
+    "can_use_with_move": false,
+    "attack_type": "Skill",
+    "effect": {
+      "type": "Native",
+      "effect_ref": "original_tfm2_heroes:bm_serve"
+    },
+    "description": "#asset/base/text/champion?description.original_brewmaster.skill"
+  },
+  "skill2": {
+    "action_name": "skill2",
+    "duration": 33,
+    "start_timing": 18,
+    "cooltime": 720,
+    "range": 60000,
+    "casting_type": "Targeting",
+    "casting_target": "AllyNotSelf",
+    "cancelable": false,
+    "can_use_with_move": false,
+    "attack_type": "Skill",
+    "effect": {
+      "type": "Native",
+      "effect_ref": "original_tfm2_heroes:bm_bbq"
+    },
+    "description": "#asset/base/text/champion?description.original_brewmaster.skill2"
+  },
+  "ult": {
+    "action_name": "ult",
+    "duration": 48,
+    "start_timing": 24,
+    "cooltime": 1800,
+    "range": 60000,
+    "casting_type": "None",
+    "casting_target": "EnemyChampion",
+    "cancelable": false,
+    "can_use_with_move": false,
+    "attack_type": "Skill",
+    "effect": {
+      "type": "Native",
+      "effect_ref": "original_tfm2_heroes:bm_cheers"
+    },
+    "description": "#asset/base/text/champion?description.original_brewmaster.ult"
+  },
+  "skill_icons": [
+    "asset/original_tfm2_heroes/icons/bm_skill",
+    "asset/original_tfm2_heroes/icons/bm_skill2",
+    "asset/original_tfm2_heroes/icons/bm_ult"
+  ]
+}

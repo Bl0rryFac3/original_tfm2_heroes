@@ -1,0 +1,9 @@
+{
+  "plays": [
+    {
+      "delay": 0,
+      "clip": "bk_reel_clip",
+      "volume": 0.2
+    }
+  ]
+}

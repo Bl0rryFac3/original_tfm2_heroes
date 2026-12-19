@@ -1,0 +1,347 @@
+{
+  "id": "original_librarian",
+  "category": "Melee",
+  "tags": [
+    "AP",
+    "Melee",
+    "CC",
+    "Magic"
+  ],
+  "lane_prior": {
+    "Jungle": 100,
+    "Top": 35
+  },
+  "stat": {
+    "hp": 1000,
+    "attack": 100,
+    "magic_power": 30,
+    "defence": 30,
+    "magic_resistance": 22,
+    "move_speed": 1000,
+    "hp_regen": 0,
+    "stack": 0,
+    "crit_chance": 0
+  },
+  "growth": {
+    "hp": 100,
+    "attack": 16,
+    "magic_power": 12,
+    "defence": 9,
+    "magic_resistance": 4,
+    "move_speed": 12,
+    "hp_regen": 0,
+    "stack": 0,
+    "crit_chance": 0
+  },
+  "sprite": "asset/original_tfm2_heroes/sprite/librarian",
+  "anim_prefix": "",
+  "view_effects": [
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "lb_swipe",
+      "anim": "asset/original_tfm2_heroes/effects/lb_swipe",
+      "tag": "play",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "lb_swipe_l",
+      "anim": "asset/original_tfm2_heroes/effects/lb_swipe_l",
+      "tag": "play",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "lb_paper",
+      "anim": "asset/original_tfm2_heroes/effects/lb_paper",
+      "tag": "play",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "lb_slam",
+      "anim": "asset/original_tfm2_heroes/effects/lb_slam",
+      "tag": "play",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "lb_seam",
+      "anim": "asset/original_tfm2_heroes/effects/lb_seam",
+      "tag": "play",
+      "z": 1
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "lb_break",
+      "anim": "asset/original_tfm2_heroes/effects/lb_break",
+      "tag": "play",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "lb_cart0",
+      "anim": "asset/original_tfm2_heroes/effects/lb_cart0",
+      "tag": "play",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "lb_cart_l0",
+      "anim": "asset/original_tfm2_heroes/effects/lb_cart_l0",
+      "tag": "play",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "lb_cart1",
+      "anim": "asset/original_tfm2_heroes/effects/lb_cart1",
+      "tag": "play",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "lb_cart_l1",
+      "anim": "asset/original_tfm2_heroes/effects/lb_cart_l1",
+      "tag": "play",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "lb_cart2",
+      "anim": "asset/original_tfm2_heroes/effects/lb_cart2",
+      "tag": "play",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "lb_cart_l2",
+      "anim": "asset/original_tfm2_heroes/effects/lb_cart_l2",
+      "tag": "play",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "lb_cart3",
+      "anim": "asset/original_tfm2_heroes/effects/lb_cart3",
+      "tag": "play",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "lb_cart_l3",
+      "anim": "asset/original_tfm2_heroes/effects/lb_cart_l3",
+      "tag": "play",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "lb_cart4",
+      "anim": "asset/original_tfm2_heroes/effects/lb_cart4",
+      "tag": "play",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "lb_cart_l4",
+      "anim": "asset/original_tfm2_heroes/effects/lb_cart_l4",
+      "tag": "play",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "lb_cart5",
+      "anim": "asset/original_tfm2_heroes/effects/lb_cart5",
+      "tag": "play",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "lb_cart_l5",
+      "anim": "asset/original_tfm2_heroes/effects/lb_cart_l5",
+      "tag": "play",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "lb_cart6",
+      "anim": "asset/original_tfm2_heroes/effects/lb_cart6",
+      "tag": "play",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "lb_cart_l6",
+      "anim": "asset/original_tfm2_heroes/effects/lb_cart_l6",
+      "tag": "play",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "lb_cart7",
+      "anim": "asset/original_tfm2_heroes/effects/lb_cart7",
+      "tag": "play",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "lb_cart_l7",
+      "anim": "asset/original_tfm2_heroes/effects/lb_cart_l7",
+      "tag": "play",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "lb_cart8",
+      "anim": "asset/original_tfm2_heroes/effects/lb_cart8",
+      "tag": "play",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "lb_cart_l8",
+      "anim": "asset/original_tfm2_heroes/effects/lb_cart_l8",
+      "tag": "play",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "lb_crash",
+      "anim": "asset/original_tfm2_heroes/effects/lb_crash",
+      "tag": "play",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "lb_spill",
+      "anim": "asset/original_tfm2_heroes/effects/lb_spill",
+      "tag": "play",
+      "z": 0
+    }
+  ],
+  "view_buffs": [
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "lb_stun",
+      "anim": "asset/original_tfm2_heroes/effects/lb_stun",
+      "tag": "play",
+      "z": 6
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "lb_bind",
+      "anim": "asset/original_tfm2_heroes/effects/lb_bind",
+      "tag": "play",
+      "z": 3
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "lb_slow",
+      "anim": "asset/original_tfm2_heroes/effects/lb_slow",
+      "tag": "play",
+      "z": 5
+    }
+  ],
+  "attack": {
+    "action_name": "attack",
+    "description": "#asset/base/text/champion?description.original_librarian.attack",
+    "duration": 20,
+    "start_timing": 8,
+    "cooltime": 60,
+    "range": 25000,
+    "casting_type": "Targeting",
+    "casting_target": "Enemy",
+    "cancelable": true,
+    "can_use_with_move": false,
+    "attack_type": "BaseAttack",
+    "effect": {
+      "type": "Native",
+      "effect_ref": "original_tfm2_heroes:lb_attack"
+    }
+  },
+  "skill": {
+    "action_name": "skill",
+    "description": "#asset/base/text/champion?description.original_librarian.skill",
+    "duration": 24,
+    "start_timing": 12,
+    "cooltime": 300,
+    "range": 28000,
+    "casting_type": "Targeting",
+    "casting_target": "EnemyWithoutTower",
+    "cancelable": false,
+    "can_use_with_move": false,
+    "attack_type": "Skill",
+    "effect": {
+      "type": "Native",
+      "effect_ref": "original_tfm2_heroes:lb_skill"
+    }
+  },
+  "skill2": {
+    "action_name": "skill2",
+    "description": "#asset/base/text/champion?description.original_librarian.skill2",
+    "duration": 30,
+    "start_timing": 16,
+    "cooltime": 660,
+    "range": 46000,
+    "casting_type": "Targeting",
+    "casting_target": "EnemyChampion",
+    "cancelable": false,
+    "can_use_with_move": false,
+    "attack_type": "Skill",
+    "effect": {
+      "type": "Native",
+      "effect_ref": "original_tfm2_heroes:lb_skill2"
+    }
+  },
+  "ult": {
+    "action_name": "ult",
+    "description": "#asset/base/text/champion?description.original_librarian.ult",
+    "duration": 36,
+    "start_timing": 18,
+    "cooltime": 2700,
+    "range": 96000,
+    "casting_type": "Targeting",
+    "casting_target": "EnemyChampion",
+    "cancelable": false,
+    "can_use_with_move": false,
+    "attack_type": "Skill",
+    "effect": {
+      "type": "Native",
+      "effect_ref": "original_tfm2_heroes:lb_ult"
+    }
+  },
+  "skill_icons": [
+    "asset/original_tfm2_heroes/icons/lb_skill",
+    "asset/original_tfm2_heroes/icons/lb_skill2",
+    "asset/original_tfm2_heroes/icons/lb_ult"
+  ]
+}

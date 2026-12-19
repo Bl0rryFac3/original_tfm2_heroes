@@ -1,0 +1,9 @@
+{
+  "plays": [
+    {
+      "delay": 0,
+      "clip": "se_step_clip",
+      "volume": 0.32
+    }
+  ]
+}

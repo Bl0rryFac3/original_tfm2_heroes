@@ -76,12 +76,16 @@ fn sound(s: &mut StableSim, owner: usize, name: &str, aim: InputTargetV1) {
 fn voice(s: &mut StableSim, owner: usize, name: &str, basic: bool) {
     if !audio_context(s)
         || (basic && has(s, owner, "mt_basic_voice_lock"))
-        || champions(s).any(|id| has(s, id, "mt_voice_lock") || has(s, id, "mg_voice_lock"))
+        || champions(s).any(|id| {
+            has(s, id, "mt_voice_lock")
+                || has(s, id, "mg_voice_lock")
+                || has(s, id, "bm_voice_lock") || has(s, id, "ac_voice_lock") || has(s, id, "se_voice_lock") || has(s, id, "bk_voice_lock") || has(s, id, "lb_voice_lock")
+        })
     {
         return;
     }
     if s.play_sfx(name, owner, &target(owner)) {
-        s.add_buff(owner, &BuffV1::timed("mt_voice_lock", 66));
+        s.add_buff(owner, &BuffV1::timed("mt_voice_lock", 90));
         if basic {
             s.add_buff(owner, &BuffV1::timed("mt_basic_voice_lock", 240));
         }
@@ -89,7 +93,7 @@ fn voice(s: &mut StableSim, owner: usize, name: &str, basic: bool) {
     }
 }
 
-fn cc_immune(entity: &StableEntity) -> bool {
+pub(super) fn cc_immune(entity: &StableEntity) -> bool {
     (0..entity.buff_count())
         .filter_map(|index| entity.buff_at(index))
         .any(|buff| buff.cc_immune)
@@ -121,11 +125,11 @@ fn slow(s: &mut StableSim, victim: usize, name: &str, ticks: usize, ratio: i32) 
     );
 }
 
-fn distance(from: Point, to: Point) -> f64 {
+pub(super) fn distance(from: Point, to: Point) -> f64 {
     (to.0 as f64 - from.0 as f64).hypot(to.1 as f64 - from.1 as f64)
 }
 
-fn toward(from: Point, to: Point, limit: f64) -> Point {
+pub(super) fn toward(from: Point, to: Point, limit: f64) -> Point {
     let len = distance(from, to);
     if len <= limit {
         return to;
@@ -199,7 +203,7 @@ fn safe_travel(s: &StableSim, subject: usize, from: Point, to: Point) -> f64 {
     len
 }
 
-fn safe_path(s: &StableSim, subject: usize, from: Point, to: Point) -> bool {
+pub(super) fn safe_path(s: &StableSim, subject: usize, from: Point, to: Point) -> bool {
     safe_travel(s, subject, from, to) >= distance(from, to)
 }
 
