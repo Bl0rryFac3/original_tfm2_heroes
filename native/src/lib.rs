@@ -1,3 +1,8 @@
+mod gravity;
+mod xeno;
+mod biker;
+mod golem;
+mod archmage;
 mod librarian;
 mod blood;
 mod soul;
@@ -130,7 +135,7 @@ fn voice(s: &mut StableSim, owner: usize, key: &str) {
         return;
     }
     if champions(s).any(|id| {
-        has(s, id, "mg_voice_lock") || has(s, id, "mt_voice_lock") || has(s, id, "bm_voice_lock") || has(s, id, "ac_voice_lock") || has(s, id, "se_voice_lock") || has(s, id, "bk_voice_lock") || has(s, id, "lb_voice_lock")
+        has(s, id, "mg_voice_lock") || has(s, id, "mt_voice_lock") || has(s, id, "bm_voice_lock") || has(s, id, "ac_voice_lock") || has(s, id, "se_voice_lock") || has(s, id, "bk_voice_lock") || has(s, id, "lb_voice_lock") || has(s, id, "am_voice_lock") || has(s, id, "xe_voice_lock")
     }) {
         return;
     }
@@ -776,6 +781,11 @@ fn init(host: &StableHost) -> StableMod {
     soul::register(&mut m);
     blood::register(&mut m);
     librarian::register(&mut m);
+    archmage::register(&mut m);
+    golem::register(&mut m);
+    xeno::register(&mut m);
+    biker::register(&mut m);
+    gravity::register(&mut m);
     m
 }
 declare_stable_mod!(init, requires = 13);

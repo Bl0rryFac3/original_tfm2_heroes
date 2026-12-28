@@ -69,6 +69,8 @@ fn audio(s: &mut StableSim, o: usize, k: &str, aim: InputTargetV1, voice: bool) 
                 "se_voice_lock",
                 "bk_voice_lock",
                 "lb_voice_lock",
+                "am_voice_lock",
+                "xe_voice_lock",
                 "ac_voice_lock",
                 "bm_voice_lock",
                 "mt_voice_lock",

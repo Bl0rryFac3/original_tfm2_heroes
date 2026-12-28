@@ -1,16 +1,21 @@
-# Building Original TFM2 Heroes v1.8.0
+# Building Original TFM2 Heroes
 
-Players can install the [Windows x64 ZIP](https://github.com/Bl0rryFac3/original_tfm2_heroes/releases/download/v1.8.0/original_tfm2_heroes_v1.8.0.zip) directly. These steps are for contributors.
+For play, use the [Windows x64 download](https://github.com/Bl0rryFac3/original_tfm2_heroes/releases/download/v1.13.0/original_tfm2_heroes_v1.13.0.zip). The repository includes the finished mod assets and the native Rust project.
 
-Start from a clean checkout. Supply the stable ABI 13 SDK for Teamfight Manager 2 0.8.0 at `mod-api-stable/Cargo.toml`. The game SDK is excluded from this repository. Use Rust 1.90.0 with the Windows GNU LLVM target, llvm-mingw on your PATH, and Python 3 with Pillow. The game reads the finished assets from `original_tfm2_heroes/`. The scripts in `tools/` for editing art and text are optional and can overwrite assets.
+## Windows x64 build from Linux
+
+Supply the Teamfight Manager 2 v0.8.0 stable ABI 13 SDK at `mod-api-stable/Cargo.toml`. The game and SDK are distributed separately. Use Rust 1.90.0, LLVM-MinGW UCRT with `x86_64-w64-mingw32-clang` on PATH, Python 3 and Pillow.
+
+From a clean checkout, run the following commands.
 
 ```sh
 rustup target add x86_64-pc-windows-gnullvm
 cargo test --locked --manifest-path native/Cargo.toml
 python tools/verify.py
+export SOURCE_DATE_EPOCH=1798444800
 bash tools/build.sh
 ```
 
-The build replaces the DLL in the working tree and writes a new archive under `builds/`. Keep diagnostics disabled for player builds. Verify the mod on a clean installation before sharing a new build. Link timestamps and archive metadata can differ across builds. The official Windows download has SHA-256 `f5fca46daaf135250d6e8d7f0a3726f4fe6176a883a7dfe7aae0d7f41a549904`.
+The last step replaces the DLL in the working tree, checks the runtime assets and writes the player ZIP under `builds/`. Leave optional trace and trial features disabled for a normal build. Rust embeds source paths in the DLL, and the ZIP stores modification times. Both can change the file hashes across checkouts.
 
-The [showcase editing guide](docs/showcase/v1.8.0/source/README.md) covers stills, captions and motion exports.
+To compare an official player ZIP with GitHub's source ZIP for the same tag, use `python tools/verify_pair.py INSTALL.zip SOURCE.zip --version 1.13.0` before building. To preview the champions, see the [showcase index](docs/showcase/v1.13.0/README.md).

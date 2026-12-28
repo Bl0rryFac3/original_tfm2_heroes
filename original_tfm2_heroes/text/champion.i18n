@@ -54,6 +54,46 @@
         "skill": "Slam a book onto one enemy for <#a994f7ff>90<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>80%<> magic damage and stun them for <#ffce49ff>0.75s<>.",
         "skill2": "Raise a shelf with <#81edacff>260<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>60%<> HP for <#ffce49ff>4s<>. Each enemy champion is rooted once for <#ffce49ff>0.6s<> on contact. If destroyed, it spills books for <#a994f7ff>70<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>60%<> magic damage nearby.",
         "ult": "Send a cart straight ahead. On hitting a wall or enemy champion, deal <#a994f7ff>125<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>75%<> magic damage nearby. A direct hit deals <#a994f7ff>75<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>45%<> extra magic damage and stuns for <#ffce49ff>1.25s<>. Scattered books slow enemies on them by <#ff9370ff>30%<> for up to <#ffce49ff>3s<>."
+      },
+      "original_archmage": {
+        "name": "Archmage",
+        "attack": "Deal <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>100%<> magic damage.",
+        "passive": "Each skill hit reduces Magic Resist by <#57def2ff>5%<> for <#ffce49ff>6s<>. Stacks up to 6 times (<#57def2ff>30%<>). Hits refresh the duration.",
+        "skill": "Fire 6 spheres over <#ffce49ff>1.5s<>. Each deals <#a994f7ff>30<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>25%<> magic damage.",
+        "skill2": "Deal <#a994f7ff>70<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>60%<> magic damage to an enemy champion and root them for <#ffce49ff>1.5s<>.",
+        "ult": "Summon an orb overhead. It fires 10 shots over <#ffce49ff>3s<>, each dealing <#a994f7ff>50<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>40%<> magic damage. You can move and cast while it fires."
+      },
+      "original_golem": {
+        "name": "Golem",
+        "attack": "Punch for <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>100%<> physical damage.",
+        "passive": "Armor at impact empowers Earthquake at <#67d1ffff>200<> and Rumbling at <#67d1ffff>200<> and <#67d1ffff>500<>.",
+        "skill": "Slam enemies in front for <#ff9028ff>60<> + <#67d1ffff>70% Armor<> physical damage and stun for <#ffce49ff>1s<>. At <#67d1ffff>200<> Armor, knock them airborne for <#ffce49ff>1s<> instead.",
+        "skill2": "Pull the first enemy champion caught in front of you. A completed pull grants a shield equal to <#85ee58ff>12%<> of their max HP for <#ffce49ff>5s<>.",
+        "ult": "Leap and deal <#ff9028ff>120<> + <#67d1ffff>80% Armor<> physical damage around the landing. Knock enemies up for <#ffce49ff>1s<>, increased to <#ffce49ff>2s<> at <#67d1ffff>200<> Armor and <#ffce49ff>3s<> at <#67d1ffff>500<>."
+      },
+      "original_xenomophobic": {
+        "name": "Xenomophobic",
+        "attack": "Deal <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>100%<> physical damage. At 3 Biomass, every third hit adds <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>45%<> and deals <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>40%<> to two nearby enemies.",
+        "passive": "Gain 1 Biomass per level after the first, at 15 CS and on the first takedown. Evolve permanently at <#b3ec54ff>3 / 6 / 9<>.",
+        "skill": "Deal <#ff9028ff>45<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>60%<>, then <#ff9028ff>25<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>40%<> after 3s. Recover 25% of HP taken from the target, half against troops and camps. At 6 Biomass, bite two others for <#ff9028ff>35<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>45%<>.",
+        "skill2": "Lunge if needed. Deal <#ff9028ff>70<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>75%<> nearby and slow by 30% for 1.5s. At 9 Biomass, expand, slow by 40% and echo half damage at the mark. No double hits.",
+        "ult": "Deal <#ff9028ff>80<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>60%<> nearby. Gain all upgrades, 25% attack speed and 15% move speed. Claw every second hit. Lasts 6s plus 0.5s per evolution."
+      },
+      "original_biker": {
+        "name": "Biker",
+        "attack": "Rams for <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>80%<> physical damage.",
+        "passive": "+2 Heat/s, +20 on Full Throttle, +30 on Death Drift. At 100, the next basic hit on a champion spends all Heat to deal <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>120%<> and stun for 1s. Death resets Heat.",
+        "skill": "Charges the champion with the lowest max HP for <#ff9028ff>90<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>60%<> physical damage and stuns for 1.5s. Fills total shield to 10% max HP. Added shield lasts until broken.",
+        "skill2": "Drifts 32 units. Hits each enemy once for <#ff9028ff>100<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>70%<> physical damage. Slows champions by 20% for 2s.",
+        "ult": "Five riders cross in a star. Each collision deals <#ff9028ff>150<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>80%<> physical damage, up to two per champion. First hit pushes and slows by 30% for 1.5s. Fire lasts 3s, slows by 15% and deals <#ff9028ff>12<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>5%<> magic damage every 0.5s without stacking."
+      },
+      "original_gravity_mage": {
+        "name": "Gravity Mage",
+        "attack": "Fire a shard for <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>100%<> magic damage.",
+        "passive": "Skill hits slow enemies by 20% for 2s. Hits refresh the duration.",
+        "skill": "Fire a sphere. The first enemy hit and nearby enemies take <#a994f7ff>120<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>100%<> magic damage.",
+        "skill2": "After 0.4s, deal <#a994f7ff>80<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>70%<> magic damage in the area and stun for 1s.",
+        "ult": "Deal <#a994f7ff>80<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>45%<> magic damage each second for 3s. The first two pulses pull enemies inward by up to 10 each. The last also deals <#a994f7ff>200<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>100%<> magic damage."
       }
     },
     "skill_name": {
@@ -103,6 +143,41 @@
         "skill1": "Book Slam",
         "skill2": "Bookshelf",
         "ult": "Runaway Book Cart"
+      },
+      "original_archmage": {
+        "attack": "Starlight Bolt",
+        "passive": "Arcane Corrosion",
+        "skill1": "Arcane Spheres",
+        "skill2": "Mana Bind",
+        "ult": "Transcendent Sphere"
+      },
+      "original_golem": {
+        "attack": "Stone Fist",
+        "passive": "Living Stone",
+        "skill1": "Earthquake",
+        "skill2": "Grab",
+        "ult": "Rumbling"
+      },
+      "original_xenomophobic": {
+        "attack": "Infected Strike",
+        "passive": "Failing Containment",
+        "skill1": "Get It Off!",
+        "skill2": "Rejection Reflex",
+        "ult": "Host Failure"
+      },
+      "original_biker": {
+        "attack": "Motorcycle Ram",
+        "passive": "Engine Overheat",
+        "skill1": "Full Throttle",
+        "skill2": "Death Drift",
+        "ult": "Gang of Riders"
+      },
+      "original_gravity_mage": {
+        "attack": "Orbit Shard",
+        "passive": "Gravitational Field",
+        "skill1": "Gravity Sphere",
+        "skill2": "Gravity Collapse",
+        "ult": "Black Hole"
       }
     }
   },
@@ -161,6 +236,46 @@
         "skill": "책으로 적 하나를 내려쳐 <#a994f7ff>90<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>80%<>의 마법 피해를 입히고 <#ffce49ff>0.75초<>간 기절시킵니다.",
         "skill2": "<#ffce49ff>4초<> 동안 체력이 <#81edacff>260<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>60%<>인 책장을 소환합니다. 닿은 적 챔피언은 한 번씩 <#ffce49ff>0.6초<>간 속박됩니다. 파괴되면 책이 쏟아져 주변 적에게 <#a994f7ff>70<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>60%<>의 마법 피해를 입힙니다.",
         "ult": "북카트를 직선으로 밀어 보냅니다. 벽이나 적 챔피언과 충돌하면 주변 적에게 <#a994f7ff>125<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>75%<>의 마법 피해를 입힙니다. 직격당한 챔피언은 <#a994f7ff>75<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>45%<>의 추가 마법 피해를 받고 <#ffce49ff>1.25초<>간 기절합니다. 쏟아진 책은 <#ffce49ff>3초<>간 남아 그 위에 있는 적의 이동 속도를 <#ff9370ff>30%<> 감소시킵니다."
+      },
+      "original_archmage": {
+        "name": "아크메이지",
+        "attack": "<i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>100%<>의 마법 피해를 입힙니다.",
+        "passive": "스킬 적중 시 대상의 마법 저항력이 <#ffce49ff>6초<> 동안 <#57def2ff>5%<> 감소합니다. 최대 6중첩(<#57def2ff>30%<>)되며 적중할 때마다 지속 시간이 갱신됩니다.",
+        "skill": "<#ffce49ff>1.5초<> 동안 구체 6발을 연사합니다. 구체마다 <#a994f7ff>30<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>25%<>의 마법 피해를 입힙니다.",
+        "skill2": "적 챔피언 하나에게 <#a994f7ff>70<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>60%<>의 마법 피해를 입히고 <#ffce49ff>1.5초<>간 속박합니다.",
+        "ult": "머리 위의 구체가 <#ffce49ff>3초<> 동안 10발을 연사합니다. 한 발마다 <#a994f7ff>50<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>40%<>의 마법 피해를 입힙니다. 발사 중에도 이동과 스킬 사용이 가능합니다."
+      },
+      "original_golem": {
+        "name": "골렘",
+        "attack": "주먹으로 적을 쳐 <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>100%<>의 물리 피해를 입힙니다.",
+        "passive": "적중 시 방어력이 <#67d1ffff>200<> 이상이면 지진과 대지의 울림이 강화됩니다. <#67d1ffff>500<> 이상이면 대지의 울림이 한 번 더 강화됩니다.",
+        "skill": "양 주먹으로 전방을 내려쳐 <#ff9028ff>60<> + <#67d1ffff>방어력의 70%<>의 물리 피해를 주고 <#ffce49ff>1초<>간 기절시킵니다. 방어력이 <#67d1ffff>200<> 이상이면 기절 대신 <#ffce49ff>1초<>간 공중에 띄웁니다.",
+        "skill2": "팔을 뻗어 처음 붙잡은 적 챔피언을 앞으로 끌어옵니다. 끌어오기에 성공하면 대상 최대 체력의 <#85ee58ff>12%<>만큼 <#ffce49ff>5초<>간 보호막을 얻습니다.",
+        "ult": "도약 후 땅을 내려쳐 주변 적에게 <#ff9028ff>120<> + <#67d1ffff>방어력의 80%<>의 물리 피해를 주고 제자리에서 <#ffce49ff>1초<>간 공중에 띄웁니다. 방어력이 <#67d1ffff>200<> 이상이면 <#ffce49ff>2초<>, <#67d1ffff>500<> 이상이면 <#ffce49ff>3초<>간 띄웁니다."
+      },
+      "original_xenomophobic": {
+        "name": "제노모포빅",
+        "attack": "<i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>100%<>의 물리 피해를 줍니다. 생체량 3부터 세 번째 공격마다 대상에게 <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>45%<>, 주변 적 둘에게 <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>40%<>의 추가 피해를 줍니다.",
+        "passive": "레벨이 오를 때마다, CS 15 달성 시, 첫 처치 관여 시 생체량을 1씩 얻습니다. <#b3ec54ff>3 / 6 / 9<>에서 영구 진화합니다.",
+        "skill": "<#ff9028ff>45<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>60%<>의 피해를 주고 3초 뒤 <#ff9028ff>25<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>40%<>의 피해를 줍니다. 대상이 잃은 체력의 25%를 회복합니다. 미니언과 일반 몬스터는 절반입니다. 생체량 6부터 주변 적 둘에게도 <#ff9028ff>35<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>45%<>의 피해를 줍니다.",
+        "skill2": "먼 적에게 돌진한 뒤 주변에 <#ff9028ff>70<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>75%<>의 피해를 주고 1.5초간 30% 둔화시킵니다. 생체량 9부터 범위가 넓어지고 40% 둔화하며 표식 주변에도 절반의 피해를 줍니다. 중복 피해는 없습니다.",
+        "ult": "주변에 <#ff9028ff>80<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>60%<>의 피해를 주고 6초간 모든 진화 효과와 공격 속도 25%, 이동 속도 15%를 얻습니다. 두 번마다 발톱이 발동하며 진화당 0.5초 늘어납니다."
+      },
+      "original_biker": {
+        "name": "폭주족",
+        "attack": "바이크로 들이받아 <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>80%<>의 물리 피해를 줍니다.",
+        "passive": "매초 과열 +2, 풀 스로틀 +20, 데스 드리프트 +30. 100에서 챔피언에게 기본 공격 적중 시 모두 소모해 <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>120%<>의 물리 피해를 주고 1초 기절시킵니다. 사망 시 초기화됩니다.",
+        "skill": "최대 체력이 가장 낮은 챔피언에게 돌진해 <#ff9028ff>90<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>60%<>의 물리 피해를 주고 1.5초 기절시킵니다. 총 보호막을 최대 체력의 10%까지 채웁니다. 추가분은 소진될 때까지 유지됩니다.",
+        "skill2": "32만큼 드리프트해 경로의 적마다 한 번씩 <#ff9028ff>100<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>70%<>의 물리 피해를 줍니다. 챔피언은 2초간 20% 둔화됩니다.",
+        "ult": "라이더 5명이 별을 그리며 돌진합니다. 챔피언당 최대 2회, 충돌마다 <#ff9028ff>150<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>80%<>의 물리 피해를 줍니다. 첫 충돌 시 밀쳐내고 1.5초간 30% 둔화시킵니다. 불길은 3초간 15% 둔화와 0.5초마다 <#ff9028ff>12<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>5%<>의 마법 피해를 줍니다. 중첩되지 않습니다."
+      },
+      "original_gravity_mage": {
+        "name": "중력술사",
+        "attack": "파편을 날려 <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>100%<>의 마법 피해를 입힙니다.",
+        "passive": "스킬 적중 시 2초간 이동 속도를 20% 감소시킵니다. 재적중 시 지속 시간이 갱신됩니다.",
+        "skill": "구체를 발사하여 처음 맞은 적과 주변 적에게 <#a994f7ff>120<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>100%<>의 마법 피해를 입힙니다.",
+        "skill2": "0.4초 후 범위 내 적에게 <#a994f7ff>80<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>70%<>의 마법 피해를 입히고 1초간 기절시킵니다.",
+        "ult": "3초간 매초 <#a994f7ff>80<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>45%<>의 마법 피해를 입힙니다. 처음 두 번은 적을 중심으로 각각 최대 10만큼 끌어당기고 마지막에는 <#a994f7ff>200<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>100%<>의 마법 피해를 추가로 입힙니다."
       }
     },
     "skill_name": {
@@ -210,6 +325,41 @@
         "skill1": "책 내려치기",
         "skill2": "책장 소환",
         "ult": "폭주하는 북카트"
+      },
+      "original_archmage": {
+        "attack": "별빛 탄환",
+        "passive": "마력 침식",
+        "skill1": "마력 구체",
+        "skill2": "마력 속박",
+        "ult": "초월의 구체"
+      },
+      "original_golem": {
+        "attack": "돌주먹",
+        "passive": "살아 있는 바위",
+        "skill1": "지진",
+        "skill2": "붙잡기",
+        "ult": "대지의 울림"
+      },
+      "original_xenomophobic": {
+        "attack": "감염된 일격",
+        "passive": "봉쇄 붕괴",
+        "skill1": "떼어 내!",
+        "skill2": "거부 반응",
+        "ult": "숙주 붕괴"
+      },
+      "original_biker": {
+        "attack": "바이크 돌진",
+        "passive": "엔진과열",
+        "skill1": "풀 스로틀",
+        "skill2": "데스 드리프트",
+        "ult": "갱 오브 라이더스"
+      },
+      "original_gravity_mage": {
+        "attack": "궤도 파편",
+        "passive": "중력장",
+        "skill1": "중력 구체",
+        "skill2": "중력 붕괴",
+        "ult": "블랙홀"
       }
     }
   },
@@ -268,6 +418,46 @@
         "skill": "敵1体に本を叩きつけ、<#a994f7ff>90<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>80%<>の魔法ダメージを与え、<#ffce49ff>0.75秒<>間スタンさせる。",
         "skill2": "HPが<#81edacff>260<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>60%<>の本棚を<#ffce49ff>4秒<>間召喚する。触れた敵チャンピオンを1体につき1回だけ<#ffce49ff>0.6秒<>間束縛する。破壊されると本がこぼれ、周囲の敵に<#a994f7ff>70<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>60%<>の魔法ダメージを与える。",
         "ult": "カートを直進させる。壁か敵チャンピオンに衝突すると周囲に<#a994f7ff>125<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>75%<>の魔法ダメージ。直撃した敵にはさらに<#a994f7ff>75<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>45%<>の魔法ダメージを与え、<#ffce49ff>1.25秒<>間スタンさせる。散らばった本は<#ffce49ff>3秒<>間残り、上にいる敵の移動速度を<#ff9370ff>30%<>低下させる。"
+      },
+      "original_archmage": {
+        "name": "アークメイジ",
+        "attack": "<i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>100%<>の魔法ダメージを与える。",
+        "passive": "スキルが命中するたびに魔法防御を<#ffce49ff>6秒<>間<#57def2ff>5%<>低下させる。最大6回（<#57def2ff>30%<>）まで重複し、命中ごとに時間を更新する。",
+        "skill": "<#ffce49ff>1.5秒<>間に魔力の球を6発放つ。1発につき<#a994f7ff>30<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>25%<>の魔法ダメージを与える。",
+        "skill2": "敵チャンピオン1体に<#a994f7ff>70<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>60%<>の魔法ダメージを与え、<#ffce49ff>1.5秒<>間移動不能にする。",
+        "ult": "頭上の球が<#ffce49ff>3秒<>間に10発放ち、1発につき<#a994f7ff>50<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>40%<>の魔法ダメージを与える。発射中も移動とスキル使用が可能。"
+      },
+      "original_golem": {
+        "name": "ゴーレム",
+        "attack": "拳で<i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>100%<>の物理ダメージを与える。",
+        "passive": "命中時の物理防御が<#67d1ffff>200<>以上で地震と大地の轟きを強化し、<#67d1ffff>500<>以上で大地の轟きをさらに強化する。",
+        "skill": "前方の敵に<#ff9028ff>60<> + <#67d1ffff>物理防御 70%<>の物理ダメージを与え、<#ffce49ff>1秒<>スタンさせる。物理防御<#67d1ffff>200<>以上なら代わりに<#ffce49ff>1秒<>打ち上げる。",
+        "skill2": "最初に掴んだ敵チャンピオンを正面に引き寄せる。成功すると対象の最大体力の<#85ee58ff>12%<>のシールドを<#ffce49ff>5秒<>獲得する。",
+        "ult": "跳躍し、着地点の周囲に<#ff9028ff>120<> + <#67d1ffff>物理防御 80%<>の物理ダメージを与え、<#ffce49ff>1秒<>打ち上げる。物理防御が<#67d1ffff>200<>以上で<#ffce49ff>2秒<>、<#67d1ffff>500<>以上で<#ffce49ff>3秒<>に延長。"
+      },
+      "original_xenomophobic": {
+        "name": "ゼノモフォビック",
+        "attack": "<i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>100%<>の物理ダメージ。生体量3から3撃ごとに対象に<i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>45%<>、周囲の敵2体に<i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>40%<>を追加。",
+        "passive": "レベル上昇時、CS15達成時、初キルまたはアシスト時に生体量が1増える。<#b3ec54ff>3 / 6 / 9<>で永久進化。",
+        "skill": "<#ff9028ff>45<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>60%<>、3秒後に<#ff9028ff>25<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>40%<>のダメージ。対象の減少HPの25%を回復。兵士と通常モンスターは半分。生体量6から周囲の敵2体にも<#ff9028ff>35<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>45%<>。",
+        "skill2": "遠ければ突進し周囲に<#ff9028ff>70<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>75%<>。1.5秒間30%減速。生体量9で範囲拡大、40%減速。印の周囲にも半分のダメージ。重複なし。",
+        "ult": "周囲に<#ff9028ff>80<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>60%<>。6秒間全進化を獲得し、攻撃速度+25%、移動速度+15%。2撃ごとに爪が発動。進化ごとに0.5秒延長。"
+      },
+      "original_biker": {
+        "name": "暴走族",
+        "attack": "体当たりで<i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>80%<>の物理ダメージ。",
+        "passive": "熱量が毎秒2、フルスロットルで20、デスドリフトで30増加。100でチャンピオンに通常攻撃が命中すると全消費し、<i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>120%<>の物理ダメージと1秒のスタンを与える。死亡時にリセット。",
+        "skill": "最大HPが最も低いチャンピオンに突進し、<#ff9028ff>90<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>60%<>の物理ダメージと1.5秒のスタンを与える。シールド合計を最大HPの10%まで補充。補充分は壊れるまで持続。",
+        "skill2": "32移動し、軌道上の敵に1回ずつ<#ff9028ff>100<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>70%<>の物理ダメージ。チャンピオンを2秒間20%減速。",
+        "ult": "5人で星を描く。衝突で<#ff9028ff>150<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>80%<>の物理ダメージ。各チャンピオンに最大2回。初撃で押し出し、1.5秒間30%減速。炎は3秒間残り、15%減速と0.5秒ごとに<#ff9028ff>12<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>5%<>の魔法ダメージ。重複しない。"
+      },
+      "original_gravity_mage": {
+        "name": "重力術師",
+        "attack": "欠片で<i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>100%<>の魔法ダメージを与える。",
+        "passive": "スキル命中時に2秒間、移動速度を20%低下させる。再命中で時間を更新。",
+        "skill": "重力球が最初に当たった敵と周囲の敵に<#a994f7ff>120<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>100%<>の魔法ダメージを与える。",
+        "skill2": "0.4秒後、範囲内に<#a994f7ff>80<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>70%<>の魔法ダメージを与え、1秒間スタンさせる。",
+        "ult": "3秒間、毎秒<#a994f7ff>80<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>45%<>の魔法ダメージ。最初の2回は各最大10だけ中心に引き寄せ、最後に<#a994f7ff>200<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>100%<>の追加魔法ダメージ。"
       }
     },
     "skill_name": {
@@ -317,6 +507,41 @@
         "skill1": "本の叩きつけ",
         "skill2": "本棚召喚",
         "ult": "暴走ブックカート"
+      },
+      "original_archmage": {
+        "attack": "星光弾",
+        "passive": "魔力侵食",
+        "skill1": "魔力の球",
+        "skill2": "魔力の束縛",
+        "ult": "超越の球"
+      },
+      "original_golem": {
+        "attack": "石の拳",
+        "passive": "生きた岩",
+        "skill1": "地震",
+        "skill2": "掴み寄せ",
+        "ult": "大地の轟き"
+      },
+      "original_xenomophobic": {
+        "attack": "感染の一撃",
+        "passive": "封鎖崩壊",
+        "skill1": "離れろ！",
+        "skill2": "拒絶反応",
+        "ult": "宿主崩壊"
+      },
+      "original_biker": {
+        "attack": "バイク突進",
+        "passive": "エンジン過熱",
+        "skill1": "フルスロットル",
+        "skill2": "デスドリフト",
+        "ult": "ライダーギャング"
+      },
+      "original_gravity_mage": {
+        "attack": "軌道の欠片",
+        "passive": "重力場",
+        "skill1": "重力球",
+        "skill2": "重力崩壊",
+        "ult": "ブラックホール"
       }
     }
   },
@@ -375,6 +600,46 @@
         "skill": "用书猛击一名敌人，造成<#a994f7ff>90<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>80%<>魔法伤害并使其眩晕<#ffce49ff>0.75秒<>。",
         "skill2": "召唤生命值为<#81edacff>260<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>60%<>的书架，持续<#ffce49ff>4秒<>。每名敌方英雄首次接触时被禁锢<#ffce49ff>0.6秒<>。书架被摧毁时，书本散落，对周围敌人造成<#a994f7ff>70<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>60%<>魔法伤害。",
         "ult": "推出直线行驶的书车。撞到墙壁或敌方英雄时，对周围敌人造成<#a994f7ff>125<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>75%<>魔法伤害。被直接撞中的英雄额外受到<#a994f7ff>75<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>45%<>魔法伤害并眩晕<#ffce49ff>1.25秒<>。散落的书本持续<#ffce49ff>3秒<>，使站在上面的敌人减速<#ff9370ff>30%<>。"
+      },
+      "original_archmage": {
+        "name": "大法师",
+        "attack": "造成<i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>100%<>魔法伤害。",
+        "passive": "技能每次命中降低目标<#57def2ff>5%<>魔法抗性，持续<#ffce49ff>6秒<>。最多叠加6层（<#57def2ff>30%<>），每次命中刷新持续时间。",
+        "skill": "在<#ffce49ff>1.5秒<>内连射6颗法球，每颗造成<#a994f7ff>30<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>25%<>魔法伤害。",
+        "skill2": "对一名敌方英雄造成<#a994f7ff>70<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>60%<>魔法伤害并禁锢<#ffce49ff>1.5秒<>。",
+        "ult": "在头顶召唤法球，在<#ffce49ff>3秒<>内连射10发，每发造成<#a994f7ff>50<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>40%<>魔法伤害。期间仍可移动和施放技能。"
+      },
+      "original_golem": {
+        "name": "岩石魔像",
+        "attack": "挥拳造成<i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>100%<>物理伤害。",
+        "passive": "命中时护甲达到<#67d1ffff>200<>可强化地震与大地轰鸣，达到<#67d1ffff>500<>可再次强化大地轰鸣。",
+        "skill": "砸向前方，造成<#ff9028ff>60<> + <#67d1ffff>护甲 70%<>物理伤害并眩晕<#ffce49ff>1秒<>。护甲达到<#67d1ffff>200<>时改为击飞<#ffce49ff>1秒<>。",
+        "skill2": "将抓到的首名敌方英雄拉至身前。成功后获得相当于其最大生命值<#85ee58ff>12%<>的护盾，持续<#ffce49ff>5秒<>。",
+        "ult": "跃起并猛击地面，对周围敌人造成<#ff9028ff>120<> + <#67d1ffff>护甲 80%<>物理伤害并原地击飞<#ffce49ff>1秒<>。护甲达到<#67d1ffff>200<>时击飞<#ffce49ff>2秒<>，达到<#67d1ffff>500<>时击飞<#ffce49ff>3秒<>。"
+      },
+      "original_xenomophobic": {
+        "name": "异惧者",
+        "attack": "造成<i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>100%<>物理伤害。生物量达到3后，每第3击对目标额外造成<i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>45%<>，对附近两名敌人造成<i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>40%<>。",
+        "passive": "每次升级、补刀达到15及首次参与击杀各获得1点生物量。达到<#b3ec54ff>3 / 6 / 9<>时永久进化。",
+        "skill": "造成<#ff9028ff>45<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>60%<>伤害，3秒后再造成<#ff9028ff>25<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>40%<>。回复目标实际损失生命值的25%，对小兵和普通野怪减半。生物量达到6时，撕咬另外两名敌人，造成<#ff9028ff>35<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>45%<>。",
+        "skill2": "距离较远时突进，对附近敌人造成<#ff9028ff>70<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>75%<>并减速30%，持续1.5秒。生物量达到9后扩大范围，减速提升至40%，并对印记附近造成一半伤害，不重复命中。",
+        "ult": "对周围造成<#ff9028ff>80<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>60%<>，获得全部进化，攻速提升25%，移速提升15%，每第2击触发利爪。持续6秒，每次进化延长0.5秒。"
+      },
+      "original_biker": {
+        "name": "暴走族",
+        "attack": "撞击造成<i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>80%<>物理伤害。",
+        "passive": "热量每秒+2，全速油门+20，死亡漂移+30。达到100后下次普攻击中英雄时消耗全部热量，造成<i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>120%<>物理伤害并眩晕1秒。死亡时清零。",
+        "skill": "冲向最大生命值最低的英雄，造成<#ff9028ff>90<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>60%<>物理伤害并眩晕1.5秒。将护盾总量补至自身最大生命值的10%，新增护盾持续至耗尽。",
+        "skill2": "漂移32距离，对沿途每个敌人造成一次<#ff9028ff>100<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>70%<>物理伤害。英雄减速20%，持续2秒。",
+        "ult": "五骑冲出五角星。每次碰撞造成<#ff9028ff>150<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>80%<>物理伤害，每名英雄最多两次。首次击退并减速30%，持续1.5秒。火焰持续3秒，使敌人减速15%，每0.5秒造成<#ff9028ff>12<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>5%<>魔法伤害，不叠加。"
+      },
+      "original_gravity_mage": {
+        "name": "重力法师",
+        "attack": "发射碎片，造成<i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>100%<>魔法伤害。",
+        "passive": "技能命中使敌人减速20%，持续2秒。再次命中刷新持续时间。",
+        "skill": "对重力球命中的首个敌人及其周围敌人造成<#a994f7ff>120<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>100%<>魔法伤害。",
+        "skill2": "0.4秒后，对范围内敌人造成<#a994f7ff>80<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>70%<>魔法伤害并眩晕1秒。",
+        "ult": "持续3秒，每秒造成<#a994f7ff>80<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>45%<>魔法伤害。前两次各将敌人向中心拉近最多10，最后一次额外造成<#a994f7ff>200<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>100%<>魔法伤害。"
       }
     },
     "skill_name": {
@@ -424,6 +689,41 @@
         "skill1": "重书猛击",
         "skill2": "召唤书架",
         "ult": "失控的书车"
+      },
+      "original_archmage": {
+        "attack": "星光之矢",
+        "passive": "魔力侵蚀",
+        "skill1": "魔力法球",
+        "skill2": "魔力束缚",
+        "ult": "超凡法球"
+      },
+      "original_golem": {
+        "attack": "石拳",
+        "passive": "活岩",
+        "skill1": "地震",
+        "skill2": "抓取",
+        "ult": "大地轰鸣"
+      },
+      "original_xenomophobic": {
+        "attack": "感染打击",
+        "passive": "封锁崩溃",
+        "skill1": "快甩掉它！",
+        "skill2": "排异反应",
+        "ult": "宿主崩溃"
+      },
+      "original_biker": {
+        "attack": "机车撞击",
+        "passive": "引擎过热",
+        "skill1": "全速油门",
+        "skill2": "死亡漂移",
+        "ult": "骑手帮"
+      },
+      "original_gravity_mage": {
+        "attack": "轨道碎片",
+        "passive": "重力场",
+        "skill1": "重力球",
+        "skill2": "重力崩塌",
+        "ult": "黑洞"
       }
     }
   },
@@ -482,6 +782,46 @@
         "skill": "用書猛擊一名敵人，造成<#a994f7ff>90<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>80%<>魔法傷害並使其暈眩<#ffce49ff>0.75秒<>。",
         "skill2": "召喚生命值為<#81edacff>260<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>60%<>的書架，持續<#ffce49ff>4秒<>。每名敵方英雄首次碰觸時會被束縛<#ffce49ff>0.6秒<>。書架遭摧毀時，散落的書本對周圍敵人造成<#a994f7ff>70<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>60%<>魔法傷害。",
         "ult": "推出直線行駛的書車。撞上牆壁或敵方英雄時，對周圍敵人造成<#a994f7ff>125<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>75%<>魔法傷害。被直接撞中的英雄額外受到<#a994f7ff>75<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>45%<>魔法傷害並暈眩<#ffce49ff>1.25秒<>。散落的書本持續<#ffce49ff>3秒<>，使站在上面的敵人緩速<#ff9370ff>30%<>。"
+      },
+      "original_archmage": {
+        "name": "大法師",
+        "attack": "造成<i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>100%<>魔法傷害。",
+        "passive": "技能每次命中降低目標<#57def2ff>5%<>魔法防禦，持續<#ffce49ff>6秒<>。最多疊加6層（<#57def2ff>30%<>），每次命中重置持續時間。",
+        "skill": "在<#ffce49ff>1.5秒<>內連射6顆法球，每顆造成<#a994f7ff>30<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>25%<>魔法傷害。",
+        "skill2": "對一名敵方英雄造成<#a994f7ff>70<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>60%<>魔法傷害，並定身<#ffce49ff>1.5秒<>。",
+        "ult": "在頭頂召喚法球，在<#ffce49ff>3秒<>內連射10發，每發造成<#a994f7ff>50<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>40%<>魔法傷害。期間仍可移動和施放技能。"
+      },
+      "original_golem": {
+        "name": "岩石魔像",
+        "attack": "揮拳造成<i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>100%<>物理傷害。",
+        "passive": "命中時物理防禦達到<#67d1ffff>200<>可強化地震與大地轟鳴，達到<#67d1ffff>500<>可再次強化大地轟鳴。",
+        "skill": "重擊前方，造成<#ff9028ff>60<> + <#67d1ffff>物理防禦 70%<>物理傷害並暈眩<#ffce49ff>1秒<>。物理防禦達到<#67d1ffff>200<>時改為擊飛<#ffce49ff>1秒<>。",
+        "skill2": "將抓到的首名敵方英雄拉至身前。成功後獲得相當於其最大生命值<#85ee58ff>12%<>的護盾，持續<#ffce49ff>5秒<>。",
+        "ult": "躍起並重擊地面，對周圍敵人造成<#ff9028ff>120<> + <#67d1ffff>物理防禦 80%<>物理傷害並原地擊飛<#ffce49ff>1秒<>。物理防禦達到<#67d1ffff>200<>時擊飛<#ffce49ff>2秒<>，達到<#67d1ffff>500<>時擊飛<#ffce49ff>3秒<>。"
+      },
+      "original_xenomophobic": {
+        "name": "異懼者",
+        "attack": "造成<i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>100%<>物理傷害。生物量達3後，每第3擊對目標額外造成<i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>45%<>，對附近兩名敵人造成<i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>40%<>。",
+        "passive": "每次升級、尾兵達15及首次參與擊殺各獲得1點生物量。達到<#b3ec54ff>3 / 6 / 9<>時永久進化。",
+        "skill": "造成<#ff9028ff>45<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>60%<>傷害，3秒後再造成<#ff9028ff>25<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>40%<>。回復目標實際損失生命值的25%，對小兵和一般野怪減半。生物量達6後，撕咬另外兩名敵人，造成<#ff9028ff>35<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>45%<>。",
+        "skill2": "距離較遠時突進，對附近敵人造成<#ff9028ff>70<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>75%<>並緩速30%，持續1.5秒。生物量達9後擴大範圍，緩速提升至40%，並對印記附近造成一半傷害，不重複命中。",
+        "ult": "對周圍造成<#ff9028ff>80<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>60%<>，獲得全部進化，攻速提升25%，跑速提升15%，每第2擊觸發利爪。持續6秒，每次進化延長0.5秒。"
+      },
+      "original_biker": {
+        "name": "暴走族",
+        "attack": "衝撞造成<i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>80%<>物理傷害。",
+        "passive": "熱量每秒+2，油門全開+20，死亡甩尾+30。達到100後下次普攻命中英雄時消耗全部熱量，造成<i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>120%<>物理傷害並暈眩1秒。死亡時歸零。",
+        "skill": "衝向最大生命值最低的英雄，造成<#ff9028ff>90<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>60%<>物理傷害並暈眩1.5秒。將護盾總量補至自身最大生命值的10%，新增護盾持續至耗盡。",
+        "skill2": "甩尾移動32，對沿途每個敵人造成一次<#ff9028ff>100<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>70%<>物理傷害。英雄緩速20%，持續2秒。",
+        "ult": "五騎衝出五角星。每次碰撞造成<#ff9028ff>150<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>80%<>物理傷害，每名英雄最多兩次。首次擊退並緩速30%，持續1.5秒。火焰持續3秒，緩速15%，每0.5秒造成<#ff9028ff>12<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>5%<>魔法傷害，不疊加。"
+      },
+      "original_gravity_mage": {
+        "name": "重力法師",
+        "attack": "發射碎片，造成<i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>100%<>魔法傷害。",
+        "passive": "技能命中使敵人緩速20%，持續2秒。再次命中刷新持續時間。",
+        "skill": "對重力球命中的首個敵人及其周圍敵人造成<#a994f7ff>120<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>100%<>魔法傷害。",
+        "skill2": "0.4秒後，對範圍內敵人造成<#a994f7ff>80<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>70%<>魔法傷害並暈眩1秒。",
+        "ult": "持續3秒，每秒造成<#a994f7ff>80<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>45%<>魔法傷害。前兩次各將敵人向中心拉近最多10，最後一次額外造成<#a994f7ff>200<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>100%<>魔法傷害。"
       }
     },
     "skill_name": {
@@ -531,6 +871,41 @@
         "skill1": "重書猛擊",
         "skill2": "召喚書架",
         "ult": "失控的書車"
+      },
+      "original_archmage": {
+        "attack": "星光之矢",
+        "passive": "魔力侵蝕",
+        "skill1": "魔力法球",
+        "skill2": "魔力束縛",
+        "ult": "超凡法球"
+      },
+      "original_golem": {
+        "attack": "石拳",
+        "passive": "活岩",
+        "skill1": "地震",
+        "skill2": "抓取",
+        "ult": "大地轟鳴"
+      },
+      "original_xenomophobic": {
+        "attack": "感染打擊",
+        "passive": "封鎖崩潰",
+        "skill1": "快甩掉牠！",
+        "skill2": "排斥反應",
+        "ult": "宿主崩潰"
+      },
+      "original_biker": {
+        "attack": "機車衝撞",
+        "passive": "引擎過熱",
+        "skill1": "油門全開",
+        "skill2": "死亡甩尾",
+        "ult": "騎士幫"
+      },
+      "original_gravity_mage": {
+        "attack": "軌道碎片",
+        "passive": "重力場",
+        "skill1": "重力球",
+        "skill2": "重力崩塌",
+        "ult": "黑洞"
       }
     }
   },
@@ -589,6 +964,46 @@
         "skill": "Frappe un ennemi avec un livre, lui inflige <#a994f7ff>90<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>80%<> dégâts magiques et l’étourdit pendant <#ffce49ff>0,75 s<>.",
         "skill2": "Invoque une étagère de <#81edacff>260<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>60%<> PV pendant <#ffce49ff>4 s<>. Chaque champion ennemi est enraciné <#ffce49ff>0,6 s<> au premier contact. Si elle est détruite, les livres infligent <#a994f7ff>70<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>60%<> dégâts magiques aux ennemis proches.",
         "ult": "Le chariot file tout droit. Au choc contre un mur ou un champion ennemi, il inflige <#a994f7ff>125<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>75%<> dégâts magiques autour de lui. Le champion percuté subit <#a994f7ff>75<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>45%<> dégâts magiques de plus et un étourdissement de <#ffce49ff>1,25 s<>. Les livres restent <#ffce49ff>3 s<> au sol et ralentissent de <#ff9370ff>30%<> les ennemis dessus."
+      },
+      "original_archmage": {
+        "name": "Archimage",
+        "attack": "Inflige <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>100%<> dégâts magiques.",
+        "passive": "Chaque impact de compétence réduit la résistance magique de <#57def2ff>5%<> pendant <#ffce49ff>6 s<>. Cumulable 6 fois (<#57def2ff>30%<>). Chaque impact renouvelle la durée.",
+        "skill": "Lance 6 sphères en <#ffce49ff>1,5 s<>. Chacune inflige <#a994f7ff>30<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>25%<> dégâts magiques.",
+        "skill2": "Inflige <#a994f7ff>70<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>60%<> dégâts magiques à un champion ennemi et l’immobilise pendant <#ffce49ff>1,5 s<>.",
+        "ult": "Un orbe au-dessus de vous tire 10 fois en <#ffce49ff>3 s<>. Chaque tir inflige <#a994f7ff>50<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>40%<> dégâts magiques. Vous pouvez vous déplacer et lancer des sorts."
+      },
+      "original_golem": {
+        "name": "Golem",
+        "attack": "Inflige <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>100%<> de dégâts physiques.",
+        "passive": "À l’impact, <#67d1ffff>200<> d’armure renforce Séisme et Grondement. À <#67d1ffff>500<>, Grondement se renforce encore.",
+        "skill": "Frappe devant lui, inflige <#ff9028ff>60<> + <#67d1ffff>70% armure<> de dégâts physiques et étourdit pendant <#ffce49ff>1 s<>. Dès <#67d1ffff>200<> d’armure, projette en l’air pendant <#ffce49ff>1 s<> à la place.",
+        "skill2": "Attire le premier champion ennemi saisi. En cas de réussite, gagne un bouclier de <#85ee58ff>12%<> des PV max de la cible pendant <#ffce49ff>5 s<>.",
+        "ult": "Bondit et inflige <#ff9028ff>120<> + <#67d1ffff>80% armure<> de dégâts physiques autour de lui à l’atterrissage. Projette en l’air pendant <#ffce49ff>1 s<>, <#ffce49ff>2 s<> dès <#67d1ffff>200<> d’armure et <#ffce49ff>3 s<> dès <#67d1ffff>500<>."
+      },
+      "original_xenomophobic": {
+        "name": "Xenomophobic",
+        "attack": "Inflige <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>100%<> de dégâts physiques. À 3 de biomasse, chaque 3e coup ajoute <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>45%<> et inflige <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>40%<> à deux ennemis proches.",
+        "passive": "+1 de biomasse par niveau gagné, à 15 sbires ou monstres tués et à la première élimination ou assistance. Évolue à <#b3ec54ff>3 / 6 / 9<>.",
+        "skill": "Inflige <#ff9028ff>45<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>60%<> puis <#ff9028ff>25<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>40%<> après 3 s. Récupère 25 % des PV perdus par la cible, moitié sur sbires et monstres ordinaires. À 6, mord deux autres ennemis pour <#ff9028ff>35<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>45%<>.",
+        "skill2": "Bond si besoin, inflige <#ff9028ff>70<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>75%<> et ralentit de 30 % pendant 1,5 s. À 9, zone élargie et ralentissement de 40 %. Demi-dégâts autour de la marque, sans cumul.",
+        "ult": "Inflige <#ff9028ff>80<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>60%<> autour de soi. Toutes les évolutions, +25 % de vitesse d’attaque, +15 % de vitesse et griffes tous les 2 coups pendant 6 s + 0,5 s par évolution."
+      },
+      "original_biker": {
+        "name": "Motard",
+        "attack": "Percute et inflige <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>80%<> dégâts physiques.",
+        "passive": "Chaleur +2/s, +20 avec Plein gaz, +30 avec Dérapage. À 100, la prochaine attaque de base qui touche un champion consomme tout, inflige <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>120%<> et étourdit 1 s. Retour à zéro à la mort.",
+        "skill": "Fonce sur le champion aux PV max les plus bas. Inflige <#ff9028ff>90<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>60%<> dégâts physiques et étourdit 1,5 s. Complète le bouclier total à 10 % des PV max. Le gain dure jusqu’à épuisement.",
+        "skill2": "Dérape sur 32 unités. Chaque ennemi subit <#ff9028ff>100<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>70%<> dégâts physiques une fois. Ralentit les champions de 20 % pendant 2 s.",
+        "ult": "Cinq motards tracent une étoile. <#ff9028ff>150<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>80%<> dégâts physiques par choc, deux par champion au plus. Le premier repousse et ralentit de 30 % pendant 1,5 s. Feu 3 s, ralentissement de 15 % et <#ff9028ff>12<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>5%<> dégâts magiques toutes les 0,5 s, sans cumul."
+      },
+      "original_gravity_mage": {
+        "name": "Mage gravitationnelle",
+        "attack": "Lance un éclat qui inflige <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>100%<> dégâts magiques.",
+        "passive": "Chaque compétence qui touche ralentit de 20 % pendant 2 s et réinitialise la durée.",
+        "skill": "La première cible touchée et les ennemis proches subissent <#a994f7ff>120<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>100%<> dégâts magiques.",
+        "skill2": "Après 0,4 s, inflige <#a994f7ff>80<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>70%<> dégâts magiques dans la zone et étourdit pendant 1 s.",
+        "ult": "Inflige <#a994f7ff>80<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>45%<> dégâts magiques par seconde pendant 3 s. Les deux premières pulsations attirent les ennemis de 10 unités au plus chacune. La dernière ajoute <#a994f7ff>200<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>100%<> dégâts magiques."
       }
     },
     "skill_name": {
@@ -638,6 +1053,41 @@
         "skill1": "Coup de grimoire",
         "skill2": "Étagère",
         "ult": "Chariot fou"
+      },
+      "original_archmage": {
+        "attack": "Trait stellaire",
+        "passive": "Corrosion arcanique",
+        "skill1": "Sphères arcaniques",
+        "skill2": "Entrave de mana",
+        "ult": "Sphère transcendante"
+      },
+      "original_golem": {
+        "attack": "Poing de pierre",
+        "passive": "Pierre vivante",
+        "skill1": "Séisme",
+        "skill2": "Saisie",
+        "ult": "Grondement"
+      },
+      "original_xenomophobic": {
+        "attack": "Frappe infectée",
+        "passive": "Brèche",
+        "skill1": "Enlève-moi ça !",
+        "skill2": "Réflexe de rejet",
+        "ult": "Rupture de l’hôte"
+      },
+      "original_biker": {
+        "attack": "Coup de moto",
+        "passive": "Surchauffe",
+        "skill1": "Plein gaz",
+        "skill2": "Dérapage mortel",
+        "ult": "Bande de motards"
+      },
+      "original_gravity_mage": {
+        "attack": "Éclat orbital",
+        "passive": "Champ gravitationnel",
+        "skill1": "Sphère de gravité",
+        "skill2": "Effondrement",
+        "ult": "Trou noir"
       }
     }
   },
@@ -696,6 +1146,46 @@
         "skill": "Бьёт врага книгой, нанося <#a994f7ff>90<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>80%<> магического урона и оглушая на <#ffce49ff>0,75 с<>.",
         "skill2": "Призывает шкаф с <#81edacff>260<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>60%<> ОЗ на <#ffce49ff>4 с<>. При первом касании каждый вражеский чемпион обездвиживается на <#ffce49ff>0,6 с<>. Если шкаф разрушен, книги наносят врагам рядом <#a994f7ff>70<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>60%<> магического урона.",
         "ult": "Тележка едет прямо. При ударе о стену или вражеского чемпиона наносит <#a994f7ff>125<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>75%<> магического урона вокруг. Сбитый чемпион получает ещё <#a994f7ff>75<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>45%<> магического урона и оглушение на <#ffce49ff>1,25 с<>. Книги лежат <#ffce49ff>3 с<> и замедляют стоящих на них врагов на <#ff9370ff>30%<>."
+      },
+      "original_archmage": {
+        "name": "Архимаг",
+        "attack": "Наносит <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>100%<> магического урона.",
+        "passive": "Каждое попадание умением снижает сопротивление магии на <#57def2ff>5%<> на <#ffce49ff>6 с<> и обновляет время действия. До 6 зарядов (<#57def2ff>30%<>).",
+        "skill": "Выпускает 6 сфер за <#ffce49ff>1,5 с<>. Каждая наносит <#a994f7ff>30<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>25%<> магического урона.",
+        "skill2": "Наносит вражескому герою <#a994f7ff>70<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>60%<> магического урона и обездвиживает на <#ffce49ff>1,5 с<>.",
+        "ult": "Сфера над головой делает 10 выстрелов за <#ffce49ff>3 с<>. Каждый наносит <#a994f7ff>50<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>40%<> магического урона. Можно двигаться и применять умения."
+      },
+      "original_golem": {
+        "name": "Голем",
+        "attack": "Наносит <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>100%<> физического урона.",
+        "passive": "При <#67d1ffff>200<> брони в момент удара усиливаются Землетрясение и Грохот. При <#67d1ffff>500<> Грохот усиливается ещё раз.",
+        "skill": "Бьёт перед собой, наносит <#ff9028ff>60<> + <#67d1ffff>70% брони<> физического урона и оглушает на <#ffce49ff>1 с<>. При <#67d1ffff>200<> брони вместо этого подбрасывает на <#ffce49ff>1 с<>.",
+        "skill2": "Притягивает первого схваченного вражеского чемпиона. При успехе получает щит на <#85ee58ff>12%<> от максимального здоровья цели на <#ffce49ff>5 с<>.",
+        "ult": "Прыгает и наносит <#ff9028ff>120<> + <#67d1ffff>80% брони<> физического урона вокруг точки приземления. Подбрасывает врагов на <#ffce49ff>1 с<>, при <#67d1ffff>200<> брони на <#ffce49ff>2 с<>, при <#67d1ffff>500<> на <#ffce49ff>3 с<>."
+      },
+      "original_xenomophobic": {
+        "name": "Ксеномофобик",
+        "attack": "Наносит <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>100%<> физического урона. При 3 ед. биомассы каждый 3-й удар добавляет <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>45%<> по цели и наносит <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>40%<> двум врагам рядом.",
+        "passive": "+1 биомассы за уровень, за 15 миньонов и монстров в сумме и за первое убийство или помощь. Необратимая эволюция при <#b3ec54ff>3 / 6 / 9<>.",
+        "skill": "Наносит <#ff9028ff>45<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>60%<> и ещё <#ff9028ff>25<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>40%<> через 3 с. Лечит на 25% потери ОЗ цели, вдвое меньше от миньонов и обычных монстров. При 6 ед. укус наносит <#ff9028ff>35<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>45%<> ещё двоим.",
+        "skill2": "Рывок к далёкой цели. Наносит <#ff9028ff>70<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>75%<> вокруг и замедляет на 30% на 1,5 с. При 9 ед. радиус больше, замедление 40%. Вокруг метки половина урона без повтора.",
+        "ult": "Наносит <#ff9028ff>80<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>60%<> вокруг. Все мутации, +25% скорости атаки, +15% скорости бега, когти каждый 2-й удар. Длится 6 с + 0,5 с за мутацию."
+      },
+      "original_biker": {
+        "name": "Байкер",
+        "attack": "Таран наносит <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>80%<> физ. урона.",
+        "passive": "Нагрев +2/с, +20 за газ, +30 за занос. При 100 первая попавшая по чемпиону автоатака тратит весь нагрев, наносит <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>120%<> и оглушает на 1 с. Смерть сбрасывает нагрев.",
+        "skill": "Таран чемпиона с наименьшим макс. ОЗ. Наносит <#ff9028ff>90<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>60%<> физ. урона и оглушает на 1,5 с. Доводит суммарный щит до 10% макс. ОЗ. Добавка действует до разрушения.",
+        "skill2": "Занос на 32 ед. Наносит каждому врагу <#ff9028ff>100<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>70%<> физ. урона один раз. Замедляет чемпионов на 20% на 2 с.",
+        "ult": "Пять байкеров чертят звезду. Удар наносит <#ff9028ff>150<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>80%<> физ. урона, до двух на чемпиона. Первый отталкивает и замедляет на 30% на 1,5 с. Огонь на 3 с замедляет на 15% и наносит <#ff9028ff>12<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>5%<> маг. урона каждые 0,5 с без суммирования."
+      },
+      "original_gravity_mage": {
+        "name": "Маг гравитации",
+        "attack": "Осколок наносит <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>100%<> маг. урона.",
+        "passive": "Умения замедляют врагов на 20% на 2 с. Повторное попадание обновляет время.",
+        "skill": "Сфера наносит <#a994f7ff>120<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>100%<> маг. урона первой цели и врагам рядом.",
+        "skill2": "Через 0,4 с наносит <#a994f7ff>80<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>70%<> маг. урона в области и оглушает на 1 с.",
+        "ult": "Наносит <#a994f7ff>80<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>45%<> маг. урона каждую секунду в течение 3 с. Первые два импульса притягивают врагов к центру на расстояние до 10 ед. каждый. Последний наносит ещё <#a994f7ff>200<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>100%<> маг. урона."
       }
     },
     "skill_name": {
@@ -745,6 +1235,41 @@
         "skill1": "Удар томом",
         "skill2": "Книжный шкаф",
         "ult": "Неуправляемая тележка"
+      },
+      "original_archmage": {
+        "attack": "Звёздный заряд",
+        "passive": "Магическая эрозия",
+        "skill1": "Чародейские сферы",
+        "skill2": "Оковы маны",
+        "ult": "Высшая сфера"
+      },
+      "original_golem": {
+        "attack": "Каменный кулак",
+        "passive": "Живой камень",
+        "skill1": "Землетрясение",
+        "skill2": "Захват",
+        "ult": "Грохот"
+      },
+      "original_xenomophobic": {
+        "attack": "Заражённый удар",
+        "passive": "Прорыв",
+        "skill1": "Сними его!",
+        "skill2": "Отторжение",
+        "ult": "Срыв носителя"
+      },
+      "original_biker": {
+        "attack": "Таран",
+        "passive": "Перегрев",
+        "skill1": "Полный газ",
+        "skill2": "Смертельный занос",
+        "ult": "Мотобанда"
+      },
+      "original_gravity_mage": {
+        "attack": "Осколок",
+        "passive": "Поле тяготения",
+        "skill1": "Сфера тяготения",
+        "skill2": "Коллапс",
+        "ult": "Чёрная дыра"
       }
     }
   },
@@ -803,6 +1328,46 @@
         "skill": "Nện sách vào một kẻ địch, gây <#a994f7ff>90<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>80%<> sát thương phép và làm choáng trong <#ffce49ff>0,75 giây<>.",
         "skill2": "Triệu hồi kệ sách có <#81edacff>260<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>60%<> Máu trong <#ffce49ff>4 giây<>. Mỗi tướng địch bị trói chân <#ffce49ff>0,6 giây<> khi chạm lần đầu. Khi kệ bị phá hủy, sách rơi ra gây <#a994f7ff>70<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>60%<> sát thương phép lên kẻ địch gần đó.",
         "ult": "Đẩy xe đi thẳng. Khi va vào tường hoặc tướng địch, xe gây <#a994f7ff>125<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>75%<> sát thương phép xung quanh. Tướng bị đâm trực tiếp chịu thêm <#a994f7ff>75<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>45%<> sát thương phép và bị choáng <#ffce49ff>1,25 giây<>. Sách nằm trên đất <#ffce49ff>3 giây<>, làm chậm <#ff9370ff>30%<> kẻ địch đứng trên đó."
+      },
+      "original_archmage": {
+        "name": "Đại Pháp Sư",
+        "attack": "Gây <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>100%<> sát thương phép.",
+        "passive": "Mỗi lần kỹ năng trúng đích giảm <#57def2ff>5%<> kháng phép trong <#ffce49ff>6 giây<> và làm mới thời gian hiệu lực. Cộng dồn tối đa 6 lần (<#57def2ff>30%<>).",
+        "skill": "Bắn 6 quả cầu trong <#ffce49ff>1,5 giây<>. Mỗi quả gây <#a994f7ff>30<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>25%<> sát thương phép.",
+        "skill2": "Gây <#a994f7ff>70<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>60%<> sát thương phép lên một tướng địch và trói chân trong <#ffce49ff>1,5 giây<>.",
+        "ult": "Quả cầu trên đầu bắn 10 phát trong <#ffce49ff>3 giây<>, mỗi phát gây <#a994f7ff>50<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>40%<> sát thương phép. Vẫn có thể di chuyển và dùng kỹ năng khi cầu đang bắn."
+      },
+      "original_golem": {
+        "name": "Golem",
+        "attack": "Đấm gây <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>100%<> sát thương vật lý.",
+        "passive": "Giáp khi trúng đích đạt <#67d1ffff>200<> cường hóa Địa chấn và Đất gầm. Mốc <#67d1ffff>500<> cường hóa Đất gầm lần nữa.",
+        "skill": "Đập đất phía trước gây <#ff9028ff>60<> + <#67d1ffff>70% Giáp<> sát thương vật lý và choáng <#ffce49ff>1 giây<>. Từ <#67d1ffff>200<> Giáp, thay bằng hất tung <#ffce49ff>1 giây<>.",
+        "skill2": "Kéo tướng địch đầu tiên bắt được về trước mặt. Kéo thành công nhận lá chắn bằng <#85ee58ff>12%<> máu tối đa của mục tiêu trong <#ffce49ff>5 giây<>.",
+        "ult": "Nhảy lên, nện đất gây <#ff9028ff>120<> + <#67d1ffff>80% Giáp<> sát thương vật lý xung quanh và hất tung <#ffce49ff>1 giây<>. Tăng lên <#ffce49ff>2 giây<> từ <#67d1ffff>200<> Giáp và <#ffce49ff>3 giây<> từ <#67d1ffff>500<> Giáp."
+      },
+      "original_xenomophobic": {
+        "name": "Xenomophobic",
+        "attack": "Gây <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>100%<> sát thương vật lý. Từ 3 sinh khối, mỗi đòn thứ 3 gây thêm <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>45%<> lên mục tiêu và <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>40%<> lên hai kẻ địch gần đó.",
+        "passive": "Nhận 1 sinh khối mỗi lần lên cấp, khi đạt 15 CS và lần đầu tham gia hạ gục. Tiến hóa vĩnh viễn ở <#b3ec54ff>3 / 6 / 9<>.",
+        "skill": "Gây <#ff9028ff>45<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>60%<>, sau 3 giây gây thêm <#ff9028ff>25<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>40%<>. Hồi 25% máu mục tiêu mất, giảm nửa với lính và quái thường. Từ 6 sinh khối cắn thêm hai kẻ địch gây <#ff9028ff>35<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>45%<>.",
+        "skill2": "Lướt nếu ở xa, gây <#ff9028ff>70<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>75%<> xung quanh và làm chậm 30% trong 1,5 giây. Ở mốc 9, tăng bán kính, làm chậm 40%. Quanh dấu ấn chịu nửa sát thương, không trúng hai lần.",
+        "ult": "Gây <#ff9028ff>80<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>60%<> xung quanh. Có mọi tiến hóa, tăng 25% tốc đánh, 15% tốc chạy và dùng vuốt mỗi đòn thứ 2. Kéo dài 6 giây, thêm 0,5 giây mỗi lần tiến hóa."
+      },
+      "original_biker": {
+        "name": "Tay đua",
+        "attack": "Đâm xe gây <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>80%<> sát thương vật lý.",
+        "passive": "Nhiệt +2 mỗi giây, +20 khi Hết ga, +30 khi Rê bánh. Đủ 100, đòn đánh thường kế tiếp trúng tướng tiêu hết nhiệt, gây <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>120%<> và làm choáng 1 giây. Mất hết nhiệt khi chết.",
+        "skill": "Lao vào tướng có máu tối đa thấp nhất, gây <#ff9028ff>90<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>60%<> sát thương vật lý và làm choáng 1,5 giây. Bù tổng lá chắn tới 10% máu tối đa. Phần thêm tồn tại đến khi vỡ.",
+        "skill2": "Trượt 32 đơn vị, gây <#ff9028ff>100<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>70%<> sát thương vật lý một lần lên mỗi kẻ địch. Làm chậm tướng 20% trong 2 giây.",
+        "ult": "Năm tay đua vẽ hình sao. Mỗi va chạm gây <#ff9028ff>150<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>80%<> sát thương vật lý, tối đa hai lần mỗi tướng. Lần đầu đẩy lùi và làm chậm 30% trong 1,5 giây. Lửa tồn tại 3 giây, làm chậm 15% và gây <#ff9028ff>12<> + <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>5%<> sát thương phép mỗi 0,5 giây, không cộng dồn."
+      },
+      "original_gravity_mage": {
+        "name": "Pháp Sư Trọng Lực",
+        "attack": "Bắn mảnh vỡ gây <i#asset/base/ui/banpick/champion_stat_icon:ad_0><#ff9028ff>100%<> sát thương phép.",
+        "passive": "Kỹ năng trúng đích làm chậm 20% trong 2 giây. Trúng lần nữa sẽ làm mới thời gian.",
+        "skill": "Gây <#a994f7ff>120<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>100%<> sát thương phép lên kẻ địch đầu tiên trúng cầu và các địch gần đó.",
+        "skill2": "Sau 0,4 giây, gây <#a994f7ff>80<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>70%<> sát thương phép trong vùng và làm choáng 1 giây.",
+        "ult": "Gây <#a994f7ff>80<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>45%<> sát thương phép mỗi giây trong 3 giây. Hai đợt đầu mỗi đợt kéo địch về tâm tối đa 10 đơn vị. Đợt cuối gây thêm <#a994f7ff>200<> + <i#asset/base/ui/banpick/champion_stat_icon:ap_0><#a994f7ff>100%<> sát thương phép."
       }
     },
     "skill_name": {
@@ -852,6 +1417,41 @@
         "skill1": "Nện Sách",
         "skill2": "Triệu Hồi Kệ Sách",
         "ult": "Xe Sách Mất Lái"
+      },
+      "original_archmage": {
+        "attack": "Tia Sao",
+        "passive": "Ăn Mòn Ma Lực",
+        "skill1": "Cầu Ma Lực",
+        "skill2": "Trói Buộc Ma Lực",
+        "ult": "Quả Cầu Siêu Việt"
+      },
+      "original_golem": {
+        "attack": "Thạch quyền",
+        "passive": "Đá sống",
+        "skill1": "Địa chấn",
+        "skill2": "Túm kéo",
+        "ult": "Đất gầm"
+      },
+      "original_xenomophobic": {
+        "attack": "Đòn nhiễm ký sinh",
+        "passive": "Phá phong ấn",
+        "skill1": "Gỡ nó ra!",
+        "skill2": "Phản xạ đào thải",
+        "ult": "Vật chủ sụp đổ"
+      },
+      "original_biker": {
+        "attack": "Đâm xe",
+        "passive": "Quá nhiệt",
+        "skill1": "Hết ga",
+        "skill2": "Rê bánh tử thần",
+        "ult": "Băng đua xe"
+      },
+      "original_gravity_mage": {
+        "attack": "Mảnh Quỹ Đạo",
+        "passive": "Trường Trọng Lực",
+        "skill1": "Cầu Trọng Lực",
+        "skill2": "Sụp Đổ Trọng Lực",
+        "ult": "Hố Đen"
       }
     }
   }

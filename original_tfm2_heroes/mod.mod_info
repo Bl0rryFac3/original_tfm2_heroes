@@ -2,10 +2,10 @@
   "mod_id": "original_tfm2_heroes",
   "name": "Original TFM2 Heroes",
   "author": "Bl0rryFac3",
-  "version": "1.8.0",
+  "version": "1.13.0",
   "mod_type": "native",
   "contains_code": true,
-  "description": "Seven original champions. Maiden Ghost, Sack Man, Brewmaster, Ace, Soul Escort, Blood Knight and Librarian.",
+  "description": "Twelve original champions. Maiden Ghost, Sack Man, Brewmaster, Ace, Soul Escort, Blood Knight, Librarian, Archmage, Golem, Xenomophobic, Biker and Gravity Mage.",
   "dependencies": [
     {
       "mod_id": "base",

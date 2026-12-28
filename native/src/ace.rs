@@ -77,6 +77,8 @@ fn sound(s: &mut StableSim, o: usize, v: usize, k: &str, line: bool) {
                 "se_voice_lock",
                 "bk_voice_lock",
                 "lb_voice_lock",
+                "am_voice_lock",
+                "xe_voice_lock",
             ]
             .iter()
             .any(|n| has(s, i, n))

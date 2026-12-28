@@ -1,0 +1,998 @@
+{
+  "id": "original_golem",
+  "category": "Tank",
+  "tags": [
+    "AD",
+    "Melee",
+    "CC"
+  ],
+  "lane_prior": {
+    "Top": 100,
+    "Support": 80
+  },
+  "stat": {
+    "hp": 1150,
+    "attack": 75,
+    "magic_power": 0,
+    "defence": 40,
+    "magic_resistance": 30,
+    "move_speed": 1000,
+    "hp_regen": 0,
+    "stack": 0,
+    "crit_chance": 0
+  },
+  "growth": {
+    "hp": 120,
+    "attack": 6,
+    "magic_power": 0,
+    "defence": 10,
+    "magic_resistance": 5,
+    "move_speed": 10,
+    "hp_regen": 0,
+    "stack": 0,
+    "crit_chance": 0
+  },
+  "sprite": "asset/original_tfm2_heroes/sprite/golem",
+  "anim_prefix": "",
+  "view_effects": [
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "go_sweepr",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_96_96",
+      "tag": "sweepr",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "go_arcr",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_96_96",
+      "tag": "arcr",
+      "z": 6
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_fistr",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_96_96",
+      "tag": "fistr",
+      "z": 6
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_handr0",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_48_48",
+      "tag": "handr0",
+      "z": 7
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_handr1",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_48_48",
+      "tag": "handr1",
+      "z": 7
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_handr2",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_48_48",
+      "tag": "handr2",
+      "z": 7
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_handr3",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_48_48",
+      "tag": "handr3",
+      "z": 7
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "go_sweepl",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_96_96",
+      "tag": "sweepl",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "go_arcl",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_96_96",
+      "tag": "arcl",
+      "z": 6
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_fistl",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_96_96",
+      "tag": "fistl",
+      "z": 6
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_handl0",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_48_48",
+      "tag": "handl0",
+      "z": 7
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_handl1",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_48_48",
+      "tag": "handl1",
+      "z": 7
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_handl2",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_48_48",
+      "tag": "handl2",
+      "z": 7
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_handl3",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_48_48",
+      "tag": "handl3",
+      "z": 7
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_spark",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_96_96",
+      "tag": "spark",
+      "z": 6
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_chips",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_96_96",
+      "tag": "chips",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_lift",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_96_96",
+      "tag": "lift",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_takeoff",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_96_96",
+      "tag": "takeoff",
+      "z": 1
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_crack0",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_128_128",
+      "tag": "crack0",
+      "z": 1
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_link0",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_48_48",
+      "tag": "link0",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_rush0",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_96_96",
+      "tag": "rush0",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_crack1",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_128_128",
+      "tag": "crack1",
+      "z": 1
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_link1",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_48_48",
+      "tag": "link1",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_rush1",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_96_96",
+      "tag": "rush1",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_crack2",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_128_128",
+      "tag": "crack2",
+      "z": 1
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_link2",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_48_48",
+      "tag": "link2",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_rush2",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_96_96",
+      "tag": "rush2",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_crack3",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_128_128",
+      "tag": "crack3",
+      "z": 1
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_link3",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_48_48",
+      "tag": "link3",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_rush3",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_96_96",
+      "tag": "rush3",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_crack4",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_128_128",
+      "tag": "crack4",
+      "z": 1
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_link4",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_48_48",
+      "tag": "link4",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_rush4",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_96_96",
+      "tag": "rush4",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_crack5",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_128_128",
+      "tag": "crack5",
+      "z": 1
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_link5",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_48_48",
+      "tag": "link5",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_rush5",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_96_96",
+      "tag": "rush5",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_crack6",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_128_128",
+      "tag": "crack6",
+      "z": 1
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_link6",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_48_48",
+      "tag": "link6",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_rush6",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_96_96",
+      "tag": "rush6",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_crack7",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_128_128",
+      "tag": "crack7",
+      "z": 1
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_link7",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_48_48",
+      "tag": "link7",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_rush7",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_96_96",
+      "tag": "rush7",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_crack8",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_128_128",
+      "tag": "crack8",
+      "z": 1
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_link8",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_48_48",
+      "tag": "link8",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_rush8",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_96_96",
+      "tag": "rush8",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_crack9",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_128_128",
+      "tag": "crack9",
+      "z": 1
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_link9",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_48_48",
+      "tag": "link9",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_rush9",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_96_96",
+      "tag": "rush9",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_crack10",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_128_128",
+      "tag": "crack10",
+      "z": 1
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_link10",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_48_48",
+      "tag": "link10",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_rush10",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_96_96",
+      "tag": "rush10",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_crack11",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_128_128",
+      "tag": "crack11",
+      "z": 1
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_link11",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_48_48",
+      "tag": "link11",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_rush11",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_96_96",
+      "tag": "rush11",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_crack12",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_128_128",
+      "tag": "crack12",
+      "z": 1
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_link12",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_48_48",
+      "tag": "link12",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_rush12",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_96_96",
+      "tag": "rush12",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_crack13",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_128_128",
+      "tag": "crack13",
+      "z": 1
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_link13",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_48_48",
+      "tag": "link13",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_rush13",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_96_96",
+      "tag": "rush13",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_crack14",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_128_128",
+      "tag": "crack14",
+      "z": 1
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_link14",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_48_48",
+      "tag": "link14",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_rush14",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_96_96",
+      "tag": "rush14",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_crack15",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_128_128",
+      "tag": "crack15",
+      "z": 1
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_link15",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_48_48",
+      "tag": "link15",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_rush15",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_96_96",
+      "tag": "rush15",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_warn0",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_96_96",
+      "tag": "warn0",
+      "z": 0
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_warn1",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_96_96",
+      "tag": "warn1",
+      "z": 0
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_warn2",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_96_96",
+      "tag": "warn2",
+      "z": 0
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_warn3",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_96_96",
+      "tag": "warn3",
+      "z": 0
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_warn4",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_96_96",
+      "tag": "warn4",
+      "z": 0
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_warn5",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_96_96",
+      "tag": "warn5",
+      "z": 0
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_warn6",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_96_96",
+      "tag": "warn6",
+      "z": 0
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_warn7",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_96_96",
+      "tag": "warn7",
+      "z": 0
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_warn8",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_96_96",
+      "tag": "warn8",
+      "z": 0
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_wave",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_96_96",
+      "tag": "wave",
+      "z": 1
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "go_facet",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_96_96",
+      "tag": "facet",
+      "z": 3
+    }
+  ],
+  "view_buffs": [
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "go_b1r_idle",
+      "anim": "asset/original_tfm2_heroes/effects/go_body",
+      "tag": "b1r_idle",
+      "z": 2
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "go_b1l_idle",
+      "anim": "asset/original_tfm2_heroes/effects/go_body",
+      "tag": "b1l_idle",
+      "z": 2
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "go_b1r_run",
+      "anim": "asset/original_tfm2_heroes/effects/go_body",
+      "tag": "b1r_run",
+      "z": 2
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "go_b1l_run",
+      "anim": "asset/original_tfm2_heroes/effects/go_body",
+      "tag": "b1l_run",
+      "z": 2
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "go_b1r_attack",
+      "anim": "asset/original_tfm2_heroes/effects/go_body",
+      "tag": "b1r_attack",
+      "z": 2
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "go_b1l_attack",
+      "anim": "asset/original_tfm2_heroes/effects/go_body",
+      "tag": "b1l_attack",
+      "z": 2
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "go_b1r_skill",
+      "anim": "asset/original_tfm2_heroes/effects/go_body",
+      "tag": "b1r_skill",
+      "z": 2
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "go_b1l_skill",
+      "anim": "asset/original_tfm2_heroes/effects/go_body",
+      "tag": "b1l_skill",
+      "z": 2
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "go_b1r_skill2",
+      "anim": "asset/original_tfm2_heroes/effects/go_body",
+      "tag": "b1r_skill2",
+      "z": 2
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "go_b1l_skill2",
+      "anim": "asset/original_tfm2_heroes/effects/go_body",
+      "tag": "b1l_skill2",
+      "z": 2
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "go_b1r_ult",
+      "anim": "asset/original_tfm2_heroes/effects/go_body",
+      "tag": "b1r_ult",
+      "z": 2
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "go_b1l_ult",
+      "anim": "asset/original_tfm2_heroes/effects/go_body",
+      "tag": "b1l_ult",
+      "z": 2
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "go_b1r_hit",
+      "anim": "asset/original_tfm2_heroes/effects/go_body",
+      "tag": "b1r_hit",
+      "z": 2
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "go_b1l_hit",
+      "anim": "asset/original_tfm2_heroes/effects/go_body",
+      "tag": "b1l_hit",
+      "z": 2
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "go_b1r_stun",
+      "anim": "asset/original_tfm2_heroes/effects/go_body",
+      "tag": "b1r_stun",
+      "z": 2
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "go_b1l_stun",
+      "anim": "asset/original_tfm2_heroes/effects/go_body",
+      "tag": "b1l_stun",
+      "z": 2
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "go_b2r_idle",
+      "anim": "asset/original_tfm2_heroes/effects/go_body",
+      "tag": "b2r_idle",
+      "z": 2
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "go_b2l_idle",
+      "anim": "asset/original_tfm2_heroes/effects/go_body",
+      "tag": "b2l_idle",
+      "z": 2
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "go_b2r_run",
+      "anim": "asset/original_tfm2_heroes/effects/go_body",
+      "tag": "b2r_run",
+      "z": 2
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "go_b2l_run",
+      "anim": "asset/original_tfm2_heroes/effects/go_body",
+      "tag": "b2l_run",
+      "z": 2
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "go_b2r_attack",
+      "anim": "asset/original_tfm2_heroes/effects/go_body",
+      "tag": "b2r_attack",
+      "z": 2
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "go_b2l_attack",
+      "anim": "asset/original_tfm2_heroes/effects/go_body",
+      "tag": "b2l_attack",
+      "z": 2
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "go_b2r_skill",
+      "anim": "asset/original_tfm2_heroes/effects/go_body",
+      "tag": "b2r_skill",
+      "z": 2
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "go_b2l_skill",
+      "anim": "asset/original_tfm2_heroes/effects/go_body",
+      "tag": "b2l_skill",
+      "z": 2
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "go_b2r_skill2",
+      "anim": "asset/original_tfm2_heroes/effects/go_body",
+      "tag": "b2r_skill2",
+      "z": 2
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "go_b2l_skill2",
+      "anim": "asset/original_tfm2_heroes/effects/go_body",
+      "tag": "b2l_skill2",
+      "z": 2
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "go_b2r_ult",
+      "anim": "asset/original_tfm2_heroes/effects/go_body",
+      "tag": "b2r_ult",
+      "z": 2
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "go_b2l_ult",
+      "anim": "asset/original_tfm2_heroes/effects/go_body",
+      "tag": "b2l_ult",
+      "z": 2
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "go_b2r_hit",
+      "anim": "asset/original_tfm2_heroes/effects/go_body",
+      "tag": "b2r_hit",
+      "z": 2
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "go_b2l_hit",
+      "anim": "asset/original_tfm2_heroes/effects/go_body",
+      "tag": "b2l_hit",
+      "z": 2
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "go_b2r_stun",
+      "anim": "asset/original_tfm2_heroes/effects/go_body",
+      "tag": "b2r_stun",
+      "z": 2
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "go_b2l_stun",
+      "anim": "asset/original_tfm2_heroes/effects/go_body",
+      "tag": "b2l_stun",
+      "z": 2
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "go_guard",
+      "anim": "asset/original_tfm2_heroes/effects/go_fx_96_96",
+      "tag": "guard",
+      "z": 6
+    }
+  ],
+  "view_projectiles": [],
+  "passive": {
+    "passive_ref": "original_tfm2_heroes:go_stone"
+  },
+  "attack": {
+    "action_name": "attack",
+    "description": "#asset/base/text/champion?description.original_golem.attack",
+    "duration": 30,
+    "start_timing": 1,
+    "cooltime": 75,
+    "range": 28000,
+    "casting_type": "Targeting",
+    "casting_target": "Enemy",
+    "cancelable": true,
+    "can_use_with_move": false,
+    "attack_type": "BaseAttack",
+    "effect": {
+      "type": "Native",
+      "effect_ref": "original_tfm2_heroes:go_attack"
+    }
+  },
+  "skill": {
+    "action_name": "skill",
+    "description": "#asset/base/text/champion?description.original_golem.skill",
+    "duration": 36,
+    "start_timing": 1,
+    "cooltime": 360,
+    "range": 34000,
+    "casting_type": "Targeting",
+    "casting_target": "EnemyWithoutTower",
+    "cancelable": false,
+    "can_use_with_move": false,
+    "attack_type": "Skill",
+    "effect": {
+      "type": "Native",
+      "effect_ref": "original_tfm2_heroes:go_skill"
+    }
+  },
+  "skill2": {
+    "action_name": "skill2",
+    "description": "#asset/base/text/champion?description.original_golem.skill2",
+    "duration": 48,
+    "start_timing": 1,
+    "cooltime": 720,
+    "range": 54000,
+    "casting_type": "Targeting",
+    "casting_target": "EnemyChampion",
+    "cancelable": false,
+    "can_use_with_move": false,
+    "attack_type": "Skill",
+    "effect": {
+      "type": "Native",
+      "effect_ref": "original_tfm2_heroes:go_skill2"
+    }
+  },
+  "ult": {
+    "action_name": "ult",
+    "description": "#asset/base/text/champion?description.original_golem.ult",
+    "duration": 48,
+    "start_timing": 1,
+    "cooltime": 3600,
+    "range": 48000,
+    "casting_type": "Targeting",
+    "casting_target": "EnemyChampion",
+    "cancelable": false,
+    "can_use_with_move": false,
+    "attack_type": "Skill",
+    "effect": {
+      "type": "Native",
+      "effect_ref": "original_tfm2_heroes:go_ult"
+    }
+  },
+  "skill_icons": [
+    "asset/original_tfm2_heroes/icons/go_skill",
+    "asset/original_tfm2_heroes/icons/go_skill2",
+    "asset/original_tfm2_heroes/icons/go_ult"
+  ]
+}

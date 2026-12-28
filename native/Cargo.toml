@@ -1,6 +1,6 @@
 [package]
 name = "original_tfm2_heroes"
-version = "1.8.0"
+version = "1.13.0"
 edition = "2021"
 [lib]
 crate-type = ["cdylib"]
@@ -18,3 +18,16 @@ librarian-trace = []
 librarian-trial = ["librarian-trace"]
 
 librarian-clear = ["librarian-trace"]
+
+archmage-trace = []
+archmage-trial = ["archmage-trace"]
+golem-trace = []
+golem-trial = ["golem-trace"]
+xeno-trace = []
+xeno-trial = ["xeno-trace"]
+
+biker-trace = []
+biker-trial = ["biker-trace"]
+
+gravity-trace = []
+gravity-trial = ["gravity-trace"]

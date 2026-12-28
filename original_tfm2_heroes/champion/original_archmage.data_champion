@@ -1,0 +1,399 @@
+{
+  "id": "original_archmage",
+  "category": "Magician",
+  "tags": [
+    "AP",
+    "Magic",
+    "Range",
+    "CC"
+  ],
+  "lane_prior": {
+    "Mid": 100
+  },
+  "stat": {
+    "hp": 900,
+    "attack": 80,
+    "magic_power": 40,
+    "defence": 20,
+    "magic_resistance": 20,
+    "move_speed": 900,
+    "hp_regen": 0,
+    "stack": 0,
+    "crit_chance": 0
+  },
+  "growth": {
+    "hp": 100,
+    "attack": 6,
+    "magic_power": 20,
+    "defence": 7,
+    "magic_resistance": 3,
+    "move_speed": 9,
+    "hp_regen": 0,
+    "stack": 0,
+    "crit_chance": 0
+  },
+  "sprite": "asset/original_tfm2_heroes/sprite/archmage",
+  "anim_prefix": "",
+  "view_effects": [
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "am_spark",
+      "anim": "asset/original_tfm2_heroes/effects/am_spark",
+      "tag": "play",
+      "z": 6
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "am_burst",
+      "anim": "asset/original_tfm2_heroes/effects/am_burst",
+      "tag": "play",
+      "z": 6
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "am_flare",
+      "anim": "asset/original_tfm2_heroes/effects/am_flare",
+      "tag": "play",
+      "z": 6
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "am_flashl0",
+      "anim": "asset/original_tfm2_heroes/effects/am_flashl0",
+      "tag": "play",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "am_flashr0",
+      "anim": "asset/original_tfm2_heroes/effects/am_flashr0",
+      "tag": "play",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "am_flashl1",
+      "anim": "asset/original_tfm2_heroes/effects/am_flashl1",
+      "tag": "play",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "am_flashr1",
+      "anim": "asset/original_tfm2_heroes/effects/am_flashr1",
+      "tag": "play",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "am_flashl2",
+      "anim": "asset/original_tfm2_heroes/effects/am_flashl2",
+      "tag": "play",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "am_flashr2",
+      "anim": "asset/original_tfm2_heroes/effects/am_flashr2",
+      "tag": "play",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "am_flashl3",
+      "anim": "asset/original_tfm2_heroes/effects/am_flashl3",
+      "tag": "play",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "am_flashr3",
+      "anim": "asset/original_tfm2_heroes/effects/am_flashr3",
+      "tag": "play",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "am_flashl4",
+      "anim": "asset/original_tfm2_heroes/effects/am_flashl4",
+      "tag": "play",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "am_flashr4",
+      "anim": "asset/original_tfm2_heroes/effects/am_flashr4",
+      "tag": "play",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "am_flashl5",
+      "anim": "asset/original_tfm2_heroes/effects/am_flashl5",
+      "tag": "play",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "am_flashr5",
+      "anim": "asset/original_tfm2_heroes/effects/am_flashr5",
+      "tag": "play",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "am_invoke",
+      "anim": "asset/original_tfm2_heroes/effects/am_invoke",
+      "tag": "play",
+      "z": 5
+    }
+  ],
+  "view_buffs": [
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "am_seal",
+      "anim": "asset/original_tfm2_heroes/effects/am_seal",
+      "tag": "play",
+      "z": 0
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "am_rear",
+      "anim": "asset/original_tfm2_heroes/effects/am_rear",
+      "tag": "play",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "am_rings",
+      "anim": "asset/original_tfm2_heroes/effects/am_rings",
+      "tag": "play",
+      "z": 5
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "am_orb",
+      "anim": "asset/original_tfm2_heroes/effects/am_orb",
+      "tag": "play",
+      "z": 6
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "am_mr1",
+      "anim": "asset/original_tfm2_heroes/effects/am_mr1",
+      "tag": "play",
+      "z": 7
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "am_mr2",
+      "anim": "asset/original_tfm2_heroes/effects/am_mr2",
+      "tag": "play",
+      "z": 7
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "am_mr3",
+      "anim": "asset/original_tfm2_heroes/effects/am_mr3",
+      "tag": "play",
+      "z": 7
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "am_mr4",
+      "anim": "asset/original_tfm2_heroes/effects/am_mr4",
+      "tag": "play",
+      "z": 7
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "am_mr5",
+      "anim": "asset/original_tfm2_heroes/effects/am_mr5",
+      "tag": "play",
+      "z": 7
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "am_mr6",
+      "anim": "asset/original_tfm2_heroes/effects/am_mr6",
+      "tag": "play",
+      "z": 7
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "am_mr_lane1",
+      "anim": "asset/original_tfm2_heroes/effects/am_mr_lane1",
+      "tag": "play",
+      "z": 7
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "am_mr_lane2",
+      "anim": "asset/original_tfm2_heroes/effects/am_mr_lane2",
+      "tag": "play",
+      "z": 7
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "am_mr_lane3",
+      "anim": "asset/original_tfm2_heroes/effects/am_mr_lane3",
+      "tag": "play",
+      "z": 7
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "am_mr_lane4",
+      "anim": "asset/original_tfm2_heroes/effects/am_mr_lane4",
+      "tag": "play",
+      "z": 7
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "am_mr_lane5",
+      "anim": "asset/original_tfm2_heroes/effects/am_mr_lane5",
+      "tag": "play",
+      "z": 7
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "am_mr_lane6",
+      "anim": "asset/original_tfm2_heroes/effects/am_mr_lane6",
+      "tag": "play",
+      "z": 7
+    }
+  ],
+  "view_projectiles": [
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "am_bolt",
+      "anim": "asset/original_tfm2_heroes/effects/am_bolt",
+      "tag": "play",
+      "z": 5
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "am_pearl",
+      "anim": "asset/original_tfm2_heroes/effects/am_pearl",
+      "tag": "play",
+      "z": 5
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "am_star",
+      "anim": "asset/original_tfm2_heroes/effects/am_star",
+      "tag": "play",
+      "z": 5
+    }
+  ],
+  "passive": {
+    "passive_ref": "original_tfm2_heroes:am_arcane"
+  },
+  "attack": {
+    "action_name": "attack",
+    "description": "#asset/base/text/champion?description.original_archmage.attack",
+    "duration": 24,
+    "start_timing": 10,
+    "cooltime": 90,
+    "range": 60000,
+    "casting_type": "Targeting",
+    "casting_target": "Enemy",
+    "cancelable": true,
+    "can_use_with_move": false,
+    "attack_type": "BaseAttack",
+    "effect": {
+      "type": "Native",
+      "effect_ref": "original_tfm2_heroes:am_attack"
+    }
+  },
+  "skill": {
+    "action_name": "skill",
+    "description": "#asset/base/text/champion?description.original_archmage.skill",
+    "duration": 90,
+    "start_timing": 8,
+    "cooltime": 300,
+    "range": 65000,
+    "casting_type": "Targeting",
+    "casting_target": "EnemyWithoutTower",
+    "cancelable": false,
+    "can_use_with_move": false,
+    "attack_type": "Skill",
+    "effect": {
+      "type": "Native",
+      "effect_ref": "original_tfm2_heroes:am_skill"
+    }
+  },
+  "skill2": {
+    "action_name": "skill2",
+    "description": "#asset/base/text/champion?description.original_archmage.skill2",
+    "duration": 24,
+    "start_timing": 12,
+    "cooltime": 720,
+    "range": 60000,
+    "casting_type": "Targeting",
+    "casting_target": "EnemyChampion",
+    "cancelable": false,
+    "can_use_with_move": false,
+    "attack_type": "Skill",
+    "effect": {
+      "type": "Native",
+      "effect_ref": "original_tfm2_heroes:am_skill2"
+    }
+  },
+  "ult": {
+    "action_name": "ult",
+    "description": "#asset/base/text/champion?description.original_archmage.ult",
+    "duration": 24,
+    "start_timing": 12,
+    "cooltime": 3600,
+    "range": 70000,
+    "casting_type": "Targeting",
+    "casting_target": "EnemyChampion",
+    "cancelable": false,
+    "can_use_with_move": false,
+    "attack_type": "Skill",
+    "effect": {
+      "type": "Native",
+      "effect_ref": "original_tfm2_heroes:am_ult"
+    }
+  },
+  "skill_icons": [
+    "asset/original_tfm2_heroes/icons/am_skill",
+    "asset/original_tfm2_heroes/icons/am_skill2",
+    "asset/original_tfm2_heroes/icons/am_ult"
+  ]
+}

@@ -1,0 +1,1565 @@
+{
+  "id": "original_xenomophobic",
+  "category": "Melee",
+  "tags": [
+    "AD",
+    "Melee"
+  ],
+  "lane_prior": {
+    "Jungle": 100,
+    "Top": 65
+  },
+  "stat": {
+    "hp": 950,
+    "attack": 100,
+    "magic_power": 0,
+    "defence": 28,
+    "magic_resistance": 18,
+    "move_speed": 1000,
+    "hp_regen": 0,
+    "stack": 0,
+    "crit_chance": 0
+  },
+  "growth": {
+    "hp": 95,
+    "attack": 20,
+    "magic_power": 0,
+    "defence": 7,
+    "magic_resistance": 4,
+    "move_speed": 12,
+    "hp_regen": 0,
+    "stack": 0,
+    "crit_chance": 0
+  },
+  "sprite": "asset/original_tfm2_heroes/sprite/xenomophobic",
+  "anim_prefix": "",
+  "view_effects": [
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "xe_dead0r",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "dead0r",
+      "z": 2
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "xe_dead0l",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "dead0l",
+      "z": 2
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "xe_dead1r",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "dead1r",
+      "z": 2
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "xe_dead1l",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "dead1l",
+      "z": 2
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "xe_dead2r",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "dead2r",
+      "z": 2
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "xe_dead2l",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "dead2l",
+      "z": 2
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "xe_dead3r",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "dead3r",
+      "z": 2
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "xe_dead3l",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "dead3l",
+      "z": 2
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "xe_dead4r",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "dead4r",
+      "z": 2
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "xe_dead4l",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "dead4l",
+      "z": 2
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "xe_seal",
+      "anim": "asset/original_tfm2_heroes/effects/xe_104_104_52",
+      "tag": "seal",
+      "z": 6
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "xe_raker",
+      "anim": "asset/original_tfm2_heroes/effects/xe_104_104_52",
+      "tag": "raker",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "xe_rakel",
+      "anim": "asset/original_tfm2_heroes/effects/xe_104_104_52",
+      "tag": "rakel",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "xe_feedr",
+      "anim": "asset/original_tfm2_heroes/effects/xe_104_104_52",
+      "tag": "feedr",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "xe_feedl",
+      "anim": "asset/original_tfm2_heroes/effects/xe_104_104_52",
+      "tag": "feedl",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "xe_skidr",
+      "anim": "asset/original_tfm2_heroes/effects/xe_104_104_52",
+      "tag": "skidr",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "xe_skidl",
+      "anim": "asset/original_tfm2_heroes/effects/xe_104_104_52",
+      "tag": "skidl",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "xe_fang",
+      "anim": "asset/original_tfm2_heroes/effects/xe_104_104_52",
+      "tag": "fang",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "xe_bite",
+      "anim": "asset/original_tfm2_heroes/effects/xe_104_104_52",
+      "tag": "bite",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "xe_revert",
+      "anim": "asset/original_tfm2_heroes/effects/xe_104_104_52",
+      "tag": "revert",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "xe_strand0",
+      "anim": "asset/original_tfm2_heroes/effects/xe_104_104_52",
+      "tag": "strand0",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "xe_strand1",
+      "anim": "asset/original_tfm2_heroes/effects/xe_104_104_52",
+      "tag": "strand1",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "xe_strand2",
+      "anim": "asset/original_tfm2_heroes/effects/xe_104_104_52",
+      "tag": "strand2",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "xe_strand3",
+      "anim": "asset/original_tfm2_heroes/effects/xe_104_104_52",
+      "tag": "strand3",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "xe_strand4",
+      "anim": "asset/original_tfm2_heroes/effects/xe_104_104_52",
+      "tag": "strand4",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "xe_strand5",
+      "anim": "asset/original_tfm2_heroes/effects/xe_104_104_52",
+      "tag": "strand5",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "xe_strand6",
+      "anim": "asset/original_tfm2_heroes/effects/xe_104_104_52",
+      "tag": "strand6",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "xe_strand7",
+      "anim": "asset/original_tfm2_heroes/effects/xe_104_104_52",
+      "tag": "strand7",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "xe_spread0",
+      "anim": "asset/original_tfm2_heroes/effects/xe_104_104_52",
+      "tag": "spread0",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "xe_spread1",
+      "anim": "asset/original_tfm2_heroes/effects/xe_104_104_52",
+      "tag": "spread1",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "xe_spread2",
+      "anim": "asset/original_tfm2_heroes/effects/xe_104_104_52",
+      "tag": "spread2",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "xe_spread3",
+      "anim": "asset/original_tfm2_heroes/effects/xe_104_104_52",
+      "tag": "spread3",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "xe_spread4",
+      "anim": "asset/original_tfm2_heroes/effects/xe_104_104_52",
+      "tag": "spread4",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "xe_spread5",
+      "anim": "asset/original_tfm2_heroes/effects/xe_104_104_52",
+      "tag": "spread5",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "xe_spread6",
+      "anim": "asset/original_tfm2_heroes/effects/xe_104_104_52",
+      "tag": "spread6",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "xe_spread7",
+      "anim": "asset/original_tfm2_heroes/effects/xe_104_104_52",
+      "tag": "spread7",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "xe_return0",
+      "anim": "asset/original_tfm2_heroes/effects/xe_104_104_52",
+      "tag": "return0",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "xe_return1",
+      "anim": "asset/original_tfm2_heroes/effects/xe_104_104_52",
+      "tag": "return1",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "xe_return2",
+      "anim": "asset/original_tfm2_heroes/effects/xe_104_104_52",
+      "tag": "return2",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "xe_return3",
+      "anim": "asset/original_tfm2_heroes/effects/xe_104_104_52",
+      "tag": "return3",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "xe_return4",
+      "anim": "asset/original_tfm2_heroes/effects/xe_104_104_52",
+      "tag": "return4",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "xe_return5",
+      "anim": "asset/original_tfm2_heroes/effects/xe_104_104_52",
+      "tag": "return5",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "xe_return6",
+      "anim": "asset/original_tfm2_heroes/effects/xe_104_104_52",
+      "tag": "return6",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "xe_return7",
+      "anim": "asset/original_tfm2_heroes/effects/xe_104_104_52",
+      "tag": "return7",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "xe_ribs",
+      "anim": "asset/original_tfm2_heroes/effects/xe_123_123_61",
+      "tag": "ribs",
+      "z": 0
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "xe_wide",
+      "anim": "asset/original_tfm2_heroes/effects/xe_152_152_76",
+      "tag": "wide",
+      "z": 0
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "xe_echo",
+      "anim": "asset/original_tfm2_heroes/effects/xe_138_138_69",
+      "tag": "echo",
+      "z": 0
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "xe_core",
+      "anim": "asset/original_tfm2_heroes/effects/xe_137_137_68",
+      "tag": "core",
+      "z": 0
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "xe_warn28",
+      "anim": "asset/original_tfm2_heroes/effects/xe_96_96_48",
+      "tag": "warn28",
+      "z": 0
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "xe_warn35",
+      "anim": "asset/original_tfm2_heroes/effects/xe_96_96_48",
+      "tag": "warn35",
+      "z": 0
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "xe_lens0r",
+      "anim": "asset/original_tfm2_heroes/effects/xe_104_104_52",
+      "tag": "lens0r",
+      "z": 6
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "xe_lens0l",
+      "anim": "asset/original_tfm2_heroes/effects/xe_104_104_52",
+      "tag": "lens0l",
+      "z": 6
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "xe_lens1r",
+      "anim": "asset/original_tfm2_heroes/effects/xe_104_104_52",
+      "tag": "lens1r",
+      "z": 6
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "xe_lens1l",
+      "anim": "asset/original_tfm2_heroes/effects/xe_104_104_52",
+      "tag": "lens1l",
+      "z": 6
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "xe_lens2r",
+      "anim": "asset/original_tfm2_heroes/effects/xe_104_104_52",
+      "tag": "lens2r",
+      "z": 6
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "xe_lens2l",
+      "anim": "asset/original_tfm2_heroes/effects/xe_104_104_52",
+      "tag": "lens2l",
+      "z": 6
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "xe_lens3r",
+      "anim": "asset/original_tfm2_heroes/effects/xe_104_104_52",
+      "tag": "lens3r",
+      "z": 6
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "xe_lens3l",
+      "anim": "asset/original_tfm2_heroes/effects/xe_104_104_52",
+      "tag": "lens3l",
+      "z": 6
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "xe_mark1",
+      "anim": "asset/original_tfm2_heroes/effects/xe_144_144_72",
+      "tag": "mark1",
+      "z": 8
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "xe_mark2",
+      "anim": "asset/original_tfm2_heroes/effects/xe_144_144_72",
+      "tag": "mark2",
+      "z": 8
+    },
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "xe_mark3",
+      "anim": "asset/original_tfm2_heroes/effects/xe_144_144_72",
+      "tag": "mark3",
+      "z": 8
+    }
+  ],
+  "view_buffs": [
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b0r_idle",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b0r_idle",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b0l_idle",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b0l_idle",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b0r_run",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b0r_run",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b0l_run",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b0l_run",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b0r_attack",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b0r_attack",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b0l_attack",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b0l_attack",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b0r_skill",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b0r_skill",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b0l_skill",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b0l_skill",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b0r_skill2",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b0r_skill2",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b0l_skill2",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b0l_skill2",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b0r_dash",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b0r_dash",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b0l_dash",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b0l_dash",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b0r_hit",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b0r_hit",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b0l_hit",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b0l_hit",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b0r_stun",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b0r_stun",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b0l_stun",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b0l_stun",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b0r_ult",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b0r_ult",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b0l_ult",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b0l_ult",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b1r_idle",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b1r_idle",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b1l_idle",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b1l_idle",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b1r_run",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b1r_run",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b1l_run",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b1l_run",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b1r_attack",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b1r_attack",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b1l_attack",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b1l_attack",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b1r_skill",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b1r_skill",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b1l_skill",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b1l_skill",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b1r_skill2",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b1r_skill2",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b1l_skill2",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b1l_skill2",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b1r_dash",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b1r_dash",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b1l_dash",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b1l_dash",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b1r_hit",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b1r_hit",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b1l_hit",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b1l_hit",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b1r_stun",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b1r_stun",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b1l_stun",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b1l_stun",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b1r_feed",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b1r_feed",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b1l_feed",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b1l_feed",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b1r_ult",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b1r_ult",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b1l_ult",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b1l_ult",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b2r_idle",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b2r_idle",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b2l_idle",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b2l_idle",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b2r_run",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b2r_run",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b2l_run",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b2l_run",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b2r_attack",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b2r_attack",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b2l_attack",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b2l_attack",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b2r_skill",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b2r_skill",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b2l_skill",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b2l_skill",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b2r_skill2",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b2r_skill2",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b2l_skill2",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b2l_skill2",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b2r_dash",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b2r_dash",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b2l_dash",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b2l_dash",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b2r_hit",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b2r_hit",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b2l_hit",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b2l_hit",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b2r_stun",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b2r_stun",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b2l_stun",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b2l_stun",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b2r_feed",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b2r_feed",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b2l_feed",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b2l_feed",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b2r_ult",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b2r_ult",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b2l_ult",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b2l_ult",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b3r_idle",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b3r_idle",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b3l_idle",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b3l_idle",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b3r_run",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b3r_run",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b3l_run",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b3l_run",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b3r_attack",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b3r_attack",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b3l_attack",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b3l_attack",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b3r_skill",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b3r_skill",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b3l_skill",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b3l_skill",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b3r_skill2",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b3r_skill2",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b3l_skill2",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b3l_skill2",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b3r_dash",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b3r_dash",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b3l_dash",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b3l_dash",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b3r_hit",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b3r_hit",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b3l_hit",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b3l_hit",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b3r_stun",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b3r_stun",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b3l_stun",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b3l_stun",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b3r_feed",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b3r_feed",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b3l_feed",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b3l_feed",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b3r_ult",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b3r_ult",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b3l_ult",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b3l_ult",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b4r_idle",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b4r_idle",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b4l_idle",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b4l_idle",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b4r_run",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b4r_run",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b4l_run",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b4l_run",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b4r_attack",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b4r_attack",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b4l_attack",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b4l_attack",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b4r_skill",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b4r_skill",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b4l_skill",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b4l_skill",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b4r_skill2",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b4r_skill2",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b4l_skill2",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b4l_skill2",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b4r_dash",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b4r_dash",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b4l_dash",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b4l_dash",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b4r_hit",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b4r_hit",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b4l_hit",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b4l_hit",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b4r_stun",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b4r_stun",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b4l_stun",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b4l_stun",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b4r_feed",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b4r_feed",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_b4l_feed",
+      "anim": "asset/original_tfm2_heroes/effects/xe_112_80_64",
+      "tag": "b4l_feed",
+      "z": 1
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_slow30",
+      "anim": "asset/original_tfm2_heroes/effects/xe_104_104_52",
+      "tag": "slow30",
+      "z": 3
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_slow40",
+      "anim": "asset/original_tfm2_heroes/effects/xe_104_104_52",
+      "tag": "slow40",
+      "z": 3
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_bio0",
+      "anim": "asset/original_tfm2_heroes/effects/xe_144_144_72",
+      "tag": "bio0",
+      "z": 7
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_bio1",
+      "anim": "asset/original_tfm2_heroes/effects/xe_144_144_72",
+      "tag": "bio1",
+      "z": 7
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_bio2",
+      "anim": "asset/original_tfm2_heroes/effects/xe_144_144_72",
+      "tag": "bio2",
+      "z": 7
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_bio3",
+      "anim": "asset/original_tfm2_heroes/effects/xe_144_144_72",
+      "tag": "bio3",
+      "z": 7
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_bio4",
+      "anim": "asset/original_tfm2_heroes/effects/xe_144_144_72",
+      "tag": "bio4",
+      "z": 7
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_bio5",
+      "anim": "asset/original_tfm2_heroes/effects/xe_144_144_72",
+      "tag": "bio5",
+      "z": 7
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_bio6",
+      "anim": "asset/original_tfm2_heroes/effects/xe_144_144_72",
+      "tag": "bio6",
+      "z": 7
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_bio7",
+      "anim": "asset/original_tfm2_heroes/effects/xe_144_144_72",
+      "tag": "bio7",
+      "z": 7
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_bio8",
+      "anim": "asset/original_tfm2_heroes/effects/xe_144_144_72",
+      "tag": "bio8",
+      "z": 7
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_bio9",
+      "anim": "asset/original_tfm2_heroes/effects/xe_144_144_72",
+      "tag": "bio9",
+      "z": 7
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_arc1",
+      "anim": "asset/original_tfm2_heroes/effects/xe_144_144_72",
+      "tag": "arc1",
+      "z": 8
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_arc2",
+      "anim": "asset/original_tfm2_heroes/effects/xe_144_144_72",
+      "tag": "arc2",
+      "z": 8
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_arc3",
+      "anim": "asset/original_tfm2_heroes/effects/xe_144_144_72",
+      "tag": "arc3",
+      "z": 8
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_arc4",
+      "anim": "asset/original_tfm2_heroes/effects/xe_144_144_72",
+      "tag": "arc4",
+      "z": 8
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_arc5",
+      "anim": "asset/original_tfm2_heroes/effects/xe_144_144_72",
+      "tag": "arc5",
+      "z": 8
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_arc6",
+      "anim": "asset/original_tfm2_heroes/effects/xe_144_144_72",
+      "tag": "arc6",
+      "z": 8
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_arc7",
+      "anim": "asset/original_tfm2_heroes/effects/xe_144_144_72",
+      "tag": "arc7",
+      "z": 8
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_arc8",
+      "anim": "asset/original_tfm2_heroes/effects/xe_144_144_72",
+      "tag": "arc8",
+      "z": 8
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_arc9",
+      "anim": "asset/original_tfm2_heroes/effects/xe_144_144_72",
+      "tag": "arc9",
+      "z": 8
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_arc10",
+      "anim": "asset/original_tfm2_heroes/effects/xe_144_144_72",
+      "tag": "arc10",
+      "z": 8
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_arc11",
+      "anim": "asset/original_tfm2_heroes/effects/xe_144_144_72",
+      "tag": "arc11",
+      "z": 8
+    },
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "xe_arc12",
+      "anim": "asset/original_tfm2_heroes/effects/xe_144_144_72",
+      "tag": "arc12",
+      "z": 8
+    }
+  ],
+  "view_projectiles": [],
+  "passive": {
+    "passive_ref": "original_tfm2_heroes:xe_host"
+  },
+  "attack": {
+    "action_name": "attack",
+    "description": "#asset/base/text/champion?description.original_xenomophobic.attack",
+    "duration": 20,
+    "start_timing": 1,
+    "cooltime": 60,
+    "range": 25000,
+    "casting_type": "Targeting",
+    "casting_target": "Enemy",
+    "cancelable": true,
+    "can_use_with_move": false,
+    "attack_type": "BaseAttack",
+    "effect": {
+      "type": "Native",
+      "effect_ref": "original_tfm2_heroes:xe_attack"
+    }
+  },
+  "skill": {
+    "action_name": "skill",
+    "description": "#asset/base/text/champion?description.original_xenomophobic.skill",
+    "duration": 22,
+    "start_timing": 1,
+    "cooltime": 420,
+    "range": 45000,
+    "casting_type": "Targeting",
+    "casting_target": "EnemyWithoutTower",
+    "cancelable": false,
+    "can_use_with_move": false,
+    "attack_type": "Skill",
+    "effect": {
+      "type": "Native",
+      "effect_ref": "original_tfm2_heroes:xe_skill"
+    }
+  },
+  "skill2": {
+    "action_name": "skill2",
+    "description": "#asset/base/text/champion?description.original_xenomophobic.skill2",
+    "duration": 28,
+    "start_timing": 1,
+    "cooltime": 600,
+    "range": 45000,
+    "casting_type": "Targeting",
+    "casting_target": "EnemyWithoutTower",
+    "cancelable": false,
+    "can_use_with_move": false,
+    "attack_type": "Skill",
+    "effect": {
+      "type": "Native",
+      "effect_ref": "original_tfm2_heroes:xe_skill2"
+    }
+  },
+  "ult": {
+    "action_name": "ult",
+    "description": "#asset/base/text/champion?description.original_xenomophobic.ult",
+    "duration": 26,
+    "start_timing": 1,
+    "cooltime": 3300,
+    "range": 30000,
+    "casting_type": "Targeting",
+    "casting_target": "EnemyChampion",
+    "cancelable": false,
+    "can_use_with_move": false,
+    "attack_type": "Skill",
+    "effect": {
+      "type": "Native",
+      "effect_ref": "original_tfm2_heroes:xe_ult"
+    }
+  },
+  "skill_icons": [
+    "asset/original_tfm2_heroes/icons/xe_q",
+    "asset/original_tfm2_heroes/icons/xe_w",
+    "asset/original_tfm2_heroes/icons/xe_r"
+  ]
+}

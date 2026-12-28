@@ -1,0 +1,599 @@
+{
+  "id": "original_gravity_mage",
+  "category": "Magician",
+  "tags": [
+    "AP",
+    "Magic",
+    "Range",
+    "CC"
+  ],
+  "lane_prior": {
+    "Mid": 100
+  },
+  "stat": {
+    "hp": 900,
+    "attack": 80,
+    "magic_power": 40,
+    "defence": 20,
+    "magic_resistance": 20,
+    "move_speed": 900,
+    "hp_regen": 0,
+    "stack": 0,
+    "crit_chance": 0
+  },
+  "growth": {
+    "hp": 100,
+    "attack": 6,
+    "magic_power": 20,
+    "defence": 7,
+    "magic_resistance": 3,
+    "move_speed": 9,
+    "hp_regen": 0,
+    "stack": 0,
+    "crit_chance": 0
+  },
+  "sprite": "asset/original_tfm2_heroes/sprite/gravity_mage",
+  "anim_prefix": "",
+  "view_effects": [
+    {
+      "type": "Animation",
+      "is_follow": true,
+      "name": "gm_splinter",
+      "anim": "asset/original_tfm2_heroes/effects/gm_112_112",
+      "tag": "splinter",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "gm_qr0",
+      "anim": "asset/original_tfm2_heroes/effects/gm_72_72",
+      "tag": "qr0",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "gm_ql0",
+      "anim": "asset/original_tfm2_heroes/effects/gm_72_72",
+      "tag": "ql0",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "gm_qr1",
+      "anim": "asset/original_tfm2_heroes/effects/gm_72_72",
+      "tag": "qr1",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "gm_ql1",
+      "anim": "asset/original_tfm2_heroes/effects/gm_72_72",
+      "tag": "ql1",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "gm_qr2",
+      "anim": "asset/original_tfm2_heroes/effects/gm_72_72",
+      "tag": "qr2",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "gm_ql2",
+      "anim": "asset/original_tfm2_heroes/effects/gm_72_72",
+      "tag": "ql2",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "gm_qr3",
+      "anim": "asset/original_tfm2_heroes/effects/gm_72_72",
+      "tag": "qr3",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "gm_ql3",
+      "anim": "asset/original_tfm2_heroes/effects/gm_72_72",
+      "tag": "ql3",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "gm_qr4",
+      "anim": "asset/original_tfm2_heroes/effects/gm_72_72",
+      "tag": "qr4",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "gm_ql4",
+      "anim": "asset/original_tfm2_heroes/effects/gm_72_72",
+      "tag": "ql4",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "gm_qr5",
+      "anim": "asset/original_tfm2_heroes/effects/gm_72_72",
+      "tag": "qr5",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "gm_ql5",
+      "anim": "asset/original_tfm2_heroes/effects/gm_72_72",
+      "tag": "ql5",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "gm_qr6",
+      "anim": "asset/original_tfm2_heroes/effects/gm_72_72",
+      "tag": "qr6",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "gm_ql6",
+      "anim": "asset/original_tfm2_heroes/effects/gm_72_72",
+      "tag": "ql6",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "gm_qr7",
+      "anim": "asset/original_tfm2_heroes/effects/gm_72_72",
+      "tag": "qr7",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "gm_ql7",
+      "anim": "asset/original_tfm2_heroes/effects/gm_72_72",
+      "tag": "ql7",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "gm_splash",
+      "anim": "asset/original_tfm2_heroes/effects/gm_112_112",
+      "tag": "splash",
+      "z": 5
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "gm_w0",
+      "anim": "asset/original_tfm2_heroes/effects/gm_112_112",
+      "tag": "w0",
+      "z": 0
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "gm_w1",
+      "anim": "asset/original_tfm2_heroes/effects/gm_112_112",
+      "tag": "w1",
+      "z": 0
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "gm_w2",
+      "anim": "asset/original_tfm2_heroes/effects/gm_112_112",
+      "tag": "w2",
+      "z": 0
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "gm_w3",
+      "anim": "asset/original_tfm2_heroes/effects/gm_112_112",
+      "tag": "w3",
+      "z": 0
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "gm_w4",
+      "anim": "asset/original_tfm2_heroes/effects/gm_112_112",
+      "tag": "w4",
+      "z": 0
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "gm_w5",
+      "anim": "asset/original_tfm2_heroes/effects/gm_112_112",
+      "tag": "w5",
+      "z": 0
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "gm_w6",
+      "anim": "asset/original_tfm2_heroes/effects/gm_112_112",
+      "tag": "w6",
+      "z": 0
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "gm_w7",
+      "anim": "asset/original_tfm2_heroes/effects/gm_112_112",
+      "tag": "w7",
+      "z": 0
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "gm_w8",
+      "anim": "asset/original_tfm2_heroes/effects/gm_112_112",
+      "tag": "w8",
+      "z": 0
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "gm_w9",
+      "anim": "asset/original_tfm2_heroes/effects/gm_112_112",
+      "tag": "w9",
+      "z": 0
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "gm_w10",
+      "anim": "asset/original_tfm2_heroes/effects/gm_112_112",
+      "tag": "w10",
+      "z": 0
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "gm_w11",
+      "anim": "asset/original_tfm2_heroes/effects/gm_112_112",
+      "tag": "w11",
+      "z": 0
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "gm_slam",
+      "anim": "asset/original_tfm2_heroes/effects/gm_112_112",
+      "tag": "slam",
+      "z": 4
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "gm_seed0",
+      "anim": "asset/original_tfm2_heroes/effects/gm_112_112",
+      "tag": "seed0",
+      "z": 1
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "gm_seed1",
+      "anim": "asset/original_tfm2_heroes/effects/gm_112_112",
+      "tag": "seed1",
+      "z": 1
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "gm_seed2",
+      "anim": "asset/original_tfm2_heroes/effects/gm_112_112",
+      "tag": "seed2",
+      "z": 1
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "gm_seed3",
+      "anim": "asset/original_tfm2_heroes/effects/gm_112_112",
+      "tag": "seed3",
+      "z": 1
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "gm_seed4",
+      "anim": "asset/original_tfm2_heroes/effects/gm_112_112",
+      "tag": "seed4",
+      "z": 1
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "gm_seed5",
+      "anim": "asset/original_tfm2_heroes/effects/gm_112_112",
+      "tag": "seed5",
+      "z": 1
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "gm_seed6",
+      "anim": "asset/original_tfm2_heroes/effects/gm_112_112",
+      "tag": "seed6",
+      "z": 1
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "gm_seed7",
+      "anim": "asset/original_tfm2_heroes/effects/gm_112_112",
+      "tag": "seed7",
+      "z": 1
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "gm_seed8",
+      "anim": "asset/original_tfm2_heroes/effects/gm_112_112",
+      "tag": "seed8",
+      "z": 1
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "gm_field0",
+      "anim": "asset/original_tfm2_heroes/effects/gm_112_112",
+      "tag": "field0",
+      "z": 0
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "gm_field1",
+      "anim": "asset/original_tfm2_heroes/effects/gm_112_112",
+      "tag": "field1",
+      "z": 0
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "gm_field2",
+      "anim": "asset/original_tfm2_heroes/effects/gm_112_112",
+      "tag": "field2",
+      "z": 0
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "gm_field3",
+      "anim": "asset/original_tfm2_heroes/effects/gm_112_112",
+      "tag": "field3",
+      "z": 0
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "gm_field4",
+      "anim": "asset/original_tfm2_heroes/effects/gm_112_112",
+      "tag": "field4",
+      "z": 0
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "gm_field5",
+      "anim": "asset/original_tfm2_heroes/effects/gm_112_112",
+      "tag": "field5",
+      "z": 0
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "gm_field6",
+      "anim": "asset/original_tfm2_heroes/effects/gm_112_112",
+      "tag": "field6",
+      "z": 0
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "gm_field7",
+      "anim": "asset/original_tfm2_heroes/effects/gm_112_112",
+      "tag": "field7",
+      "z": 0
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "gm_field8",
+      "anim": "asset/original_tfm2_heroes/effects/gm_112_112",
+      "tag": "field8",
+      "z": 0
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "gm_field9",
+      "anim": "asset/original_tfm2_heroes/effects/gm_112_112",
+      "tag": "field9",
+      "z": 0
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "gm_field10",
+      "anim": "asset/original_tfm2_heroes/effects/gm_112_112",
+      "tag": "field10",
+      "z": 0
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "gm_field11",
+      "anim": "asset/original_tfm2_heroes/effects/gm_112_112",
+      "tag": "field11",
+      "z": 0
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "gm_field12",
+      "anim": "asset/original_tfm2_heroes/effects/gm_112_112",
+      "tag": "field12",
+      "z": 0
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "gm_field13",
+      "anim": "asset/original_tfm2_heroes/effects/gm_112_112",
+      "tag": "field13",
+      "z": 0
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "gm_field14",
+      "anim": "asset/original_tfm2_heroes/effects/gm_112_112",
+      "tag": "field14",
+      "z": 0
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "gm_dissolve",
+      "anim": "asset/original_tfm2_heroes/effects/gm_112_112",
+      "tag": "dissolve",
+      "z": 0
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "gm_pulse",
+      "anim": "asset/original_tfm2_heroes/effects/gm_112_112",
+      "tag": "pulse",
+      "z": 1
+    },
+    {
+      "type": "Animation",
+      "is_follow": false,
+      "name": "gm_blast",
+      "anim": "asset/original_tfm2_heroes/effects/gm_112_112",
+      "tag": "blast",
+      "z": 4
+    }
+  ],
+  "view_buffs": [
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "gm_weight",
+      "anim": "asset/original_tfm2_heroes/effects/gm_112_112",
+      "tag": "weight",
+      "z": 0
+    }
+  ],
+  "view_projectiles": [
+    {
+      "type": "Animated",
+      "repeat": true,
+      "name": "gm_shard",
+      "anim": "asset/original_tfm2_heroes/effects/gm_72_72",
+      "tag": "shard",
+      "z": 5
+    }
+  ],
+  "passive": {
+    "passive_ref": "original_tfm2_heroes:gm_gravity"
+  },
+  "attack": {
+    "action_name": "attack",
+    "description": "#asset/base/text/champion?description.original_gravity_mage.attack",
+    "duration": 23,
+    "start_timing": 9,
+    "cooltime": 90,
+    "range": 60000,
+    "casting_type": "Targeting",
+    "casting_target": "Enemy",
+    "cancelable": true,
+    "can_use_with_move": false,
+    "attack_type": "BaseAttack",
+    "effect": {
+      "type": "Native",
+      "effect_ref": "original_tfm2_heroes:gm_attack"
+    }
+  },
+  "skill": {
+    "action_name": "skill",
+    "description": "#asset/base/text/champion?description.original_gravity_mage.skill",
+    "duration": 25,
+    "start_timing": 1,
+    "cooltime": 300,
+    "range": 65000,
+    "casting_type": "Targeting",
+    "casting_target": "EnemyWithoutTower",
+    "cancelable": false,
+    "can_use_with_move": false,
+    "attack_type": "Skill",
+    "effect": {
+      "type": "Native",
+      "effect_ref": "original_tfm2_heroes:gm_skill"
+    }
+  },
+  "skill2": {
+    "action_name": "skill2",
+    "description": "#asset/base/text/champion?description.original_gravity_mage.skill2",
+    "duration": 33,
+    "start_timing": 1,
+    "cooltime": 720,
+    "range": 60000,
+    "casting_type": "Targeting",
+    "casting_target": "EnemyChampion",
+    "cancelable": false,
+    "can_use_with_move": false,
+    "attack_type": "Skill",
+    "effect": {
+      "type": "Native",
+      "effect_ref": "original_tfm2_heroes:gm_skill2"
+    }
+  },
+  "ult": {
+    "action_name": "ult",
+    "description": "#asset/base/text/champion?description.original_gravity_mage.ult",
+    "duration": 22,
+    "start_timing": 1,
+    "cooltime": 3600,
+    "range": 70000,
+    "casting_type": "Targeting",
+    "casting_target": "EnemyChampion",
+    "cancelable": false,
+    "can_use_with_move": false,
+    "attack_type": "Skill",
+    "effect": {
+      "type": "Native",
+      "effect_ref": "original_tfm2_heroes:gm_ult"
+    }
+  },
+  "skill_icons": [
+    "asset/original_tfm2_heroes/icons/gm_q",
+    "asset/original_tfm2_heroes/icons/gm_w",
+    "asset/original_tfm2_heroes/icons/gm_r"
+  ]
+}

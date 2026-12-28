@@ -97,6 +97,76 @@
         "x": 0,
         "y": -14
       }
+    },
+    "original_archmage": {
+      "face": {
+        "x": -1,
+        "y": -34
+      },
+      "center": {
+        "x": 0,
+        "y": -22
+      },
+      "banpick_center": {
+        "x": 0,
+        "y": -14
+      }
+    },
+    "original_golem": {
+      "face": {
+        "x": 6,
+        "y": -29
+      },
+      "center": {
+        "x": 0,
+        "y": -21
+      },
+      "banpick_center": {
+        "x": 0,
+        "y": -14
+      }
+    },
+    "original_xenomophobic": {
+      "face": {
+        "x": 3,
+        "y": -31
+      },
+      "center": {
+        "x": 0,
+        "y": -21
+      },
+      "banpick_center": {
+        "x": 0,
+        "y": -16
+      }
+    },
+    "original_biker": {
+      "face": {
+        "x": 0,
+        "y": -26
+      },
+      "center": {
+        "x": 0,
+        "y": -16
+      },
+      "banpick_center": {
+        "x": 0,
+        "y": -16
+      }
+    },
+    "original_gravity_mage": {
+      "face": {
+        "x": 0,
+        "y": -23
+      },
+      "center": {
+        "x": 0,
+        "y": -22
+      },
+      "banpick_center": {
+        "x": 0,
+        "y": -14
+      }
     }
   }
 }

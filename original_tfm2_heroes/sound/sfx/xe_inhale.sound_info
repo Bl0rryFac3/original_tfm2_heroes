@@ -1,0 +1,9 @@
+{
+  "plays": [
+    {
+      "delay": 0,
+      "clip": "xe_inhale_clip",
+      "volume": 0.135
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "plays": [
+    {
+      "delay": 0,
+      "clip": "xe_voice_human_clip",
+      "volume": 0.32
+    }
+  ]
+}

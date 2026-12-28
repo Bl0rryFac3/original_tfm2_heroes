@@ -79,7 +79,7 @@ fn voice(s: &mut StableSim, owner: usize, name: &str, basic: bool) {
         || champions(s).any(|id| {
             has(s, id, "mt_voice_lock")
                 || has(s, id, "mg_voice_lock")
-                || has(s, id, "bm_voice_lock") || has(s, id, "ac_voice_lock") || has(s, id, "se_voice_lock") || has(s, id, "bk_voice_lock") || has(s, id, "lb_voice_lock")
+                || has(s, id, "bm_voice_lock") || has(s, id, "ac_voice_lock") || has(s, id, "se_voice_lock") || has(s, id, "bk_voice_lock") || has(s, id, "lb_voice_lock") || has(s, id, "am_voice_lock") || has(s, id, "xe_voice_lock")
         })
     {
         return;

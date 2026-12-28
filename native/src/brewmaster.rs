@@ -108,7 +108,7 @@ impl Cast {
             || champions(s).any(|i| {
                 has(s, i, "mg_voice_lock")
                     || has(s, i, "mt_voice_lock")
-                    || has(s, i, "bm_voice_lock") || has(s, i, "ac_voice_lock") || has(s, i, "se_voice_lock") || has(s, i, "bk_voice_lock") || has(s, i, "lb_voice_lock")
+                    || has(s, i, "bm_voice_lock") || has(s, i, "ac_voice_lock") || has(s, i, "se_voice_lock") || has(s, i, "bk_voice_lock") || has(s, i, "lb_voice_lock") || has(s, i, "am_voice_lock") || has(s, i, "xe_voice_lock")
             })
         {
             return;

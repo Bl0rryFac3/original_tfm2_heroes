@@ -3,7 +3,7 @@
 use super::{champions, has, mangtae::cc_immune, point, target, Point, Walls, MAPS, MOD};
 use mod_api_stable::*;
 use std::sync::Mutex;
-mod geometry;
+pub(super) mod geometry;
 use geometry::{along, near, sweep, wall, Hit};
 const HERO: &str = "original_librarian";
 const SHELF: &str = "original_librarian_shelf";
@@ -12,7 +12,7 @@ const ZONE: usize = 180;
 const SLOW: &str = "lb_slow";
 const ROOT: &str = "lb_bind";
 const DAZE: &str = "lb_stun";
-const GATES: [&str; 7] = [
+pub(super) const GATES: [&str; 9] = [
     "mg_voice_lock",
     "mt_voice_lock",
     "bm_voice_lock",
@@ -20,6 +20,8 @@ const GATES: [&str; 7] = [
     "se_voice_lock",
     "bk_voice_lock",
     "lb_voice_lock",
+    "am_voice_lock",
+    "xe_voice_lock",
 ];
 #[cfg(feature = "librarian-trace")]
 fn trace(s: &StableSim, msg: std::fmt::Arguments) {
@@ -212,7 +214,7 @@ pub(super) fn capture(towers: &[Point], doc: &StableJsonDoc) {
         m.push((towers.to_vec(), data));
     }
 }
-fn layout<T>(s: &StableSim, inspect: impl FnOnce(&Walls, &[[u64; 4]]) -> T) -> Option<T> {
+pub(super) fn layout<T>(s: &StableSim, inspect: impl FnOnce(&Walls, &[[u64; 4]]) -> T) -> Option<T> {
     let mut towers: Vec<_> = (0..s.tower_count())
         .filter_map(|i| s.get_entity(s.tower_id_at(i)).map(|e| e.pos()))
         .collect();
@@ -708,7 +710,12 @@ impl StableMatchHook for World {
         trial::tick(s);
         #[cfg(feature = "librarian-trace")]
         observe::sample(s);
-        for id in ids(s) {
+        let roster = ids(s);
+        #[cfg(feature = "golem-trial")]
+        super::golem::trial::tick(s);
+        super::archmage::tick(s, &roster);
+        super::gravity::tick(s, &roster);
+        for id in roster {
             let Some(e) = s.get_entity(id) else { continue };
             let team = e.team();
             match e.kind() {
@@ -843,6 +850,7 @@ mod tests {
         ] {
             assert!(client(Some(k)))
         }
-        assert_eq!(GATES.len(), 7);
+        assert_eq!(GATES.len(), 9);
+        assert!(GATES.contains(&"xe_voice_lock"));
     }
 }

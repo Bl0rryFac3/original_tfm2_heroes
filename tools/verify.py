@@ -61,6 +61,6 @@ for path in (root / "sound/sfx").glob("*.sound_info"):
             assert mapping["asset/base/sound/sfx/" + key]["remapping"].endswith("/" + key)
         with wave.open(str(path.parent / (name + ".wav"))) as audio:
             assert (audio.getnchannels(), audio.getsampwidth(), audio.getframerate()) == (1, 2, 22050)
-            assert 0 < audio.getnframes() < (30870 if name.startswith("bm_voice") else 22050)
+            assert 0 < audio.getnframes() < (30870 if name.startswith(("bm_voice","xe_voice","bi_voice","gm_voice")) else 22050)
 assert (root / "original_tfm2_heroes.dll").read_bytes()[:2] == b"MZ"
 print(f"Passed for {len(champions)} champions: timings, animation bounds, icons, eight locale cards, and audio.")

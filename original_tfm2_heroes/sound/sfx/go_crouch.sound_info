@@ -1,0 +1,9 @@
+{
+  "plays": [
+    {
+      "delay": 0,
+      "clip": "go_crouch_clip",
+      "volume": 0.24
+    }
+  ]
+}
